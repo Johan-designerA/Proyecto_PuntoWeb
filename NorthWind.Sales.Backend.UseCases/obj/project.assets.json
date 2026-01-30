@@ -18,10 +18,27 @@
           "buildTransitive/net8.0/_._": {}
         }
       },
+      "NorthWind.Exceptions.Entities/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v8.0",
+        "dependencies": {
+          "NorthWind.Sales.Validators.Entities": "1.0.0"
+        },
+        "compile": {
+          "bin/placeholder/NorthWind.Exceptions.Entities.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/NorthWind.Exceptions.Entities.dll": {}
+        },
+        "frameworkReferences": [
+          "Microsoft.AspNetCore.App"
+        ]
+      },
       "NorthWind.Sales.Backend.BusinessObjects/1.0.0": {
         "type": "project",
         "framework": ".NETCoreApp,Version=v8.0",
         "dependencies": {
+          "NorthWind.Exceptions.Entities": "1.0.0",
           "NorthWind.Sales.Entities": "1.0.0",
           "NorthWind.Validation.Entities": "1.0.0"
         },
@@ -40,6 +57,20 @@
         },
         "runtime": {
           "bin/placeholder/NorthWind.Sales.Entities.dll": {}
+        }
+      },
+      "NorthWind.Sales.Validators.Entities/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v8.0",
+        "dependencies": {
+          "NorthWind.Sales.Entities": "1.0.0",
+          "NorthWind.Validation.Entities": "1.0.0"
+        },
+        "compile": {
+          "bin/placeholder/NorthWind.Sales.Validators.Entities.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/NorthWind.Sales.Validators.Entities.dll": {}
         }
       },
       "NorthWind.Validation.Entities/1.0.0": {
@@ -88,6 +119,11 @@
         "useSharedDesignerContext.txt"
       ]
     },
+    "NorthWind.Exceptions.Entities/1.0.0": {
+      "type": "project",
+      "path": "../NorthWind.Exceptions.Entities/NorthWind.Exceptions.Entities.csproj",
+      "msbuildProject": "../NorthWind.Exceptions.Entities/NorthWind.Exceptions.Entities.csproj"
+    },
     "NorthWind.Sales.Backend.BusinessObjects/1.0.0": {
       "type": "project",
       "path": "../NorthWind.Sales.Backend.BusinessObjects/NorthWind.Sales.Backend.BusinessObjects.csproj",
@@ -97,6 +133,11 @@
       "type": "project",
       "path": "../NorthWind.Sales.Entities/NorthWind.Sales.Entities.csproj",
       "msbuildProject": "../NorthWind.Sales.Entities/NorthWind.Sales.Entities.csproj"
+    },
+    "NorthWind.Sales.Validators.Entities/1.0.0": {
+      "type": "project",
+      "path": "../NorthWind.Sales.Validators.Entities/NorthWind.Sales.Validators.Entities.csproj",
+      "msbuildProject": "../NorthWind.Sales.Validators.Entities/NorthWind.Sales.Validators.Entities.csproj"
     },
     "NorthWind.Validation.Entities/1.0.0": {
       "type": "project",

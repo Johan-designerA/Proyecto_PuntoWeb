@@ -36,3 +36,7 @@ C:\Users\user\OneDrive\Documentos\Deberes de Diseño Web\NorthWind\NorthWind.Sal
 C:\Users\user\OneDrive\Documentos\Deberes de Diseño Web\NorthWind\NorthWind.Sales.Backend.Repositories\obj\Debug\net8.0\ref\NorthWind.Sales.Backend.Repositories.dll
 C:\Users\user\OneDrive\Documentos\Deberes de Diseño Web\NorthWind\NorthWind.Sales.Backend.Repositories\bin\Debug\net8.0\NorthWind.Validation.Entities.dll
 C:\Users\user\OneDrive\Documentos\Deberes de Diseño Web\NorthWind\NorthWind.Sales.Backend.Repositories\bin\Debug\net8.0\NorthWind.Validation.Entities.pdb
+C:\Users\user\OneDrive\Documentos\Deberes de Diseño Web\NorthWind\NorthWind.Sales.Backend.Repositories\bin\Debug\net8.0\NorthWind.Exceptions.Entities.dll
+C:\Users\user\OneDrive\Documentos\Deberes de Diseño Web\NorthWind\NorthWind.Sales.Backend.Repositories\bin\Debug\net8.0\NorthWind.Sales.Validators.Entities.dll
+C:\Users\user\OneDrive\Documentos\Deberes de Diseño Web\NorthWind\NorthWind.Sales.Backend.Repositories\bin\Debug\net8.0\NorthWind.Exceptions.Entities.pdb
+C:\Users\user\OneDrive\Documentos\Deberes de Diseño Web\NorthWind\NorthWind.Sales.Backend.Repositories\bin\Debug\net8.0\NorthWind.Sales.Validators.Entities.pdb

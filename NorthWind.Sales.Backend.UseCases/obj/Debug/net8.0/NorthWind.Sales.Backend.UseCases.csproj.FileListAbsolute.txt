@@ -38,3 +38,7 @@ C:\Users\user\OneDrive\Documentos\Deberes de Diseño Web\NorthWind\NorthWind.Sal
 C:\Users\user\OneDrive\Documentos\Deberes de Diseño Web\NorthWind\NorthWind.Sales.Backend.UseCases\bin\Debug\net8.0\NorthWind.Validation.Entities.pdb
 C:\Users\user\OneDrive\Documentos\Deberes de Diseño Web\NorthWind\NorthWind.Sales.Backend.UseCases\obj\Debug\net8.0\NorthWind.Sales.Backend.UseCases.Resources.CreateOrderMessages.resources
 C:\Users\user\OneDrive\Documentos\Deberes de Diseño Web\NorthWind\NorthWind.Sales.Backend.UseCases\obj\Debug\net8.0\NorthWind.Sales.Backend.UseCases.csproj.GenerateResource.cache
+C:\Users\user\OneDrive\Documentos\Deberes de Diseño Web\NorthWind\NorthWind.Sales.Backend.UseCases\bin\Debug\net8.0\NorthWind.Exceptions.Entities.dll
+C:\Users\user\OneDrive\Documentos\Deberes de Diseño Web\NorthWind\NorthWind.Sales.Backend.UseCases\bin\Debug\net8.0\NorthWind.Sales.Validators.Entities.dll
+C:\Users\user\OneDrive\Documentos\Deberes de Diseño Web\NorthWind\NorthWind.Sales.Backend.UseCases\bin\Debug\net8.0\NorthWind.Exceptions.Entities.pdb
+C:\Users\user\OneDrive\Documentos\Deberes de Diseño Web\NorthWind\NorthWind.Sales.Backend.UseCases\bin\Debug\net8.0\NorthWind.Sales.Validators.Entities.pdb

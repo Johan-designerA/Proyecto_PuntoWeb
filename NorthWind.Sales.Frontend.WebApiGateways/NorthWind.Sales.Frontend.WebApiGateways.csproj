@@ -12,6 +12,7 @@
   </ItemGroup>
 
   <ItemGroup>
+    <ProjectReference Include="..\NorthWind.HttpDelegatingHandlers\NorthWind.HttpDelegatingHandlers.csproj" />
     <ProjectReference Include="..\NorthWind.Sales.Frontend.BusinnessObjects\NorthWind.Sales.Frontend.BusinnessObjects.csproj" />
   </ItemGroup>
 

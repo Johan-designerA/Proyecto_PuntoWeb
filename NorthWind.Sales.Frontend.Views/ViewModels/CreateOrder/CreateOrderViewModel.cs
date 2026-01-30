@@ -1,6 +1,5 @@
 ﻿
 namespace NorthWind.Sales.Frontend.Views.ViewModels.CreateOrder;
-
 public class CreateOrderViewModel(ICreateOrderGateway gateway,
 IModelValidatorHub<CreateOrderViewModel> validator)
 {
@@ -23,11 +22,28 @@ IModelValidatorHub<CreateOrderViewModel> validator)
     public async Task Send()
     {
         InformationMessage = "";
-        var OrderId = await gateway.CreateOrderAsync(
-        (CreateOrderDto)this);
-        InformationMessage = string.Format(
-        CreateOrderMessages.CreatedOrderTemplate, OrderId);
+        try
+        {
+            var OrderId = await gateway.CreateOrderAsync(
+            (CreateOrderDto)this);
+            InformationMessage = string.Format(
+            CreateOrderMessages.CreatedOrderTemplate, OrderId);
+        }
+        catch (HttpRequestException ex)
+        {
+            if (ex.Data.Contains("Errors"))
+            {
+                IEnumerable<ValidationError> Errors =
+                ex.Data["Errors"] as IEnumerable<ValidationError>;
+                ModelValidatorComponentReference.AddErrors(Errors);
+            }
+            else
+            {
+                throw;
+            }
+        }
     }
+
     public static explicit operator CreateOrderDto(
     CreateOrderViewModel model) =>
     new CreateOrderDto(
@@ -36,4 +52,5 @@ IModelValidatorHub<CreateOrderViewModel> validator)
     model.OrderDetails.Select(d => new CreateOrderDetailDto(
     d.ProductId, d.UnitPrice, d.Quantity)
     ));
+    public ModelValidator<CreateOrderViewModel>ModelValidatorComponentReference { get; set; }
 }

@@ -23,8 +23,20 @@
           }
         }
       },
+      "NorthWind.Exceptions.Entities/1.0.0": {
+        "dependencies": {
+          "NorthWind.Sales.Validators.Entities": "1.0.0"
+        },
+        "runtime": {
+          "NorthWind.Exceptions.Entities.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
       "NorthWind.Sales.Backend.BusinessObjects/1.0.0": {
         "dependencies": {
+          "NorthWind.Exceptions.Entities": "1.0.0",
           "NorthWind.Sales.Entities": "1.0.0",
           "NorthWind.Validation.Entities": "1.0.0"
         },
@@ -38,6 +50,18 @@
       "NorthWind.Sales.Entities/1.0.0": {
         "runtime": {
           "NorthWind.Sales.Entities.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "NorthWind.Sales.Validators.Entities/1.0.0": {
+        "dependencies": {
+          "NorthWind.Sales.Entities": "1.0.0",
+          "NorthWind.Validation.Entities": "1.0.0"
+        },
+        "runtime": {
+          "NorthWind.Sales.Validators.Entities.dll": {
             "assemblyVersion": "1.0.0.0",
             "fileVersion": "1.0.0.0"
           }
@@ -69,12 +93,22 @@
       "path": "microsoft.extensions.dependencyinjection.abstractions/9.0.10",
       "hashPath": "microsoft.extensions.dependencyinjection.abstractions.9.0.10.nupkg.sha512"
     },
+    "NorthWind.Exceptions.Entities/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
     "NorthWind.Sales.Backend.BusinessObjects/1.0.0": {
       "type": "project",
       "serviceable": false,
       "sha512": ""
     },
     "NorthWind.Sales.Entities/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "NorthWind.Sales.Validators.Entities/1.0.0": {
       "type": "project",
       "serviceable": false,
       "sha512": ""

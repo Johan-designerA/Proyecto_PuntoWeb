@@ -1,4 +1,5 @@
-﻿namespace NorthWind.Sales.Backend.DataContext.EFCore.Services;
+﻿
+namespace NorthWind.Sales.Backend.DataContext.EFCore.Services;
 
 // Esta clase implementa el Contexto de Datos lo que permite encapsular la 
 // funcionalidad del contexto de datos de Entity Framework Core.
@@ -9,7 +10,7 @@ internal class NorthWindSalesCommandsDataContext(IOptions<DBOptions> dbOptions) 
     public async Task AddOrderAsync(Order order) => await AddAsync(order);    
 
     public  async Task AddOrderDetailsAsync(IEnumerable<OrderDetail> orderDetails) => 
-        await AddRangeAsync(orderDetails); 
+        await AddRangeAsync(orderDetails);
 
-    public async Task SaveChangesAsync() => await base.SaveChangesAsync();
+    public async Task SaveChangesAsync() =>await GuardDBContext.AgainstSaveChangesErrorAsync(this);
 }

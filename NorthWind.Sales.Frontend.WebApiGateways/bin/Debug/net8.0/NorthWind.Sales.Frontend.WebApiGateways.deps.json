@@ -10,6 +10,7 @@
         "dependencies": {
           "Microsoft.Extensions.DependencyInjection.Abstractions": "9.0.10",
           "Microsoft.Extensions.Http": "9.0.10",
+          "NorthWind.HttpDelegatingHandlers": "1.0.0",
           "NorthWind.Sales.Frontend.BusinnessObjects": "1.0.0"
         },
         "runtime": {
@@ -179,6 +180,17 @@
           }
         }
       },
+      "NorthWind.HttpDelegatingHandlers/1.0.0": {
+        "dependencies": {
+          "NorthWind.Validation.Entities": "1.0.0"
+        },
+        "runtime": {
+          "NorthWind.HttpDelegatingHandlers.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
       "NorthWind.Sales.Entities/1.0.0": {
         "runtime": {
           "NorthWind.Sales.Entities.dll": {
@@ -193,6 +205,17 @@
         },
         "runtime": {
           "NorthWind.Sales.Frontend.BusinnessObjects.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "NorthWind.Validation.Entities/1.0.0": {
+        "dependencies": {
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "9.0.10"
+        },
+        "runtime": {
+          "NorthWind.Validation.Entities.dll": {
             "assemblyVersion": "1.0.0.0",
             "fileVersion": "1.0.0.0"
           }
@@ -304,12 +327,22 @@
       "path": "system.diagnostics.diagnosticsource/9.0.10",
       "hashPath": "system.diagnostics.diagnosticsource.9.0.10.nupkg.sha512"
     },
+    "NorthWind.HttpDelegatingHandlers/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
     "NorthWind.Sales.Entities/1.0.0": {
       "type": "project",
       "serviceable": false,
       "sha512": ""
     },
     "NorthWind.Sales.Frontend.BusinnessObjects/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "NorthWind.Validation.Entities/1.0.0": {
       "type": "project",
       "serviceable": false,
       "sha512": ""

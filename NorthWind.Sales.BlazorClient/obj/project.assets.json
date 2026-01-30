@@ -569,6 +569,19 @@
           "buildTransitive/net6.0/_._": {}
         }
       },
+      "NorthWind.HttpDelegatingHandlers/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v8.0",
+        "dependencies": {
+          "NorthWind.Validation.Entities": "1.0.0"
+        },
+        "compile": {
+          "bin/placeholder/NorthWind.HttpDelegatingHandlers.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/NorthWind.HttpDelegatingHandlers.dll": {}
+        }
+      },
       "NorthWind.RazorComponents/1.0.0": {
         "type": "project",
         "framework": ".NETCoreApp,Version=v8.0",
@@ -643,6 +656,7 @@
         "dependencies": {
           "Microsoft.Extensions.DependencyInjection.Abstractions": "9.0.10",
           "Microsoft.Extensions.Http": "9.0.10",
+          "NorthWind.HttpDelegatingHandlers": "1.0.0",
           "NorthWind.Sales.Frontend.BusinnessObjects": "1.0.0"
         },
         "compile": {
@@ -1262,6 +1276,19 @@
           "buildTransitive/net6.0/_._": {}
         }
       },
+      "NorthWind.HttpDelegatingHandlers/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v8.0",
+        "dependencies": {
+          "NorthWind.Validation.Entities": "1.0.0"
+        },
+        "compile": {
+          "bin/placeholder/NorthWind.HttpDelegatingHandlers.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/NorthWind.HttpDelegatingHandlers.dll": {}
+        }
+      },
       "NorthWind.RazorComponents/1.0.0": {
         "type": "project",
         "framework": ".NETCoreApp,Version=v8.0",
@@ -1336,6 +1363,7 @@
         "dependencies": {
           "Microsoft.Extensions.DependencyInjection.Abstractions": "9.0.10",
           "Microsoft.Extensions.Http": "9.0.10",
+          "NorthWind.HttpDelegatingHandlers": "1.0.0",
           "NorthWind.Sales.Frontend.BusinnessObjects": "1.0.0"
         },
         "compile": {
@@ -2463,6 +2491,11 @@
         "system.io.pipelines.nuspec",
         "useSharedDesignerContext.txt"
       ]
+    },
+    "NorthWind.HttpDelegatingHandlers/1.0.0": {
+      "type": "project",
+      "path": "../NorthWind.HttpDelegatingHandlers/NorthWind.HttpDelegatingHandlers.csproj",
+      "msbuildProject": "../NorthWind.HttpDelegatingHandlers/NorthWind.HttpDelegatingHandlers.csproj"
     },
     "NorthWind.RazorComponents/1.0.0": {
       "type": "project",

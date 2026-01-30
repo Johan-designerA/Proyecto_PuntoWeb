@@ -7,11 +7,6 @@ public static class GuardModel
     IModelValidatorHub<T> modelValidatorHub, T model)
     {
         if (!await modelValidatorHub.Validate(model))
-        {
-            string Errors = string.Join(" ",
-            modelValidatorHub.Errors
-            .Select(e => $"{e.PropertyName}: {e.Message}"));
-            throw new Exception(Errors);
-        }
+            throw new ValidationException(modelValidatorHub.Errors);
     }
 }

@@ -11,10 +11,12 @@ internal class CreateOrderInteractor(ICreateOrderOuputPort ouputPort, ICommandsR
     public async Task Handle(CreateOrderDto orderDto)
     {
         await GuardModel.AgainstNotValid(modelValidatorHub, orderDto);
+
         //  Transformar de Dto a Agreggate
         // Permite crear un objeto de tipo: OrderAggregate a partir de los datos
         // de entrada que recibe como parametro en Dto (CreateOrderDto)
         OrderAggregate Order = OrderAggregate.From(orderDto);
+        
 
         // Crear la orden
         // ICommandsRepository//insert

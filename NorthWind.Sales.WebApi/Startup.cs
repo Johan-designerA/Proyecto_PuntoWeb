@@ -40,6 +40,7 @@ internal static class Startup
 
     public static WebApplication ConfigureWebApplication(this WebApplication app)
     {
+        app.UseExceptionHandler(builder => { });
         // Habilitar el middeware para exponer el documento JSON
         // generado y la interfaz UI de Swagger si se esta en modo de desarrollo
 
