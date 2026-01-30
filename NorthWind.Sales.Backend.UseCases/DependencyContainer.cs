@@ -1,4 +1,5 @@
-﻿namespace NorthWind.Sales.Backend.UseCases;
+﻿
+namespace NorthWind.Sales.Backend.UseCases;
 
 //  Agregar el contenedor de dependencias (IoC)
 //  Inversion de dependencias/Inyección de dependencias
@@ -27,6 +28,8 @@ public static class DependencyContainer
         //services.AddTransient
 
         services.AddScoped<ICreateOrderInputPort, CreateOrderInteractor>();
+        services.AddModelValidator<CreateOrderDto, CreateOrderCustomerValidator>();
+        services.AddModelValidator < CreateOrderDto, CreateOrderProductValidator>();
 
         return services;
     }

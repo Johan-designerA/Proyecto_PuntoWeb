@@ -70,7 +70,50 @@ namespace NorthWind.Sales.Backend.DataContext.EFCore.Migrations
 
                     b.HasKey("Id");
 
+                    b.HasIndex("CustomerId");
+
                     b.ToTable("Orders");
+                });
+
+            modelBuilder.Entity("NorthWind.Sales.Backend.Repositories.Entities.Customer", b =>
+                {
+                    b.Property<string>("Id")
+                        .HasMaxLength(5)
+                        .HasColumnType("nchar(5)")
+                        .IsFixedLength();
+
+                    b.Property<decimal>("CurrentBalance")
+                        .HasPrecision(8, 2)
+                        .HasColumnType("decimal(8,2)");
+
+                    b.Property<string>("Name")
+                        .IsRequired()
+                        .HasMaxLength(40)
+                        .HasColumnType("nvarchar(40)");
+
+                    b.HasKey("Id");
+
+                    b.ToTable("Customers");
+
+                    b.HasData(
+                        new
+                        {
+                            Id = "ALFKI",
+                            CurrentBalance = 0m,
+                            Name = "Alfreds Futterkiste"
+                        },
+                        new
+                        {
+                            Id = "ANATR",
+                            CurrentBalance = 0m,
+                            Name = "Ana Trujillo Emparedados y helados"
+                        },
+                        new
+                        {
+                            Id = "ANTON",
+                            CurrentBalance = 100m,
+                            Name = "Antonio Moreno Taquería"
+                        });
                 });
 
             modelBuilder.Entity("NorthWind.Sales.Backend.Repositories.Entities.OrderDetail", b =>
@@ -90,7 +133,80 @@ namespace NorthWind.Sales.Backend.DataContext.EFCore.Migrations
 
                     b.HasKey("OrderId", "ProductId");
 
+                    b.HasIndex("ProductId");
+
                     b.ToTable("OrderDetails");
+                });
+
+            modelBuilder.Entity("NorthWind.Sales.Backend.Repositories.Entities.Product", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("int");
+
+                    SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("Id"));
+
+                    b.Property<string>("Name")
+                        .IsRequired()
+                        .HasMaxLength(40)
+                        .HasColumnType("nvarchar(40)");
+
+                    b.Property<decimal>("UnitPrice")
+                        .HasPrecision(8, 2)
+                        .HasColumnType("decimal(8,2)");
+
+                    b.Property<short>("UnitsInStock")
+                        .HasColumnType("smallint");
+
+                    b.HasKey("Id");
+
+                    b.ToTable("Products");
+
+                    b.HasData(
+                        new
+                        {
+                            Id = 1,
+                            Name = "Chai",
+                            UnitPrice = 35m,
+                            UnitsInStock = (short)20
+                        },
+                        new
+                        {
+                            Id = 2,
+                            Name = "Chang",
+                            UnitPrice = 55m,
+                            UnitsInStock = (short)0
+                        },
+                        new
+                        {
+                            Id = 3,
+                            Name = "Aniseed Syrup",
+                            UnitPrice = 65m,
+                            UnitsInStock = (short)20
+                        },
+                        new
+                        {
+                            Id = 4,
+                            Name = "Chef Anton's Cajun Seasoning",
+                            UnitPrice = 75m,
+                            UnitsInStock = (short)40
+                        },
+                        new
+                        {
+                            Id = 5,
+                            Name = "Chef Anton's Gumbo Mix",
+                            UnitPrice = 50m,
+                            UnitsInStock = (short)20
+                        });
+                });
+
+            modelBuilder.Entity("NorthWind.Sales.Backend.BusinessObjects.POCOEntities.Order", b =>
+                {
+                    b.HasOne("NorthWind.Sales.Backend.Repositories.Entities.Customer", null)
+                        .WithMany()
+                        .HasForeignKey("CustomerId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
                 });
 
             modelBuilder.Entity("NorthWind.Sales.Backend.Repositories.Entities.OrderDetail", b =>
@@ -98,6 +214,12 @@ namespace NorthWind.Sales.Backend.DataContext.EFCore.Migrations
                     b.HasOne("NorthWind.Sales.Backend.BusinessObjects.POCOEntities.Order", "Order")
                         .WithMany()
                         .HasForeignKey("OrderId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+
+                    b.HasOne("NorthWind.Sales.Backend.Repositories.Entities.Product", null)
+                        .WithMany()
+                        .HasForeignKey("ProductId")
                         .OnDelete(DeleteBehavior.Cascade)
                         .IsRequired();
 

@@ -1,4 +1,7 @@
 ﻿<EditForm Model=Order OnValidSubmit="Order.Send">
+    <ModelValidator Validator="Order.Validator"/>
+    <ValidationSummary/>
+
     <div class="form-group">
         <label for="customerId">
             @CreateOrderMessages.CustomerIdLabel
@@ -6,6 +9,7 @@
         <InputText class="form-control" id="customerId"
                    placeholder="@CreateOrderMessages.CustomerIdLabel"
                    @bind-Value=Order.CustomerId />
+        <ValidationMessage For="() => Order.CustomerId" />
     </div>
     <div class="form-group">
         <label for="shipAddress">
@@ -14,6 +18,7 @@
         <InputText class="form-control" id="shipAddress"
                    placeholder="@CreateOrderMessages.ShipAddressLabel"
                    @bind-Value=Order.ShipAddress />
+        <ValidationMessage For="() => Order.ShipAddress" />
     </div>
     <div class="form-group">
         <label for="shipCity">
@@ -22,6 +27,7 @@
         <InputText class="form-control" id="shipCity"
                    placeholder="@CreateOrderMessages.ShipCityLabel"
                    @bind-Value=Order.ShipCity />
+        <ValidationMessage For="() => Order.ShipCity" />
     </div>
     <div class="form-group">
         <label for="shipCountry">
@@ -30,6 +36,7 @@
         <InputText class="form-control" id="shipCountry"
                    placeholder="@CreateOrderMessages.ShipCountryLabel"
                    @bind-Value=Order.ShipCountry />
+        <ValidationMessage For="() => Order.ShipCountry" />
     </div>
     <div class="form-group">
         <label for="shipPostalCode">
@@ -38,6 +45,7 @@
         <InputText class="form-control" id="shipPostalCode"
                    placeholder="@CreateOrderMessages.ShipPostalCodeLabel"
                    @bind-Value=Order.ShipPostalCode />
+        <ValidationMessage For="() => Order.ShipPostalCode" />
     </div>
     <hr />
     <div class="row">
@@ -58,16 +66,19 @@
                 <InputNumber class="form-control"
                              placeholder="@CreateOrderMessages.ProductIdLabel"
                              @bind-Value="Item.ProductId" />
+                <ValidationMessage For="() => Item.ProductId" />
             </div>
             <div class="col">
                 <InputNumber class="form-control"
                              placeholder="@CreateOrderMessages.UnitPriceLabel"
                              @bind-Value="Item.UnitPrice" />
+                <ValidationMessage For="() => Item.UnitPrice" />
             </div>
             <div class="col">
                 <InputNumber class="form-control"
                              placeholder="@CreateOrderMessages.QuantityLabel"
                              @bind-Value="Item.Quantity" />
+                <ValidationMessage For="() => Item.Quantity" />
             </div>
         </div>
     }

@@ -11,6 +11,10 @@ internal class OrderDetailConfiguration : IEntityTypeConfiguration<Repositories.
         // Crear los campos de la tabla
         builder.HasKey( d => new {d.OrderId, d.ProductId});
         builder.Property(d => d.UnitPrice).HasPrecision(8, 2);
+
+        builder.HasOne<Product>()
+                .WithMany()
+                .HasForeignKey(p => p.ProductId);
         //builder.Property(d => d.Quantity)
     }
 }

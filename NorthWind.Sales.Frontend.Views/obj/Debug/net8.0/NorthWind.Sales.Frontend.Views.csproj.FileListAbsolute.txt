@@ -45,3 +45,5 @@ C:\Users\user\OneDrive\Documentos\Deberes de Diseño Web\NorthWind\NorthWind.Sal
 C:\Users\user\OneDrive\Documentos\Deberes de Diseño Web\NorthWind\NorthWind.Sales.Frontend.Views\obj\Debug\net8.0\NorthWind.Sales.Frontend.Views.pdb
 C:\Users\user\OneDrive\Documentos\Deberes de Diseño Web\NorthWind\NorthWind.Sales.Frontend.Views\obj\Debug\net8.0\ref\NorthWind.Sales.Frontend.Views.dll
 C:\Users\user\OneDrive\Documentos\Deberes de Diseño Web\NorthWind\NorthWind.Sales.Frontend.Views\bin\Debug\net8.0\Properties\launchSettings.json
+C:\Users\user\OneDrive\Documentos\Deberes de Diseño Web\NorthWind\NorthWind.Sales.Frontend.Views\bin\Debug\net8.0\NorthWind.Validation.Entities.dll
+C:\Users\user\OneDrive\Documentos\Deberes de Diseño Web\NorthWind\NorthWind.Sales.Frontend.Views\bin\Debug\net8.0\NorthWind.Validation.Entities.pdb

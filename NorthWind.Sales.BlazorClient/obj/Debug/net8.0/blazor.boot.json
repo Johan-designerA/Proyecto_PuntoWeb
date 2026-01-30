@@ -1,7 +1,7 @@
 {
   "mainAssemblyName": "NorthWind.Sales.BlazorClient",
   "resources": {
-    "hash": "sha256-eeWq0MKegVeUTb7rnJGvD55+t6s/7MtXeUs+5XENve4=",
+    "hash": "sha256-efr1SpC58vytmnwy+gGwm1WfZjuAMgWEjSVmpHjCZEU=",
     "jsModuleNative": {
       "dotnet.native.js": "sha256-vtotCeXt2UD6oc459laJT32vBgigZ+eLoUmdeFkvYDk="
     },
@@ -18,6 +18,7 @@
     },
     "coreAssembly": {},
     "assembly": {
+      "FluentValidation.wasm": "sha256-r9LyU/ai1EklmxBpjZXuv8cdAf8HD8fJyC6gTkgAx14=",
       "Microsoft.AspNetCore.Authorization.wasm": "sha256-XiUUs33CdZCkYKtpj8YZINjN7OFZ2CNxfz+BsMsGpgw=",
       "Microsoft.AspNetCore.Components.wasm": "sha256-3GL4UpMWSN6UgMyPPak2FdjbSYOFoCAA1XIKZHwcd6U=",
       "Microsoft.AspNetCore.Components.Forms.wasm": "sha256-es+EYptZQVIkusS5nyVh+68YppwYyh0qfZAAXZg6TJU=",
@@ -213,22 +214,28 @@
       "mscorlib.wasm": "sha256-K9gNrsN9UmPqLs6J/FrkiKpmkVGnHjjqUsc7YGvesCY=",
       "netstandard.wasm": "sha256-4emjlXLM9qW3t2tlII20SDylBgG4ueI0wy9nh5FMd8g=",
       "System.Private.CoreLib.wasm": "sha256-2DN4v7I/tabltDEPdIO8sDBB0tY8zOm+0CvHbMssXW4=",
-      "NorthWind.RazorComponents.wasm": "sha256-iohSP1NJyc9g4Gk2+BZ+C+Z78WZArFWjiqUxT0g/xdM=",
+      "NorthWind.RazorComponents.wasm": "sha256-jxfCwXaWjm1LD7lPwm2DJ1DwvBH0cX+3N9EiTfBoUBQ=",
       "NorthWind.Sales.Entities.wasm": "sha256-6NcH1/Mijl70GhNCvs1jdLx/pkcUOBeiQV3jEkwYwx8=",
       "NorthWind.Sales.Frontend.BusinnessObjects.wasm": "sha256-x9Y6DFmSXvoCM6niaysTXOzKYpCx54EowKkMx4ZGMuc=",
-      "NorthWind.Sales.Frontend.IoC.wasm": "sha256-cEI46ALXkq53NoyxQclQLHU5L5OLNohOTQpF8jg31b8=",
-      "NorthWind.Sales.Frontend.Views.wasm": "sha256-Lrd9X4hyKv8J2i+vMY557cUhQfDc5OdSUVtS8LcA4xc=",
-      "NorthWind.Sales.Frontend.WebApiGateways.wasm": "sha256-bjjI61J/68Jr7Kb9hdLx9WlraDoxj6UmOvXck4Y346M=",
-      "NorthWind.Sales.BlazorClient.wasm": "sha256-4Z2Tu21kAC2owcPXT9SwNEo58ib+GmlSHangjNBiNHM="
+      "NorthWind.Sales.Frontend.IoC.wasm": "sha256-k1osMsY1RmRF5CM5EevwUp+egkn4TZJTvNdtQLyrVh8=",
+      "NorthWind.Sales.Frontend.Views.wasm": "sha256-1oA2KOZgp9Rv+ob2kBC1f/H4Lwy0YZAh651OCbaklvw=",
+      "NorthWind.Sales.Frontend.WebApiGateways.wasm": "sha256-R5Mw2w5eCrYjYYjha+WioqADS8uF5HHdsYdAi0EwFLc=",
+      "NorthWind.Sales.Validators.Entities.wasm": "sha256-k+bnG5koLNRt4xvljBRm+fnJ4fo/UMHt59s6wUlUeZg=",
+      "NorthWind.Validation.Entities.wasm": "sha256-cUrPQkp4FVzV3H60sZwnrw5brATRl3aZyZOOmZh+Q+w=",
+      "NorthWind.ValidationService.FluentValidation.wasm": "sha256-rMK6LnePYCAdPps7LpkzhwHn9oZfZTkrZA2WmS4O+8s=",
+      "NorthWind.Sales.BlazorClient.wasm": "sha256-cWBHwZVVlVVF7NWiKOjIBPju71887ZIYTPoMhjgkxGA="
     },
     "pdb": {
-      "NorthWind.Sales.Frontend.IoC.pdb": "sha256-/9XfiPOagf2oc7Ob79v9dW+hvAkKiBsTRaG2jtpYGqY=",
-      "NorthWind.RazorComponents.pdb": "sha256-9VLfHWdigMwbC/n5KvUYIADd6gbfPzOQiOh8/G26LPM=",
+      "NorthWind.Sales.Frontend.IoC.pdb": "sha256-iwDvYz83Hn1G5PR39f9Zqa9+WvcuwmejVyuoCK2h1VU=",
+      "NorthWind.RazorComponents.pdb": "sha256-WSUWMh64n38a9sYtOidRhQQ+R830ueMPbJBw7tNWSWE=",
       "NorthWind.Sales.Entities.pdb": "sha256-QkzZL3kabFdXSjmg1I7mqlPf7FP0NTqHHhKOhXWburQ=",
       "NorthWind.Sales.Frontend.BusinnessObjects.pdb": "sha256-S4LbPyrglFVs6CbSHbimhZnjSaqDz7m6WPWp35FN2us=",
-      "NorthWind.Sales.Frontend.Views.pdb": "sha256-/Yy20wSy0eQs2VYIMmJSoSkyYyKIypksRYS/q5DC0AU=",
-      "NorthWind.Sales.Frontend.WebApiGateways.pdb": "sha256-274CosBvUlEA1IfZWxwsJ49hI8GigxMWHkdHhfwaAc4=",
-      "NorthWind.Sales.BlazorClient.pdb": "sha256-0cBe60OdoSZVkIpFa/qHxki/DLBzL9r6vlJfOLSMmjg="
+      "NorthWind.Sales.Frontend.Views.pdb": "sha256-RU+QTkxSfU92HGKsP4Ggxb7JZf6qW5F2EGrX62sMQhg=",
+      "NorthWind.Sales.Frontend.WebApiGateways.pdb": "sha256-zCQFPVWWCqGy+tRVF/H8rUiaThKnIaISeCCDQTPySLg=",
+      "NorthWind.Sales.Validators.Entities.pdb": "sha256-UmDlKvp8uXyOWDEHh9OiuEKgEPofCFllwA5/Zp22jmw=",
+      "NorthWind.Validation.Entities.pdb": "sha256-zpRXcBLoW5wJ6PaXSK439ui1m4XSL6pnAhw77VZkreI=",
+      "NorthWind.ValidationService.FluentValidation.pdb": "sha256-fV683s7f+b4Gsmvui4RYSt/QFFyMMvGLH9bp5HcLnuE=",
+      "NorthWind.Sales.BlazorClient.pdb": "sha256-fUwF6bVg36E6p2F/4QCDPe2bpeJhZjItBOn1+d0470o="
     }
   },
   "cacheBootResources": true,

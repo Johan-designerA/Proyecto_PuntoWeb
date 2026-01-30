@@ -25,7 +25,8 @@
       },
       "NorthWind.Sales.Backend.BusinessObjects/1.0.0": {
         "dependencies": {
-          "NorthWind.Sales.Entities": "1.0.0"
+          "NorthWind.Sales.Entities": "1.0.0",
+          "NorthWind.Validation.Entities": "1.0.0"
         },
         "runtime": {
           "NorthWind.Sales.Backend.BusinessObjects.dll": {
@@ -37,6 +38,17 @@
       "NorthWind.Sales.Entities/1.0.0": {
         "runtime": {
           "NorthWind.Sales.Entities.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "NorthWind.Validation.Entities/1.0.0": {
+        "dependencies": {
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "9.0.9"
+        },
+        "runtime": {
+          "NorthWind.Validation.Entities.dll": {
             "assemblyVersion": "1.0.0.0",
             "fileVersion": "1.0.0.0"
           }
@@ -63,6 +75,11 @@
       "sha512": ""
     },
     "NorthWind.Sales.Entities/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "NorthWind.Validation.Entities/1.0.0": {
       "type": "project",
       "serviceable": false,
       "sha512": ""

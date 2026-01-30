@@ -1,5 +1,4 @@
-﻿using NorthWind.Sales.Frontend.WebApiGateways;
-
+﻿
 namespace Microsoft.Extensions.DependencyInjection;
 
 public static class DependencyContainer
@@ -9,7 +8,9 @@ public static class DependencyContainer
     Action<HttpClient> configureHttpClient)
     {
         services.AddWebApiGateWays(configureHttpClient)
-        .AddViewsServices();
+        .AddViewsServices()
+        .AddValidationService()
+        .AddValidators();
         return services;
     }
 }

@@ -1,7 +1,7 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 18
-VisualStudioVersion = 18.3.11312.210 d18.3
+VisualStudioVersion = 18.3.11312.210
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "1.Enterprise Business Rules", "1.Enterprise Business Rules", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
 EndProject
@@ -62,6 +62,12 @@ EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NorthWind.Sales.BlazorClient", "NorthWind.Sales.BlazorClient\NorthWind.Sales.BlazorClient.csproj", "{F27A085D-EEF3-42EC-8523-E146096C3025}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NorthWind.Validation.Entities", "NorthWind.Validation.Entities\NorthWind.Validation.Entities.csproj", "{42A5D5E3-A8DB-4783-A845-2EFF6A1116BD}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Libraries", "Libraries", "{88AE9C21-2F5D-4020-970E-AA4AA63B0D94}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NorthWind.ValidationService.FluentValidation", "NorthWind.ValidationService.FluentValidation\NorthWind.ValidationService.FluentValidation.csproj", "{BCE6B011-CE3A-45DD-AE0A-1A9F52A9741B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NorthWind.Sales.Validators.Entities", "NorthWind.Sales.Validators.Entities\NorthWind.Sales.Validators.Entities.csproj", "{CB333A6A-C7C9-43E5-815D-48B11E40BA82}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -133,6 +139,14 @@ Global
 		{42A5D5E3-A8DB-4783-A845-2EFF6A1116BD}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{42A5D5E3-A8DB-4783-A845-2EFF6A1116BD}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{42A5D5E3-A8DB-4783-A845-2EFF6A1116BD}.Release|Any CPU.Build.0 = Release|Any CPU
+		{BCE6B011-CE3A-45DD-AE0A-1A9F52A9741B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BCE6B011-CE3A-45DD-AE0A-1A9F52A9741B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BCE6B011-CE3A-45DD-AE0A-1A9F52A9741B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BCE6B011-CE3A-45DD-AE0A-1A9F52A9741B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{CB333A6A-C7C9-43E5-815D-48B11E40BA82}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CB333A6A-C7C9-43E5-815D-48B11E40BA82}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CB333A6A-C7C9-43E5-815D-48B11E40BA82}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CB333A6A-C7C9-43E5-815D-48B11E40BA82}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
@@ -164,6 +178,9 @@ Global
 		{17B98D55-1713-438D-9918-36E7E2DC38F9} = {C91AE368-09E7-4D4B-9A6B-C690F6996A30}
 		{F27A085D-EEF3-42EC-8523-E146096C3025} = {6EA4F2C7-4657-4331-8683-DAAB2DE97D14}
 		{42A5D5E3-A8DB-4783-A845-2EFF6A1116BD} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{88AE9C21-2F5D-4020-970E-AA4AA63B0D94} = {9421A657-4B8D-4295-AB42-F25A187E25BE}
+		{BCE6B011-CE3A-45DD-AE0A-1A9F52A9741B} = {88AE9C21-2F5D-4020-970E-AA4AA63B0D94}
+		{CB333A6A-C7C9-43E5-815D-48B11E40BA82} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
 	EndGlobalSection
 	GlobalSection(ExtensibilityGlobals) = postSolution
 		SolutionGuid = {AB4BD0F3-2817-4E22-96A6-45CF1E892214}

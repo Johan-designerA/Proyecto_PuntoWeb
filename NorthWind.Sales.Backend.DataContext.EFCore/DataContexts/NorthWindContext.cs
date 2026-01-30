@@ -13,6 +13,8 @@ internal class NorthWindContext: DbContext
 
     public DbSet<Order> Orders { get; set; }
     public DbSet<Repositories.Entities.OrderDetail> OrderDetails { get; set; }
+    public DbSet<Customer> Customers { get; set; }
+    public DbSet<Product> Products { get; set; }
 
     // Permite a las herramientas del EntityFramework Core aplicar la configuración de la entidades
     // es decir migrar las clases en tablas

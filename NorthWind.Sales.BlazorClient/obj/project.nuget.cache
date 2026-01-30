@@ -1,9 +1,10 @@
 {
   "version": 2,
-  "dgSpecHash": "OYxfjhH3imU=",
+  "dgSpecHash": "+7fVSS+xw5I=",
   "success": true,
   "projectFilePath": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Diseño Web\\NorthWind\\NorthWind.Sales.BlazorClient\\NorthWind.Sales.BlazorClient.csproj",
   "expectedPackageFiles": [
+    "C:\\Users\\user\\.nuget\\packages\\fluentvalidation\\11.9.0\\fluentvalidation.11.9.0.nupkg.sha512",
     "C:\\Users\\user\\.nuget\\packages\\microsoft.aspnetcore.authorization\\8.0.22\\microsoft.aspnetcore.authorization.8.0.22.nupkg.sha512",
     "C:\\Users\\user\\.nuget\\packages\\microsoft.aspnetcore.components\\8.0.22\\microsoft.aspnetcore.components.8.0.22.nupkg.sha512",
     "C:\\Users\\user\\.nuget\\packages\\microsoft.aspnetcore.components.analyzers\\8.0.22\\microsoft.aspnetcore.components.analyzers.8.0.22.nupkg.sha512",

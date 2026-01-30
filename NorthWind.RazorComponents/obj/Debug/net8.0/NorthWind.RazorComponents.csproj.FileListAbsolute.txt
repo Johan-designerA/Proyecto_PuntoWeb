@@ -35,3 +35,6 @@ C:\Users\user\OneDrive\Documentos\Deberes de Diseño Web\NorthWind\NorthWind.Raz
 C:\Users\user\OneDrive\Documentos\Deberes de Diseño Web\NorthWind\NorthWind.RazorComponents\obj\Debug\net8.0\refint\NorthWind.RazorComponents.dll
 C:\Users\user\OneDrive\Documentos\Deberes de Diseño Web\NorthWind\NorthWind.RazorComponents\obj\Debug\net8.0\NorthWind.RazorComponents.pdb
 C:\Users\user\OneDrive\Documentos\Deberes de Diseño Web\NorthWind\NorthWind.RazorComponents\obj\Debug\net8.0\ref\NorthWind.RazorComponents.dll
+C:\Users\user\OneDrive\Documentos\Deberes de Diseño Web\NorthWind\NorthWind.RazorComponents\bin\Debug\net8.0\NorthWind.Validation.Entities.dll
+C:\Users\user\OneDrive\Documentos\Deberes de Diseño Web\NorthWind\NorthWind.RazorComponents\bin\Debug\net8.0\NorthWind.Validation.Entities.pdb
+C:\Users\user\OneDrive\Documentos\Deberes de Diseño Web\NorthWind\NorthWind.RazorComponents\obj\Debug\net8.0\NorthWin.412EB7B9.Up2Date

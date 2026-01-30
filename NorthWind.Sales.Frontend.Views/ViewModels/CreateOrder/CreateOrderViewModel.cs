@@ -1,8 +1,11 @@
 ﻿
 namespace NorthWind.Sales.Frontend.Views.ViewModels.CreateOrder;
 
-public class CreateOrderViewModel(ICreateOrderGateway gateway)
+public class CreateOrderViewModel(ICreateOrderGateway gateway,
+IModelValidatorHub<CreateOrderViewModel> validator)
 {
+    public IModelValidatorHub<CreateOrderViewModel> Validator => validator;
+
     #region Propiedades relacionadas a CreateOrderDto
     public string CustomerId { get; set; }
     public string ShipAddress { get; set; }

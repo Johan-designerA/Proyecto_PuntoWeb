@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("NorthWind.Sales.BlazorClient")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+cbd67f1b69a9296940dc70b1ee0463415bdccc42")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+619a84b7b57c1ffdc283e6232c1c494ee3bcafa6")]
 [assembly: System.Reflection.AssemblyProductAttribute("NorthWind.Sales.BlazorClient")]
 [assembly: System.Reflection.AssemblyTitleAttribute("NorthWind.Sales.BlazorClient")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

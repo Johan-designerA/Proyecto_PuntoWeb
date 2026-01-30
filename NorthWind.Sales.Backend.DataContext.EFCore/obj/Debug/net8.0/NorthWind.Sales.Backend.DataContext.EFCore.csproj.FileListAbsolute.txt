@@ -42,3 +42,5 @@ C:\Users\user\OneDrive\Documentos\Deberes de Diseño Web\NorthWind\NorthWind.Sal
 C:\Users\user\OneDrive\Documentos\Deberes de Diseño Web\NorthWind\NorthWind.Sales.Backend.DataContext.EFCore\obj\Debug\net8.0\NorthWind.Sales.Backend.DataContext.EFCore.pdb
 C:\Users\user\OneDrive\Documentos\Deberes de Diseño Web\NorthWind\NorthWind.Sales.Backend.DataContext.EFCore\obj\Debug\net8.0\NorthWind.Sales.Backend.DataContext.EFCore.genruntimeconfig.cache
 C:\Users\user\OneDrive\Documentos\Deberes de Diseño Web\NorthWind\NorthWind.Sales.Backend.DataContext.EFCore\obj\Debug\net8.0\ref\NorthWind.Sales.Backend.DataContext.EFCore.dll
+C:\Users\user\OneDrive\Documentos\Deberes de Diseño Web\NorthWind\NorthWind.Sales.Backend.DataContext.EFCore\bin\Debug\net8.0\NorthWind.Validation.Entities.dll
+C:\Users\user\OneDrive\Documentos\Deberes de Diseño Web\NorthWind\NorthWind.Sales.Backend.DataContext.EFCore\bin\Debug\net8.0\NorthWind.Validation.Entities.pdb

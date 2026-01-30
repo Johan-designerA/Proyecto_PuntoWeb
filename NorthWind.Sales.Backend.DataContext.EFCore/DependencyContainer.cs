@@ -9,6 +9,8 @@ public static class DependencyContainer
 
         services.AddScoped<INorthWindSalesCommandDataContext, NorthWindSalesCommandsDataContext>();
 
+        services.AddScoped<INorthWindSalesQueriesDataContext,NorthWindSalesQueriesDataContext>();
+
         return services;
     }
 }

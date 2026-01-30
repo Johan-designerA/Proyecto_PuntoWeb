@@ -9,10 +9,20 @@
       "NorthWind.Sales.Frontend.IoC/1.0.0": {
         "dependencies": {
           "NorthWind.Sales.Frontend.Views": "1.0.0",
-          "NorthWind.Sales.Frontend.WebApiGateways": "1.0.0"
+          "NorthWind.Sales.Frontend.WebApiGateways": "1.0.0",
+          "NorthWind.Sales.Validators.Entities": "1.0.0",
+          "NorthWind.ValidationService.FluentValidation": "1.0.0"
         },
         "runtime": {
           "NorthWind.Sales.Frontend.IoC.dll": {}
+        }
+      },
+      "FluentValidation/11.9.0": {
+        "runtime": {
+          "lib/net8.0/FluentValidation.dll": {
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.9.0.0"
+          }
         }
       },
       "Microsoft.AspNetCore.Authorization/8.0.22": {
@@ -255,7 +265,8 @@
       },
       "NorthWind.RazorComponents/1.0.0": {
         "dependencies": {
-          "Microsoft.AspNetCore.Components.Web": "8.0.22"
+          "Microsoft.AspNetCore.Components.Web": "8.0.22",
+          "NorthWind.Validation.Entities": "1.0.0"
         },
         "runtime": {
           "NorthWind.RazorComponents.dll": {
@@ -308,6 +319,41 @@
             "fileVersion": "1.0.0.0"
           }
         }
+      },
+      "NorthWind.Sales.Validators.Entities/1.0.0": {
+        "dependencies": {
+          "NorthWind.Sales.Entities": "1.0.0",
+          "NorthWind.Validation.Entities": "1.0.0"
+        },
+        "runtime": {
+          "NorthWind.Sales.Validators.Entities.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "NorthWind.Validation.Entities/1.0.0": {
+        "dependencies": {
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "9.0.10"
+        },
+        "runtime": {
+          "NorthWind.Validation.Entities.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "NorthWind.ValidationService.FluentValidation/1.0.0": {
+        "dependencies": {
+          "FluentValidation": "11.9.0",
+          "NorthWind.Validation.Entities": "1.0.0"
+        },
+        "runtime": {
+          "NorthWind.ValidationService.FluentValidation.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
       }
     }
   },
@@ -316,6 +362,13 @@
       "type": "project",
       "serviceable": false,
       "sha512": ""
+    },
+    "FluentValidation/11.9.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-VneVlTvwYDkfHV5av3QrQ0amALgrLX6LV94wlYyEsh0B/klJBW7C8y2eAtj5tOZ3jH6CAVpr4s1ZGgew/QWyig==",
+      "path": "fluentvalidation/11.9.0",
+      "hashPath": "fluentvalidation.11.9.0.nupkg.sha512"
     },
     "Microsoft.AspNetCore.Authorization/8.0.22": {
       "type": "package",
@@ -485,6 +538,21 @@
       "sha512": ""
     },
     "NorthWind.Sales.Frontend.WebApiGateways/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "NorthWind.Sales.Validators.Entities/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "NorthWind.Validation.Entities/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "NorthWind.ValidationService.FluentValidation/1.0.0": {
       "type": "project",
       "serviceable": false,
       "sha512": ""

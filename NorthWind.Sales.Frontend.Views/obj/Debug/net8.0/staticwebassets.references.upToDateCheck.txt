@@ -10,3 +10,6 @@ C:\Users\user\OneDrive\Documentos\Deberes de Diseño Web\NorthWind\NorthWind.Raz
 C:\Users\user\OneDrive\Documentos\Deberes de Diseño Web\NorthWind\NorthWind.RazorComponents\obj\Debug\net8.0\staticwebassets.build.json
 C:\Users\user\OneDrive\Documentos\Deberes de Diseño Web\NorthWind\NorthWind.RazorComponents\obj\Debug\net8.0\staticwebassets.build.json
 C:\Users\user\OneDrive\Documentos\Deberes de Diseño Web\NorthWind\NorthWind.RazorComponents\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\user\OneDrive\Documentos\Deberes de Diseño Web\NorthWind\NorthWind.RazorComponents\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\user\OneDrive\Documentos\Deberes de Diseño Web\NorthWind\NorthWind.RazorComponents\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\user\OneDrive\Documentos\Deberes de Diseño Web\NorthWind\NorthWind.RazorComponents\obj\Debug\net8.0\staticwebassets.build.json

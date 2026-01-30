@@ -18,7 +18,11 @@ internal class CreateOrderGateway(HttpClient client) : ICreateOrderGateway
         {
             OrderId = await Response.Content.ReadFromJsonAsync<int>();
         }
-
+        else
+        {
+            throw new HttpRequestException(
+                    await Response.Content.ReadAsStringAsync());
+        }
         return OrderId;
     }
 }

@@ -19,7 +19,9 @@ public static class DependencyContainer
         services.AddUseCaseServices()
             .AddRepositories()
             .AddDataContexts(configureDBOptions)
-            .AddPresenters();
+            .AddPresenters()
+            .AddValidationService()
+            .AddValidators();
 
         return services;
     }
