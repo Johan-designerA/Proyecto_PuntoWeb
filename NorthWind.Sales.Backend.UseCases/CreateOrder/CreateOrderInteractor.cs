@@ -1,4 +1,5 @@
-﻿namespace NorthWind.Sales.Backend.UseCases.CreateOrder;
+﻿
+namespace NorthWind.Sales.Backend.UseCases.CreateOrder;
 
 /// <summary>
 /// El código de la clase "CreateOrderInteractor" recibe los servicios (clases, interfaces) mediante
@@ -7,11 +8,14 @@
 /// <param name="ouputPort"></param>
 /// <param name="repository"></param>
 internal class CreateOrderInteractor(ICreateOrderOuputPort ouputPort, ICommandsRepository repository, IModelValidatorHub<CreateOrderDto> modelValidatorHub,
-IDomainEventHub<SpecialOrderCreatedEvent> domainEventHub) : ICreateOrderInputPort
+IDomainEventHub<SpecialOrderCreatedEvent> domainEventHub,
+IDomainLogger domainLogger) : ICreateOrderInputPort
 {
     public async Task Handle(CreateOrderDto orderDto)
     {
         await GuardModel.AgainstNotValid(modelValidatorHub, orderDto);
+
+        await domainLogger.LogInformation(new DomainLog(CreateOrderMessages.StartingPurchaseOrderCreation));
 
         //  Transformar de Dto a Agreggate
         // Permite crear un objeto de tipo: OrderAggregate a partir de los datos
@@ -26,6 +30,8 @@ IDomainEventHub<SpecialOrderCreatedEvent> domainEventHub) : ICreateOrderInputPor
         //  IUnitOfWork
         //  Realizar la persistencia de los datos
         await repository.SaveChanges();
+
+        await domainLogger.LogInformation(new DomainLog(string.Format(CreateOrderMessages.PurchaseOrderCreatedTemplate, Order.Id)));
 
         // Regresar el id de la orden por medio de la invocación método "Handle" del OutputPort
         // 

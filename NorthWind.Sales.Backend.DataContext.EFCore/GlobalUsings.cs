@@ -11,3 +11,4 @@ global using Microsoft.Extensions.DependencyInjection;
 global using NorthWind.Sales.Backend.DataContext.EFCore.Services;
 global using NorthWind.Exceptions.Entities.Exceptions;
 global using NorthWind.Sales.Backend.DataContext.EFCore.Guards;
+global using Microsoft.EntityFrameworkCore.Design;

@@ -12,7 +12,7 @@ using NorthWind.Sales.Backend.DataContext.EFCore.DataContexts;
 namespace NorthWind.Sales.Backend.DataContext.EFCore.Migrations
 {
     [DbContext(typeof(NorthWindContext))]
-    [Migration("20260130014934_InitialCreate")]
+    [Migration("20260130153535_InitialCreate")]
     partial class InitialCreate
     {
         /// <inheritdoc />

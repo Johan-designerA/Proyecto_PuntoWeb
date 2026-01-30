@@ -12,4 +12,6 @@ global using NorthWind.Sales.Backend.UseCases.CreateOrder;
 global using NorthWind.Sales.Backend.BusinessObjects.ValueObjects;
 global using NorthWind.Events.Entities.Interfaces;
 global using NorthWind.Entities.Interfaces;
+global using NorthWind.DomainLogs.Entities.Interfaces;
+global using NorthWind.DomainLogs.Entities.ValueObjects;
 

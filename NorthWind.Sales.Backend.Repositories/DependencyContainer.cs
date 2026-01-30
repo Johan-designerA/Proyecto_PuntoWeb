@@ -8,6 +8,7 @@ public static class DependencyContainer
         // Clase que implementa la interfaz: CommandsRepository
         services.AddScoped<ICommandsRepository, CommandsRepository>();
         services.AddScoped<IQueriesRepository, QueriesRepository>();
+        services.AddScoped<IDomainLogsRepository, DomainLogsRepository>();
         // Agregar el servicio al contenedor de dependencias
         return services;
     }
