@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2012/06/nuspec.xsd">
+  <metadata>
+    <id>NorthWind.Result.Entities</id>
+    <version>1.0.0</version>
+    <authors>NorthWind.Result.Entities</authors>
+    <description>Package Description</description>
+    <repository type="git" commit="dc9f75b87dcf74b1329a5f19e360e941f024ce09" />
+    <dependencies>
+      <group targetFramework="net8.0" />
+    </dependencies>
+  </metadata>
+  <files>
+    <file src="C:\Users\user\OneDrive\Documentos\Deberes de Diseño Web\NorthWind\NorthWind.Result.Entities\bin\Release\net8.0\NorthWind.Result.Entities.dll" target="lib\net8.0\NorthWind.Result.Entities.dll" />
+  </files>
+</package>

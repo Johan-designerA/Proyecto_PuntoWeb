@@ -1,10 +1,11 @@
 {
   "version": 2,
-  "dgSpecHash": "z2ua25vaosI=",
+  "dgSpecHash": "J/1t07JCCIQ=",
   "success": true,
   "projectFilePath": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Diseño Web\\NorthWind\\NorthWind.Sales.Backend.UseCases\\NorthWind.Sales.Backend.UseCases.csproj",
   "expectedPackageFiles": [
-    "C:\\Users\\user\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\9.0.9\\microsoft.extensions.dependencyinjection.abstractions.9.0.9.nupkg.sha512"
+    "C:\\Users\\user\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\9.0.9\\microsoft.extensions.dependencyinjection.abstractions.9.0.9.nupkg.sha512",
+    "C:\\Users\\user\\.nuget\\packages\\northwind.validation.entities\\1.0.0\\northwind.validation.entities.1.0.0.nupkg.sha512"
   ],
   "logs": []
 }

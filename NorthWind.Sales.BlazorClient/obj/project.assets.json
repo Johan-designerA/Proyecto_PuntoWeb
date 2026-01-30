@@ -537,6 +537,35 @@
           "build/Microsoft.NET.Sdk.WebAssembly.Pack.targets": {}
         }
       },
+      "NorthWind.Membership.Entities/1.0.1": {
+        "type": "package",
+        "dependencies": {
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "9.0.9",
+          "NorthWind.Validation.Entities": "1.0.0"
+        },
+        "compile": {
+          "lib/net8.0/NorthWind.Membership.Entities.dll": {}
+        },
+        "runtime": {
+          "lib/net8.0/NorthWind.Membership.Entities.dll": {}
+        }
+      },
+      "NorthWind.Membership.Frontend.RazorViews/1.0.1": {
+        "type": "package",
+        "dependencies": {
+          "Microsoft.AspNetCore.Components.Web": "8.0.22",
+          "Microsoft.Extensions.Http": "9.0.9",
+          "NorthWind.HttpDelegatingHandlers": "1.0.0",
+          "NorthWind.Membership.Entities": "1.0.1",
+          "NorthWind.RazorComponents": "1.0.0"
+        },
+        "compile": {
+          "lib/net8.0/NorthWind.Membership.Frontend.RazorViews.dll": {}
+        },
+        "runtime": {
+          "lib/net8.0/NorthWind.Membership.Frontend.RazorViews.dll": {}
+        }
+      },
       "System.Diagnostics.DiagnosticSource/9.0.10": {
         "type": "package",
         "compile": {
@@ -623,6 +652,7 @@
         "type": "project",
         "framework": ".NETCoreApp,Version=v8.0",
         "dependencies": {
+          "NorthWind.Membership.Frontend.RazorViews": "1.0.1",
           "NorthWind.Sales.Frontend.Views": "1.0.0",
           "NorthWind.Sales.Frontend.WebApiGateways": "1.0.0",
           "NorthWind.Sales.Validators.Entities": "1.0.0",
@@ -1244,6 +1274,35 @@
           "build/Microsoft.NET.Sdk.WebAssembly.Pack.targets": {}
         }
       },
+      "NorthWind.Membership.Entities/1.0.1": {
+        "type": "package",
+        "dependencies": {
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "9.0.9",
+          "NorthWind.Validation.Entities": "1.0.0"
+        },
+        "compile": {
+          "lib/net8.0/NorthWind.Membership.Entities.dll": {}
+        },
+        "runtime": {
+          "lib/net8.0/NorthWind.Membership.Entities.dll": {}
+        }
+      },
+      "NorthWind.Membership.Frontend.RazorViews/1.0.1": {
+        "type": "package",
+        "dependencies": {
+          "Microsoft.AspNetCore.Components.Web": "8.0.22",
+          "Microsoft.Extensions.Http": "9.0.9",
+          "NorthWind.HttpDelegatingHandlers": "1.0.0",
+          "NorthWind.Membership.Entities": "1.0.1",
+          "NorthWind.RazorComponents": "1.0.0"
+        },
+        "compile": {
+          "lib/net8.0/NorthWind.Membership.Frontend.RazorViews.dll": {}
+        },
+        "runtime": {
+          "lib/net8.0/NorthWind.Membership.Frontend.RazorViews.dll": {}
+        }
+      },
       "System.Diagnostics.DiagnosticSource/9.0.10": {
         "type": "package",
         "compile": {
@@ -1330,6 +1389,7 @@
         "type": "project",
         "framework": ".NETCoreApp,Version=v8.0",
         "dependencies": {
+          "NorthWind.Membership.Frontend.RazorViews": "1.0.1",
           "NorthWind.Sales.Frontend.Views": "1.0.0",
           "NorthWind.Sales.Frontend.WebApiGateways": "1.0.0",
           "NorthWind.Sales.Validators.Entities": "1.0.0",
@@ -2436,6 +2496,28 @@
         "tools/net472/Microsoft.NET.WebAssembly.Webcil.dll"
       ]
     },
+    "NorthWind.Membership.Entities/1.0.1": {
+      "sha512": "WqNvDVuTntdO5ShgR34/emxs4KY2yrt6Hy4BvPEBOEglQcl9mgLuvrJpG3E0Ak/i/Ul1EMb4nV3U/2tL+ECUqA==",
+      "type": "package",
+      "path": "northwind.membership.entities/1.0.1",
+      "files": [
+        ".nupkg.metadata",
+        "lib/net8.0/NorthWind.Membership.Entities.dll",
+        "northwind.membership.entities.1.0.1.nupkg.sha512",
+        "northwind.membership.entities.nuspec"
+      ]
+    },
+    "NorthWind.Membership.Frontend.RazorViews/1.0.1": {
+      "sha512": "TSjBaKxZiz9F2/4GFJL/4FLeUjT6gUaGYgOHO/SJIAlEiBxoHEawq6s1yjCOo6ue7buQTAEglFEWJr9HB7Ab1w==",
+      "type": "package",
+      "path": "northwind.membership.frontend.razorviews/1.0.1",
+      "files": [
+        ".nupkg.metadata",
+        "lib/net8.0/NorthWind.Membership.Frontend.RazorViews.dll",
+        "northwind.membership.frontend.razorviews.1.0.1.nupkg.sha512",
+        "northwind.membership.frontend.razorviews.nuspec"
+      ]
+    },
     "System.Diagnostics.DiagnosticSource/9.0.10": {
       "sha512": "uIpKiKp7EWlYZBK71jYP+maGYjDY9YTi/FxBlZoqDzM1ZHZB7gLqUm4jHvRFwaKfR1/Lrt2rQih9LGPIKyNEow==",
       "type": "package",
@@ -2577,6 +2659,7 @@
         "net8.0"
       ],
       "sources": {
+        "C:\\NorthWind.Packages": {},
         "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
         "https://api.nuget.org/v3/index.json": {}
       },

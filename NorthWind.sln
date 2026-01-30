@@ -87,6 +87,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NorthWind.Transactions.Enti
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NorthWind.UserServices", "NorthWind.UserServices\NorthWind.UserServices.csproj", "{5AABD77F-6C12-4DF1-988F-7823DD9065F9}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NorthWind.Result.Entities", "NorthWind.Result.Entities\NorthWind.Result.Entities.csproj", "{F27EA4EB-11CA-45CE-BF7C-6BA563D27563}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -197,6 +199,10 @@ Global
 		{5AABD77F-6C12-4DF1-988F-7823DD9065F9}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{5AABD77F-6C12-4DF1-988F-7823DD9065F9}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{5AABD77F-6C12-4DF1-988F-7823DD9065F9}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F27EA4EB-11CA-45CE-BF7C-6BA563D27563}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F27EA4EB-11CA-45CE-BF7C-6BA563D27563}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F27EA4EB-11CA-45CE-BF7C-6BA563D27563}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F27EA4EB-11CA-45CE-BF7C-6BA563D27563}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
@@ -240,6 +246,7 @@ Global
 		{18DD2D45-7E3D-4D09-90D4-D7A3B487A45E} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
 		{671A4179-698C-4004-B909-3DF537ACE0AF} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
 		{5AABD77F-6C12-4DF1-988F-7823DD9065F9} = {88AE9C21-2F5D-4020-970E-AA4AA63B0D94}
+		{F27EA4EB-11CA-45CE-BF7C-6BA563D27563} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
 	EndGlobalSection
 	GlobalSection(ExtensibilityGlobals) = postSolution
 		SolutionGuid = {AB4BD0F3-2817-4E22-96A6-45CF1E892214}

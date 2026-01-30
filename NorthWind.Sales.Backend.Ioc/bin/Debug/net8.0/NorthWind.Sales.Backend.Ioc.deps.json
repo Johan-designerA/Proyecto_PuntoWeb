@@ -9,6 +9,7 @@
       "NorthWind.Sales.Backend.Ioc/1.0.0": {
         "dependencies": {
           "Microsoft.Extensions.DependencyInjection.Abstractions": "9.0.10",
+          "NorthWind.Membership.Backend.AspNetIdentity": "1.0.0",
           "NorthWind.Sales.Backend.Controllers": "1.0.0",
           "NorthWind.Sales.Backend.DataContext.EFCore": "1.0.0",
           "NorthWind.Sales.Backend.Presenters": "1.0.0",
@@ -59,6 +60,37 @@
           "lib/net8.0/FluentValidation.dll": {
             "assemblyVersion": "11.0.0.0",
             "fileVersion": "11.9.0.0"
+          }
+        }
+      },
+      "Microsoft.AspNetCore.Cryptography.Internal/8.0.23": {
+        "runtime": {
+          "lib/net8.0/Microsoft.AspNetCore.Cryptography.Internal.dll": {
+            "assemblyVersion": "8.0.0.0",
+            "fileVersion": "8.0.2325.60905"
+          }
+        }
+      },
+      "Microsoft.AspNetCore.Cryptography.KeyDerivation/8.0.23": {
+        "dependencies": {
+          "Microsoft.AspNetCore.Cryptography.Internal": "8.0.23"
+        },
+        "runtime": {
+          "lib/net8.0/Microsoft.AspNetCore.Cryptography.KeyDerivation.dll": {
+            "assemblyVersion": "8.0.0.0",
+            "fileVersion": "8.0.2325.60905"
+          }
+        }
+      },
+      "Microsoft.AspNetCore.Identity.EntityFrameworkCore/8.0.23": {
+        "dependencies": {
+          "Microsoft.EntityFrameworkCore.Relational": "9.0.10",
+          "Microsoft.Extensions.Identity.Stores": "8.0.23"
+        },
+        "runtime": {
+          "lib/net8.0/Microsoft.AspNetCore.Identity.EntityFrameworkCore.dll": {
+            "assemblyVersion": "8.0.23.0",
+            "fileVersion": "8.0.2325.60905"
           }
         }
       },
@@ -236,6 +268,32 @@
           }
         }
       },
+      "Microsoft.Extensions.Identity.Core/8.0.23": {
+        "dependencies": {
+          "Microsoft.AspNetCore.Cryptography.KeyDerivation": "8.0.23",
+          "Microsoft.Extensions.Logging": "9.0.10",
+          "Microsoft.Extensions.Options": "9.0.10"
+        },
+        "runtime": {
+          "lib/net8.0/Microsoft.Extensions.Identity.Core.dll": {
+            "assemblyVersion": "8.0.0.0",
+            "fileVersion": "8.0.2325.60905"
+          }
+        }
+      },
+      "Microsoft.Extensions.Identity.Stores/8.0.23": {
+        "dependencies": {
+          "Microsoft.Extensions.Caching.Abstractions": "9.0.10",
+          "Microsoft.Extensions.Identity.Core": "8.0.23",
+          "Microsoft.Extensions.Logging": "9.0.10"
+        },
+        "runtime": {
+          "lib/net8.0/Microsoft.Extensions.Identity.Stores.dll": {
+            "assemblyVersion": "8.0.0.0",
+            "fileVersion": "8.0.2325.60905"
+          }
+        }
+      },
       "Microsoft.Extensions.Logging/9.0.10": {
         "dependencies": {
           "Microsoft.Extensions.DependencyInjection": "9.0.10",
@@ -393,6 +451,51 @@
             "assetType": "runtime",
             "assemblyVersion": "6.0.0.0",
             "fileVersion": "6.0.21.52210"
+          }
+        }
+      },
+      "NorthWind.Membership.Backend.AspNetIdentity/1.0.0": {
+        "dependencies": {
+          "Microsoft.AspNetCore.Identity.EntityFrameworkCore": "8.0.23",
+          "Microsoft.EntityFrameworkCore.SqlServer": "9.0.10",
+          "NorthWind.Membership.Backend.Core": "1.0.0"
+        },
+        "runtime": {
+          "lib/net8.0/NorthWind.Membership.Backend.AspNetIdentity.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "NorthWind.Membership.Backend.Core/1.0.0": {
+        "dependencies": {
+          "NorthWind.Membership.Entities": "1.0.1",
+          "NorthWind.Result.Entities": "1.0.0"
+        },
+        "runtime": {
+          "lib/net8.0/NorthWind.Membership.Backend.Core.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "NorthWind.Membership.Entities/1.0.1": {
+        "dependencies": {
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "9.0.10",
+          "NorthWind.Validation.Entities": "1.0.0"
+        },
+        "runtime": {
+          "lib/net8.0/NorthWind.Membership.Entities.dll": {
+            "assemblyVersion": "1.0.1.0",
+            "fileVersion": "1.0.1.0"
+          }
+        }
+      },
+      "NorthWind.Result.Entities/1.0.0": {
+        "runtime": {
+          "lib/net8.0/NorthWind.Result.Entities.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
           }
         }
       },
@@ -810,6 +913,27 @@
       "path": "fluentvalidation/11.9.0",
       "hashPath": "fluentvalidation.11.9.0.nupkg.sha512"
     },
+    "Microsoft.AspNetCore.Cryptography.Internal/8.0.23": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-7RehDBaqkThrjG4dRC3LmNhOB+0bYyzrZJD8Vp1sTVLOUoA3u53xTfNjj4FE6BwlNvkj1nA7EGRbff43SVdcOA==",
+      "path": "microsoft.aspnetcore.cryptography.internal/8.0.23",
+      "hashPath": "microsoft.aspnetcore.cryptography.internal.8.0.23.nupkg.sha512"
+    },
+    "Microsoft.AspNetCore.Cryptography.KeyDerivation/8.0.23": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-0b68NqyOARkmclLudu/8xlkDwC374NLNRQW9iJSfYKgKlfcuEVnemqNdW9hfIIq2iNbX0//+S0GXiZNGSzrx/g==",
+      "path": "microsoft.aspnetcore.cryptography.keyderivation/8.0.23",
+      "hashPath": "microsoft.aspnetcore.cryptography.keyderivation.8.0.23.nupkg.sha512"
+    },
+    "Microsoft.AspNetCore.Identity.EntityFrameworkCore/8.0.23": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-8tTL+BHyNbROcp70izY0HIURpMa8UnF29nOTj/WfAyXHIp8AzykOAEcPoLP1F96tpfnRWY7/e9D9giiXjeOQMw==",
+      "path": "microsoft.aspnetcore.identity.entityframeworkcore/8.0.23",
+      "hashPath": "microsoft.aspnetcore.identity.entityframeworkcore.8.0.23.nupkg.sha512"
+    },
     "Microsoft.Bcl.AsyncInterfaces/1.1.1": {
       "type": "package",
       "serviceable": true,
@@ -893,6 +1017,20 @@
       "sha512": "sha512-r9waLiOPe9ZF1PvzUT+RDoHvpMmY8MW+lb4lqjYGObwKpnyPMLI3odVvlmshwuZcdoHynsGWOrCPA0hxZ63lIA==",
       "path": "microsoft.extensions.dependencyinjection.abstractions/9.0.10",
       "hashPath": "microsoft.extensions.dependencyinjection.abstractions.9.0.10.nupkg.sha512"
+    },
+    "Microsoft.Extensions.Identity.Core/8.0.23": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-XphbT3ThZIHxIG2AcUXAFCH7JsRkTSXb/V5Prt+QRsm4FuEB7MO5pOvME7QCjwrqg2SKqUPMV8yjpCEBz+rvAg==",
+      "path": "microsoft.extensions.identity.core/8.0.23",
+      "hashPath": "microsoft.extensions.identity.core.8.0.23.nupkg.sha512"
+    },
+    "Microsoft.Extensions.Identity.Stores/8.0.23": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-+MTAOo+Tmyp8SigrCAG9gmLFMb84rBKIFbkm5SQiTtb+5ODKy2LXgpGSVZq3fk1MlEYzods0FhDZpQ/u4AUepw==",
+      "path": "microsoft.extensions.identity.stores/8.0.23",
+      "hashPath": "microsoft.extensions.identity.stores.8.0.23.nupkg.sha512"
     },
     "Microsoft.Extensions.Logging/9.0.10": {
       "type": "package",
@@ -991,6 +1129,34 @@
       "sha512": "sha512-hqTM5628jSsQiv+HGpiq3WKBl2c8v1KZfby2J6Pr7pEPlK9waPdgEO6b8A/+/xn/yZ9ulv8HuqK71ONy2tg67A==",
       "path": "microsoft.win32.systemevents/6.0.0",
       "hashPath": "microsoft.win32.systemevents.6.0.0.nupkg.sha512"
+    },
+    "NorthWind.Membership.Backend.AspNetIdentity/1.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-mJ7BokysXf91uH6N7W5mpNSHAqcmbp7R3O7v/7gaVwBDZrAVq9wB97xLHFAlxnaBEo9cU//Iq51t1RdAyptaGg==",
+      "path": "northwind.membership.backend.aspnetidentity/1.0.0",
+      "hashPath": "northwind.membership.backend.aspnetidentity.1.0.0.nupkg.sha512"
+    },
+    "NorthWind.Membership.Backend.Core/1.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-Arbl07myOANflvhYD6P2xFYq24vjnZ6aHAkEuATlKtPsbsKucnULpJ6XhbzcUgFWAFs9F5MpIJZDpanOSLs8eQ==",
+      "path": "northwind.membership.backend.core/1.0.0",
+      "hashPath": "northwind.membership.backend.core.1.0.0.nupkg.sha512"
+    },
+    "NorthWind.Membership.Entities/1.0.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-WqNvDVuTntdO5ShgR34/emxs4KY2yrt6Hy4BvPEBOEglQcl9mgLuvrJpG3E0Ak/i/Ul1EMb4nV3U/2tL+ECUqA==",
+      "path": "northwind.membership.entities/1.0.1",
+      "hashPath": "northwind.membership.entities.1.0.1.nupkg.sha512"
+    },
+    "NorthWind.Result.Entities/1.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-s5+cOXv4kCD68l0aWndRm42QPld2rT1TxU8Tg/O3w5Sriy55ib4MuHprjdNJnKehACi/zdogvwmn4Cgc+fYmRA==",
+      "path": "northwind.result.entities/1.0.0",
+      "hashPath": "northwind.result.entities.1.0.0.nupkg.sha512"
     },
     "System.ClientModel/1.0.0": {
       "type": "package",

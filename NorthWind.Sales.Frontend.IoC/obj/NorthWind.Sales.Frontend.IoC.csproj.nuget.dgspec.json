@@ -25,6 +25,7 @@
           "net8.0"
         ],
         "sources": {
+          "C:\\NorthWind.Packages": {},
           "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
           "https://api.nuget.org/v3/index.json": {}
         },
@@ -94,6 +95,7 @@
           "net8.0"
         ],
         "sources": {
+          "C:\\NorthWind.Packages": {},
           "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
           "https://api.nuget.org/v3/index.json": {}
         },
@@ -169,6 +171,7 @@
           "net8.0"
         ],
         "sources": {
+          "C:\\NorthWind.Packages": {},
           "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
           "https://api.nuget.org/v3/index.json": {}
         },
@@ -234,6 +237,7 @@
           "net8.0"
         ],
         "sources": {
+          "C:\\NorthWind.Packages": {},
           "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
           "https://api.nuget.org/v3/index.json": {}
         },
@@ -303,6 +307,7 @@
           "net8.0"
         ],
         "sources": {
+          "C:\\NorthWind.Packages": {},
           "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
           "https://api.nuget.org/v3/index.json": {}
         },
@@ -340,6 +345,12 @@
       "frameworks": {
         "net8.0": {
           "targetAlias": "net8.0",
+          "dependencies": {
+            "NorthWind.Membership.Frontend.RazorViews": {
+              "target": "Package",
+              "version": "[1.0.1, )"
+            }
+          },
           "imports": [
             "net461",
             "net462",
@@ -381,6 +392,7 @@
           "net8.0"
         ],
         "sources": {
+          "C:\\NorthWind.Packages": {},
           "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
           "https://api.nuget.org/v3/index.json": {}
         },
@@ -459,6 +471,7 @@
           "net8.0"
         ],
         "sources": {
+          "C:\\NorthWind.Packages": {},
           "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
           "https://api.nuget.org/v3/index.json": {}
         },
@@ -541,6 +554,7 @@
           "net8.0"
         ],
         "sources": {
+          "C:\\NorthWind.Packages": {},
           "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
           "https://api.nuget.org/v3/index.json": {}
         },
@@ -613,6 +627,7 @@
           "net8.0"
         ],
         "sources": {
+          "C:\\NorthWind.Packages": {},
           "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
           "https://api.nuget.org/v3/index.json": {}
         },
@@ -684,6 +699,7 @@
           "net8.0"
         ],
         "sources": {
+          "C:\\NorthWind.Packages": {},
           "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
           "https://api.nuget.org/v3/index.json": {}
         },

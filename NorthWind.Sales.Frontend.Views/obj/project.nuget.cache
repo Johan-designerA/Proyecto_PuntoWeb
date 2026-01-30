@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "dgSpecHash": "leH0c6FrIsU=",
+  "dgSpecHash": "94NtbymkmrM=",
   "success": true,
   "projectFilePath": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Diseño Web\\NorthWind\\NorthWind.Sales.Frontend.Views\\NorthWind.Sales.Frontend.Views.csproj",
   "expectedPackageFiles": [
@@ -16,7 +16,9 @@
     "C:\\Users\\user\\.nuget\\packages\\microsoft.extensions.options\\8.0.2\\microsoft.extensions.options.8.0.2.nupkg.sha512",
     "C:\\Users\\user\\.nuget\\packages\\microsoft.extensions.primitives\\8.0.0\\microsoft.extensions.primitives.8.0.0.nupkg.sha512",
     "C:\\Users\\user\\.nuget\\packages\\microsoft.jsinterop\\8.0.22\\microsoft.jsinterop.8.0.22.nupkg.sha512",
-    "C:\\Users\\user\\.nuget\\packages\\system.io.pipelines\\8.0.0\\system.io.pipelines.8.0.0.nupkg.sha512"
+    "C:\\Users\\user\\.nuget\\packages\\system.io.pipelines\\8.0.0\\system.io.pipelines.8.0.0.nupkg.sha512",
+    "C:\\Users\\user\\.nuget\\packages\\northwind.razorcomponents\\1.0.0\\northwind.razorcomponents.1.0.0.nupkg.sha512",
+    "C:\\Users\\user\\.nuget\\packages\\northwind.validation.entities\\1.0.0\\northwind.validation.entities.1.0.0.nupkg.sha512"
   ],
   "logs": []
 }

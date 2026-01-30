@@ -1,4 +1,5 @@
-﻿namespace NorthWind.Sales.WebApi;
+﻿
+namespace NorthWind.Sales.WebApi;
 // Clase auxiliar para configurar los servicios del proyecto.
 internal static class Startup
 {
@@ -18,9 +19,12 @@ internal static class Startup
             dbObtions =>
                 builder.Configuration.GetSection(DBOptions.SectionKey)
                 .Bind(dbObtions),
-              smtpOptions =>
-               builder.Configuration.GetSection(SmtpOptions.SectionKey)
-                 .Bind(smtpOptions));
+            smtpOptions =>
+                builder.Configuration.GetSection(SmtpOptions.SectionKey)
+                .Bind(smtpOptions),
+            membershipDBOptions =>
+                builder.Configuration.GetSection(MembershipDBOptions.SectionKey)
+                .Bind(membershipDBOptions));
         // Agregar el soport para CORS para que clientes que se ejecutan en el navegador Web
         // (como por ejemplo: React, Vue, Angular, Svelte, Solid, Next, Blazor, etc) puedan
         // utilizar la Web API

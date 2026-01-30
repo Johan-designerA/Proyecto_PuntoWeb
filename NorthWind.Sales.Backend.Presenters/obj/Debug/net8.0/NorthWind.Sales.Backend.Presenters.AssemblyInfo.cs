@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("NorthWind.Sales.Backend.Presenters")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+06e9b9141e3834a15db1e3ba10c0f13ed45bf1bd")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+dc9f75b87dcf74b1329a5f19e360e941f024ce09")]
 [assembly: System.Reflection.AssemblyProductAttribute("NorthWind.Sales.Backend.Presenters")]
 [assembly: System.Reflection.AssemblyTitleAttribute("NorthWind.Sales.Backend.Presenters")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
