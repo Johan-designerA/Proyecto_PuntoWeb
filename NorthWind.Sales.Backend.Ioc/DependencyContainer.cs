@@ -21,7 +21,8 @@ public static class DependencyContainer
             .AddUnhandledExceptionHandler()
             .AddEventServices()
             .AddMailServices(configureSmtpOptions)
-            .AddDomainLogsServices();
+            .AddDomainLogsServices()
+            .AddTransactionServices();
 
         return services;
     }

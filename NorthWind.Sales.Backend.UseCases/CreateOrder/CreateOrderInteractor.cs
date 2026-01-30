@@ -9,7 +9,7 @@ namespace NorthWind.Sales.Backend.UseCases.CreateOrder;
 /// <param name="repository"></param>
 internal class CreateOrderInteractor(ICreateOrderOuputPort ouputPort, ICommandsRepository repository, IModelValidatorHub<CreateOrderDto> modelValidatorHub,
 IDomainEventHub<SpecialOrderCreatedEvent> domainEventHub,
-IDomainLogger domainLogger) : ICreateOrderInputPort
+IDomainLogger domainLogger,IDomainTransaction domainTransaction) : ICreateOrderInputPort
 {
     public async Task Handle(CreateOrderDto orderDto)
     {
@@ -21,27 +21,44 @@ IDomainLogger domainLogger) : ICreateOrderInputPort
         // Permite crear un objeto de tipo: OrderAggregate a partir de los datos
         // de entrada que recibe como parametro en Dto (CreateOrderDto)
         OrderAggregate Order = OrderAggregate.From(orderDto);
-        
 
-        // Crear la orden
-        // ICommandsRepository//insert
-        await repository.CreateOrder(Order);
-      
-        //  IUnitOfWork
-        //  Realizar la persistencia de los datos
-        await repository.SaveChanges();
-
-        await domainLogger.LogInformation(new DomainLog(string.Format(CreateOrderMessages.PurchaseOrderCreatedTemplate, Order.Id)));
-
-        // Regresar el id de la orden por medio de la invocación método "Handle" del OutputPort
-        // 
-        await ouputPort.Handle(Order);
-
-        if (Order.OrderDetails.Count > 3)
+        try
         {
-            await domainEventHub.Raise(
-            new SpecialOrderCreatedEvent(
-            Order.Id, Order.OrderDetails.Count));
+            // Iniciar la transacción
+            domainTransaction.BeginTransaction();
+
+            // Crear la orden
+            // ICommandsRepository//insert
+            await repository.CreateOrder(Order);
+
+            //  IUnitOfWork
+            //  Realizar la persistencia de los datos
+            await repository.SaveChanges();
+
+            await domainLogger.LogInformation(new DomainLog(string.Format(CreateOrderMessages.PurchaseOrderCreatedTemplate, Order.Id)));
+
+            // Regresar el id de la orden por medio de la invocación método "Handle" del OutputPort
+            // 
+            await ouputPort.Handle(Order);
+
+            if (Order.OrderDetails.Count > 3)
+            {
+                await domainEventHub.Raise(
+                new SpecialOrderCreatedEvent(
+                Order.Id, Order.OrderDetails.Count));
+            }
+            // Aceptar la transacción
+            domainTransaction.CommitTransaction();
+        }
+        catch
+        {
+            // Cancelar la transacción
+            domainTransaction.RollbackTransaction();
+            string Information = string.Format(
+            CreateOrderMessages.OrderCreationCancelledTemplate,
+            Order.Id);
+            await domainLogger.LogInformation(new DomainLog(Information));
+            throw;
         }
     }
 }

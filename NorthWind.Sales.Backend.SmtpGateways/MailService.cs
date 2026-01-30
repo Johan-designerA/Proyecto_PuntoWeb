@@ -28,6 +28,7 @@ ILogger<MailService> logger) : IMailService
         catch (Exception ex)
         {
             logger.LogError(ex, ex.Message);
+            throw;
         }
     }
 }

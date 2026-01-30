@@ -54,3 +54,5 @@ C:\Users\user\OneDrive\Documentos\Deberes de Diseño Web\NorthWind\NorthWind.Sal
 C:\Users\user\OneDrive\Documentos\Deberes de Diseño Web\NorthWind\NorthWind.Sales.Backend.DataContext.EFCore\bin\Debug\net8.0\NorthWind.Events.Entities.pdb
 C:\Users\user\OneDrive\Documentos\Deberes de Diseño Web\NorthWind\NorthWind.Sales.Backend.DataContext.EFCore\bin\Debug\net8.0\NorthWind.DomainLogs.Entities.dll
 C:\Users\user\OneDrive\Documentos\Deberes de Diseño Web\NorthWind\NorthWind.Sales.Backend.DataContext.EFCore\bin\Debug\net8.0\NorthWind.DomainLogs.Entities.pdb
+C:\Users\user\OneDrive\Documentos\Deberes de Diseño Web\NorthWind\NorthWind.Sales.Backend.DataContext.EFCore\bin\Debug\net8.0\NorthWind.Transactions.Entities.dll
+C:\Users\user\OneDrive\Documentos\Deberes de Diseño Web\NorthWind\NorthWind.Sales.Backend.DataContext.EFCore\bin\Debug\net8.0\NorthWind.Transactions.Entities.pdb

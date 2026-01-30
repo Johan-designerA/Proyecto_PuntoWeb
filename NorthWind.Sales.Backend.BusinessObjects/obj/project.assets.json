@@ -95,6 +95,19 @@
           "bin/placeholder/NorthWind.Sales.Validators.Entities.dll": {}
         }
       },
+      "NorthWind.Transactions.Entities/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v8.0",
+        "dependencies": {
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "9.0.9"
+        },
+        "compile": {
+          "bin/placeholder/NorthWind.Transactions.Entities.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/NorthWind.Transactions.Entities.dll": {}
+        }
+      },
       "NorthWind.Validation.Entities/1.0.0": {
         "type": "project",
         "framework": ".NETCoreApp,Version=v8.0",
@@ -171,6 +184,11 @@
       "path": "../NorthWind.Sales.Validators.Entities/NorthWind.Sales.Validators.Entities.csproj",
       "msbuildProject": "../NorthWind.Sales.Validators.Entities/NorthWind.Sales.Validators.Entities.csproj"
     },
+    "NorthWind.Transactions.Entities/1.0.0": {
+      "type": "project",
+      "path": "../NorthWind.Transactions.Entities/NorthWind.Transactions.Entities.csproj",
+      "msbuildProject": "../NorthWind.Transactions.Entities/NorthWind.Transactions.Entities.csproj"
+    },
     "NorthWind.Validation.Entities/1.0.0": {
       "type": "project",
       "path": "../NorthWind.Validation.Entities/NorthWind.Validation.Entities.csproj",
@@ -184,6 +202,7 @@
       "NorthWind.Events.Entities >= 1.0.0",
       "NorthWind.Exceptions.Entities >= 1.0.0",
       "NorthWind.Sales.Entities >= 1.0.0",
+      "NorthWind.Transactions.Entities >= 1.0.0",
       "NorthWind.Validation.Entities >= 1.0.0"
     ]
   },
@@ -233,6 +252,9 @@
             },
             "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Diseño Web\\NorthWind\\NorthWind.Sales.Entities\\NorthWind.Sales.Entities.csproj": {
               "projectPath": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Diseño Web\\NorthWind\\NorthWind.Sales.Entities\\NorthWind.Sales.Entities.csproj"
+            },
+            "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Diseño Web\\NorthWind\\NorthWind.Transactions.Entities\\NorthWind.Transactions.Entities.csproj": {
+              "projectPath": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Diseño Web\\NorthWind\\NorthWind.Transactions.Entities\\NorthWind.Transactions.Entities.csproj"
             },
             "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Diseño Web\\NorthWind\\NorthWind.Validation.Entities\\NorthWind.Validation.Entities.csproj": {
               "projectPath": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Diseño Web\\NorthWind\\NorthWind.Validation.Entities\\NorthWind.Validation.Entities.csproj"
