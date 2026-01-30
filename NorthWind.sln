@@ -1,7 +1,7 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
-# Visual Studio Version 17
-VisualStudioVersion = 17.14.36414.22
+# Visual Studio Version 18
+VisualStudioVersion = 18.3.11312.210 d18.3
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "1.Enterprise Business Rules", "1.Enterprise Business Rules", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
 EndProject
@@ -54,6 +54,14 @@ EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Views", "Views", "{197191B3-7EA3-4D10-A700-5D874EAABAED}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NorthWind.RazorComponents", "NorthWind.RazorComponents\NorthWind.RazorComponents.csproj", "{7AC17D88-630C-45F7-9902-A93B6A994CA0}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NorthWind.Sales.Frontend.Views", "NorthWind.Sales.Frontend.Views\NorthWind.Sales.Frontend.Views.csproj", "{824D0A30-B8AA-4FC5-B193-ADB380A3C6EE}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NorthWind.Sales.Frontend.IoC", "NorthWind.Sales.Frontend.IoC\NorthWind.Sales.Frontend.IoC.csproj", "{17B98D55-1713-438D-9918-36E7E2DC38F9}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NorthWind.Sales.BlazorClient", "NorthWind.Sales.BlazorClient\NorthWind.Sales.BlazorClient.csproj", "{F27A085D-EEF3-42EC-8523-E146096C3025}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NorthWind.Validation.Entities", "NorthWind.Validation.Entities\NorthWind.Validation.Entities.csproj", "{42A5D5E3-A8DB-4783-A845-2EFF6A1116BD}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -109,6 +117,22 @@ Global
 		{7AC17D88-630C-45F7-9902-A93B6A994CA0}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{7AC17D88-630C-45F7-9902-A93B6A994CA0}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{7AC17D88-630C-45F7-9902-A93B6A994CA0}.Release|Any CPU.Build.0 = Release|Any CPU
+		{824D0A30-B8AA-4FC5-B193-ADB380A3C6EE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{824D0A30-B8AA-4FC5-B193-ADB380A3C6EE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{824D0A30-B8AA-4FC5-B193-ADB380A3C6EE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{824D0A30-B8AA-4FC5-B193-ADB380A3C6EE}.Release|Any CPU.Build.0 = Release|Any CPU
+		{17B98D55-1713-438D-9918-36E7E2DC38F9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{17B98D55-1713-438D-9918-36E7E2DC38F9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{17B98D55-1713-438D-9918-36E7E2DC38F9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{17B98D55-1713-438D-9918-36E7E2DC38F9}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F27A085D-EEF3-42EC-8523-E146096C3025}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F27A085D-EEF3-42EC-8523-E146096C3025}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F27A085D-EEF3-42EC-8523-E146096C3025}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F27A085D-EEF3-42EC-8523-E146096C3025}.Release|Any CPU.Build.0 = Release|Any CPU
+		{42A5D5E3-A8DB-4783-A845-2EFF6A1116BD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{42A5D5E3-A8DB-4783-A845-2EFF6A1116BD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{42A5D5E3-A8DB-4783-A845-2EFF6A1116BD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{42A5D5E3-A8DB-4783-A845-2EFF6A1116BD}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
@@ -136,6 +160,10 @@ Global
 		{FBB283E2-DB8C-3049-B1B0-62261297D7FC} = {A777B215-5C20-4159-B2FB-1A5AE91712D6}
 		{197191B3-7EA3-4D10-A700-5D874EAABAED} = {A4C58732-C7C8-4C06-9595-86C13E04B11A}
 		{7AC17D88-630C-45F7-9902-A93B6A994CA0} = {197191B3-7EA3-4D10-A700-5D874EAABAED}
+		{824D0A30-B8AA-4FC5-B193-ADB380A3C6EE} = {197191B3-7EA3-4D10-A700-5D874EAABAED}
+		{17B98D55-1713-438D-9918-36E7E2DC38F9} = {C91AE368-09E7-4D4B-9A6B-C690F6996A30}
+		{F27A085D-EEF3-42EC-8523-E146096C3025} = {6EA4F2C7-4657-4331-8683-DAAB2DE97D14}
+		{42A5D5E3-A8DB-4783-A845-2EFF6A1116BD} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
 	EndGlobalSection
 	GlobalSection(ExtensibilityGlobals) = postSolution
 		SolutionGuid = {AB4BD0F3-2817-4E22-96A6-45CF1E892214}
