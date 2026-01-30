@@ -10,7 +10,8 @@ INorthWindDomainLogsDataContext context) : IDomainLogsRepository
         await context.AddLogAsync(new Entities.DomainLog
         {
             CreatedDate = log.DateTime,
-            Information = log.Information
+            Information = log.Information,
+            UserName = log.UserName
         });
     }
     public async Task SaveChanges() =>

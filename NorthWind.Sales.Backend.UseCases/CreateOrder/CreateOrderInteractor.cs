@@ -9,13 +9,18 @@ namespace NorthWind.Sales.Backend.UseCases.CreateOrder;
 /// <param name="repository"></param>
 internal class CreateOrderInteractor(ICreateOrderOuputPort ouputPort, ICommandsRepository repository, IModelValidatorHub<CreateOrderDto> modelValidatorHub,
 IDomainEventHub<SpecialOrderCreatedEvent> domainEventHub,
-IDomainLogger domainLogger,IDomainTransaction domainTransaction) : ICreateOrderInputPort
+IDomainLogger domainLogger,IDomainTransaction domainTransaction,
+IUserService userService) : ICreateOrderInputPort
 {
     public async Task Handle(CreateOrderDto orderDto)
     {
+        GuardUser.AgainstUnauthenticated(userService);
+
         await GuardModel.AgainstNotValid(modelValidatorHub, orderDto);
 
-        await domainLogger.LogInformation(new DomainLog(CreateOrderMessages.StartingPurchaseOrderCreation));
+        await domainLogger.LogInformation(
+            new DomainLog(CreateOrderMessages.StartingPurchaseOrderCreation,
+            userService.UserName));
 
         //  Transformar de Dto a Agreggate
         // Permite crear un objeto de tipo: OrderAggregate a partir de los datos
@@ -35,7 +40,10 @@ IDomainLogger domainLogger,IDomainTransaction domainTransaction) : ICreateOrderI
             //  Realizar la persistencia de los datos
             await repository.SaveChanges();
 
-            await domainLogger.LogInformation(new DomainLog(string.Format(CreateOrderMessages.PurchaseOrderCreatedTemplate, Order.Id)));
+            await domainLogger.LogInformation(
+                new DomainLog(string.Format(
+                    CreateOrderMessages.PurchaseOrderCreatedTemplate,
+                    Order.Id), userService.UserName));
 
             // Regresar el id de la orden por medio de la invocación método "Handle" del OutputPort
             // 
@@ -57,7 +65,8 @@ IDomainLogger domainLogger,IDomainTransaction domainTransaction) : ICreateOrderI
             string Information = string.Format(
             CreateOrderMessages.OrderCreationCancelledTemplate,
             Order.Id);
-            await domainLogger.LogInformation(new DomainLog(Information));
+            await domainLogger.LogInformation(
+                new DomainLog(Information, userService.UserName));
             throw;
         }
     }

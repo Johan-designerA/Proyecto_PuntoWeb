@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("NorthWind.Validation.Entities")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c4ccd85525e70d641119f9781222d2caec50d366")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+06e9b9141e3834a15db1e3ba10c0f13ed45bf1bd")]
 [assembly: System.Reflection.AssemblyProductAttribute("NorthWind.Validation.Entities")]
 [assembly: System.Reflection.AssemblyTitleAttribute("NorthWind.Validation.Entities")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

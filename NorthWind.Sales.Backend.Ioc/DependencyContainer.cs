@@ -1,6 +1,5 @@
 ﻿
 namespace NorthWind.Sales.Backend.Ioc;
-
 public static class DependencyContainer
 {
     public static IServiceCollection AddNorthWindSalesServices (this IServiceCollection services,
@@ -18,11 +17,13 @@ public static class DependencyContainer
             .AddValidators()
             .AddValidationExceptionHandler()
             .AddUpdateExceptionHandler()
+            .AddUnauthorizedAccessExceptionHandler()
             .AddUnhandledExceptionHandler()
             .AddEventServices()
             .AddMailServices(configureSmtpOptions)
             .AddDomainLogsServices()
-            .AddTransactionServices();
+            .AddTransactionServices()
+            .AddUserServices();
 
         return services;
     }
