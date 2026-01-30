@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("NorthWind.Exceptions.Entities")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+ebf56eead6fc97563387f4b7b083a0e45ede4ad8")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+e6701f1f615b0952088653aa0ccae2fdd4e387fd")]
 [assembly: System.Reflection.AssemblyProductAttribute("NorthWind.Exceptions.Entities")]
 [assembly: System.Reflection.AssemblyTitleAttribute("NorthWind.Exceptions.Entities")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

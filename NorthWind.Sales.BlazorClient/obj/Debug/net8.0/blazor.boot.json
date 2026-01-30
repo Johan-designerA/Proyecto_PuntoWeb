@@ -1,7 +1,7 @@
 {
   "mainAssemblyName": "NorthWind.Sales.BlazorClient",
   "resources": {
-    "hash": "sha256-QrE4CTT5lSHiTxAX1P74GqdQpz8dDfI8jX4TOvjCS3Y=",
+    "hash": "sha256-D0CjCiwpROhrwr30veDTQzsxwb67QjgCm2aEBbo1A38=",
     "jsModuleNative": {
       "dotnet.native.js": "sha256-vtotCeXt2UD6oc459laJT32vBgigZ+eLoUmdeFkvYDk="
     },
@@ -214,30 +214,30 @@
       "mscorlib.wasm": "sha256-K9gNrsN9UmPqLs6J/FrkiKpmkVGnHjjqUsc7YGvesCY=",
       "netstandard.wasm": "sha256-4emjlXLM9qW3t2tlII20SDylBgG4ueI0wy9nh5FMd8g=",
       "System.Private.CoreLib.wasm": "sha256-2DN4v7I/tabltDEPdIO8sDBB0tY8zOm+0CvHbMssXW4=",
-      "NorthWind.HttpDelegatingHandlers.wasm": "sha256-iCfdA3Cx/fTHHPJjHNKpwe74JlAYKkKVG78KZZQLG4E=",
-      "NorthWind.RazorComponents.wasm": "sha256-jxfCwXaWjm1LD7lPwm2DJ1DwvBH0cX+3N9EiTfBoUBQ=",
+      "NorthWind.HttpDelegatingHandlers.wasm": "sha256-Jw+dP8S+ojL3vrYv4/DP2acePQbQhlKvCK11pRNl38w=",
+      "NorthWind.RazorComponents.wasm": "sha256-rBREc6J+LfymjUfOj9TYWPC0kDoqoXEJHx9MqrwUq2M=",
       "NorthWind.Sales.Entities.wasm": "sha256-6NcH1/Mijl70GhNCvs1jdLx/pkcUOBeiQV3jEkwYwx8=",
       "NorthWind.Sales.Frontend.BusinnessObjects.wasm": "sha256-x9Y6DFmSXvoCM6niaysTXOzKYpCx54EowKkMx4ZGMuc=",
-      "NorthWind.Sales.Frontend.IoC.wasm": "sha256-ZPzaU0CZI/xV7SSMDePHggfESvXVMrBkR/sq+8KNpU4=",
-      "NorthWind.Sales.Frontend.Views.wasm": "sha256-YR9xH3X5T4Tc/qh0BxRoH1nfwaJ4HZ6Oy4mxRNaAeI8=",
-      "NorthWind.Sales.Frontend.WebApiGateways.wasm": "sha256-80bhDVIb6qC8MtFm0dIuIGDPC6jZruXjJCaGw1dK9qk=",
-      "NorthWind.Sales.Validators.Entities.wasm": "sha256-k+bnG5koLNRt4xvljBRm+fnJ4fo/UMHt59s6wUlUeZg=",
-      "NorthWind.Validation.Entities.wasm": "sha256-cUrPQkp4FVzV3H60sZwnrw5brATRl3aZyZOOmZh+Q+w=",
-      "NorthWind.ValidationService.FluentValidation.wasm": "sha256-rMK6LnePYCAdPps7LpkzhwHn9oZfZTkrZA2WmS4O+8s=",
-      "NorthWind.Sales.BlazorClient.wasm": "sha256-Tird10oU9j5v0/bW1YTUV8G5NEh6u0/L9hLe02tw648="
+      "NorthWind.Sales.Frontend.IoC.wasm": "sha256-OWwyqmvX6MNZfK3U1/I4C4bcVnlTRmXCjhP4HXczfGE=",
+      "NorthWind.Sales.Frontend.Views.wasm": "sha256-je5kqxVoNA9W1fsM39c4p54j+hLlFCVTbV5jKAsZ1jg=",
+      "NorthWind.Sales.Frontend.WebApiGateways.wasm": "sha256-8ZbeeB10a28jIHb8vmm2ugl4MRWQgc24bKlgnZ1nXB0=",
+      "NorthWind.Sales.Validators.Entities.wasm": "sha256-1Kp7YABoQGGsjyWsri43ye8pdG9KTegM6Q3MB+JLnFM=",
+      "NorthWind.Validation.Entities.wasm": "sha256-sKztZl/R0RUM8Rtj0zAttjaUcHD+Eem+dzxV/+RMo4U=",
+      "NorthWind.ValidationService.FluentValidation.wasm": "sha256-Rt0gFVP2R0KemcmOtehKEyx+3GuE/7mZxHD1/ZVixHE=",
+      "NorthWind.Sales.BlazorClient.wasm": "sha256-SJFTU2TxDvjCEl7NrD8vmnvMEunj3oVNT0lfSsq6zgI="
     },
     "pdb": {
-      "NorthWind.Sales.Frontend.IoC.pdb": "sha256-fjhgXIs5t4/O+SvNiYzU0scVLP2ZWnxH3y+AqmvbeIA=",
-      "NorthWind.HttpDelegatingHandlers.pdb": "sha256-vPnkWPv9pDPfnd7Wye4xea5NT8rLmaZmDVtfkhOlQWk=",
-      "NorthWind.RazorComponents.pdb": "sha256-WSUWMh64n38a9sYtOidRhQQ+R830ueMPbJBw7tNWSWE=",
+      "NorthWind.Sales.Frontend.IoC.pdb": "sha256-mRW9fpwp1rt5+M5FPX8zMQVzOKsuGVvylK3A6JeRl2I=",
+      "NorthWind.HttpDelegatingHandlers.pdb": "sha256-X3ECqUhCjbY38LkNgjsIHwBsB1KKYuffd5J5LwtwXHg=",
+      "NorthWind.RazorComponents.pdb": "sha256-ybGZOTnpfgGilDXTePpngc5p47efxZlP+1Vkb0uL4Sg=",
       "NorthWind.Sales.Entities.pdb": "sha256-QkzZL3kabFdXSjmg1I7mqlPf7FP0NTqHHhKOhXWburQ=",
       "NorthWind.Sales.Frontend.BusinnessObjects.pdb": "sha256-S4LbPyrglFVs6CbSHbimhZnjSaqDz7m6WPWp35FN2us=",
-      "NorthWind.Sales.Frontend.Views.pdb": "sha256-7gLfxYmomXDnBOhwr2raL/b4gMw2vLqGJ9VoffwYIBs=",
-      "NorthWind.Sales.Frontend.WebApiGateways.pdb": "sha256-SLzQrvERJF3h4n3oYcPwAGhQf8oGgZvFu2bR+hO7HvA=",
-      "NorthWind.Sales.Validators.Entities.pdb": "sha256-UmDlKvp8uXyOWDEHh9OiuEKgEPofCFllwA5/Zp22jmw=",
-      "NorthWind.Validation.Entities.pdb": "sha256-zpRXcBLoW5wJ6PaXSK439ui1m4XSL6pnAhw77VZkreI=",
-      "NorthWind.ValidationService.FluentValidation.pdb": "sha256-fV683s7f+b4Gsmvui4RYSt/QFFyMMvGLH9bp5HcLnuE=",
-      "NorthWind.Sales.BlazorClient.pdb": "sha256-qyDHcgrfVT3L2OzklCxufEHxLsk0ddLg3rYTHxb6uUI="
+      "NorthWind.Sales.Frontend.Views.pdb": "sha256-Ptaxodw7KKG+qsFe8uezuezU3fSxZaeqsRMpWQpVf68=",
+      "NorthWind.Sales.Frontend.WebApiGateways.pdb": "sha256-l8xx2yvROWKVc0o41tP/RQ549T7rHRjKrjer3y2r8YE=",
+      "NorthWind.Sales.Validators.Entities.pdb": "sha256-cC9PuVI8SutXyL4yFlJcW7tNtfI9c0jHSrFgNt7X/k4=",
+      "NorthWind.Validation.Entities.pdb": "sha256-ojiqfe+MfrNp7m3jov+ugPmcK4VOZyWWkWDfbyyDoHQ=",
+      "NorthWind.ValidationService.FluentValidation.pdb": "sha256-cqyP1ySY6LZpH2gJ5vBwZjxMmaQLHQhgsWY9UzuSDdk=",
+      "NorthWind.Sales.BlazorClient.pdb": "sha256-VWxj+RSNLib+7CyAxINoazzRf5xcQjo6USU+wvIDtyE="
     }
   },
   "cacheBootResources": true,

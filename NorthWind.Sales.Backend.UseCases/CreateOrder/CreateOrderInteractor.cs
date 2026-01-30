@@ -6,7 +6,8 @@
 /// </summary>
 /// <param name="ouputPort"></param>
 /// <param name="repository"></param>
-internal class CreateOrderInteractor(ICreateOrderOuputPort ouputPort, ICommandsRepository repository, IModelValidatorHub<CreateOrderDto> modelValidatorHub) : ICreateOrderInputPort
+internal class CreateOrderInteractor(ICreateOrderOuputPort ouputPort, ICommandsRepository repository, IModelValidatorHub<CreateOrderDto> modelValidatorHub,
+IDomainEventHub<SpecialOrderCreatedEvent> domainEventHub) : ICreateOrderInputPort
 {
     public async Task Handle(CreateOrderDto orderDto)
     {
@@ -29,6 +30,13 @@ internal class CreateOrderInteractor(ICreateOrderOuputPort ouputPort, ICommandsR
         // Regresar el id de la orden por medio de la invocación método "Handle" del OutputPort
         // 
         await ouputPort.Handle(Order);
+
+        if (Order.OrderDetails.Count > 3)
+        {
+            await domainEventHub.Raise(
+            new SpecialOrderCreatedEvent(
+            Order.Id, Order.OrderDetails.Count));
+        }
     }
 }
 

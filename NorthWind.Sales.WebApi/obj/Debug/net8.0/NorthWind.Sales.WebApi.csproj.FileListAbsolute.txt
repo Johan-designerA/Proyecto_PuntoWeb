@@ -220,3 +220,9 @@ C:\Users\user\OneDrive\Documentos\Deberes de Diseño Web\NorthWind\NorthWind.Sal
 C:\Users\user\OneDrive\Documentos\Deberes de Diseño Web\NorthWind\NorthWind.Sales.WebApi\bin\Debug\net8.0\NorthWind.ValidationService.FluentValidation.pdb
 C:\Users\user\OneDrive\Documentos\Deberes de Diseño Web\NorthWind\NorthWind.Sales.WebApi\bin\Debug\net8.0\NorthWind.Exceptions.Entities.dll
 C:\Users\user\OneDrive\Documentos\Deberes de Diseño Web\NorthWind\NorthWind.Sales.WebApi\bin\Debug\net8.0\NorthWind.Exceptions.Entities.pdb
+C:\Users\user\OneDrive\Documentos\Deberes de Diseño Web\NorthWind\NorthWind.Sales.WebApi\bin\Debug\net8.0\NorthWind.Entities.dll
+C:\Users\user\OneDrive\Documentos\Deberes de Diseño Web\NorthWind\NorthWind.Sales.WebApi\bin\Debug\net8.0\NorthWind.Entities.pdb
+C:\Users\user\OneDrive\Documentos\Deberes de Diseño Web\NorthWind\NorthWind.Sales.WebApi\bin\Debug\net8.0\NorthWind.Events.Entities.dll
+C:\Users\user\OneDrive\Documentos\Deberes de Diseño Web\NorthWind\NorthWind.Sales.WebApi\bin\Debug\net8.0\NorthWind.Sales.Backend.SmtpGateways.dll
+C:\Users\user\OneDrive\Documentos\Deberes de Diseño Web\NorthWind\NorthWind.Sales.WebApi\bin\Debug\net8.0\NorthWind.Events.Entities.pdb
+C:\Users\user\OneDrive\Documentos\Deberes de Diseño Web\NorthWind\NorthWind.Sales.WebApi\bin\Debug\net8.0\NorthWind.Sales.Backend.SmtpGateways.pdb

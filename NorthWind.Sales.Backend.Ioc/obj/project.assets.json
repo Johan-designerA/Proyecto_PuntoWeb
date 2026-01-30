@@ -1017,6 +1017,29 @@
           }
         }
       },
+      "NorthWind.Entities/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v8.0",
+        "compile": {
+          "bin/placeholder/NorthWind.Entities.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/NorthWind.Entities.dll": {}
+        }
+      },
+      "NorthWind.Events.Entities/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v8.0",
+        "dependencies": {
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "9.0.9"
+        },
+        "compile": {
+          "bin/placeholder/NorthWind.Events.Entities.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/NorthWind.Events.Entities.dll": {}
+        }
+      },
       "NorthWind.Exceptions.Entities/1.0.0": {
         "type": "project",
         "framework": ".NETCoreApp,Version=v8.0",
@@ -1037,6 +1060,8 @@
         "type": "project",
         "framework": ".NETCoreApp,Version=v8.0",
         "dependencies": {
+          "NorthWind.Entities": "1.0.0",
+          "NorthWind.Events.Entities": "1.0.0",
           "NorthWind.Exceptions.Entities": "1.0.0",
           "NorthWind.Sales.Entities": "1.0.0",
           "NorthWind.Validation.Entities": "1.0.0"
@@ -1105,6 +1130,19 @@
         },
         "runtime": {
           "bin/placeholder/NorthWind.Sales.Backend.Repositories.dll": {}
+        }
+      },
+      "NorthWind.Sales.Backend.SmtpGateways/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v8.0",
+        "dependencies": {
+          "NorthWind.Sales.Backend.BusinessObjects": "1.0.0"
+        },
+        "compile": {
+          "bin/placeholder/NorthWind.Sales.Backend.SmtpGateways.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/NorthWind.Sales.Backend.SmtpGateways.dll": {}
         }
       },
       "NorthWind.Sales.Backend.UseCases/1.0.0": {
@@ -2982,6 +3020,16 @@
         "useSharedDesignerContext.txt"
       ]
     },
+    "NorthWind.Entities/1.0.0": {
+      "type": "project",
+      "path": "../NorthWind.Entities/NorthWind.Entities.csproj",
+      "msbuildProject": "../NorthWind.Entities/NorthWind.Entities.csproj"
+    },
+    "NorthWind.Events.Entities/1.0.0": {
+      "type": "project",
+      "path": "../NorthWind.Events.Entities/NorthWind.Events.Entities.csproj",
+      "msbuildProject": "../NorthWind.Events.Entities/NorthWind.Events.Entities.csproj"
+    },
     "NorthWind.Exceptions.Entities/1.0.0": {
       "type": "project",
       "path": "../NorthWind.Exceptions.Entities/NorthWind.Exceptions.Entities.csproj",
@@ -3011,6 +3059,11 @@
       "type": "project",
       "path": "../NorthWind.Sales.Backend.Repositories/NorthWind.Sales.Backend.Repositories.csproj",
       "msbuildProject": "../NorthWind.Sales.Backend.Repositories/NorthWind.Sales.Backend.Repositories.csproj"
+    },
+    "NorthWind.Sales.Backend.SmtpGateways/1.0.0": {
+      "type": "project",
+      "path": "../NorthWind.Sales.Backend.SmtpGateways/NorthWind.Sales.Backend.SmtpGateways.csproj",
+      "msbuildProject": "../NorthWind.Sales.Backend.SmtpGateways/NorthWind.Sales.Backend.SmtpGateways.csproj"
     },
     "NorthWind.Sales.Backend.UseCases/1.0.0": {
       "type": "project",
@@ -3045,6 +3098,7 @@
       "NorthWind.Sales.Backend.DataContext.EFCore >= 1.0.0",
       "NorthWind.Sales.Backend.Presenters >= 1.0.0",
       "NorthWind.Sales.Backend.Repositories >= 1.0.0",
+      "NorthWind.Sales.Backend.SmtpGateways >= 1.0.0",
       "NorthWind.Sales.Backend.UseCases >= 1.0.0",
       "NorthWind.Sales.Validators.Entities >= 1.0.0",
       "NorthWind.ValidationService.FluentValidation >= 1.0.0"
@@ -3093,6 +3147,9 @@
             },
             "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Diseño Web\\NorthWind\\NorthWind.Sales.Backend.Repositories\\NorthWind.Sales.Backend.Repositories.csproj": {
               "projectPath": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Diseño Web\\NorthWind\\NorthWind.Sales.Backend.Repositories\\NorthWind.Sales.Backend.Repositories.csproj"
+            },
+            "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Diseño Web\\NorthWind\\NorthWind.Sales.Backend.SmtpGateways\\NorthWind.Sales.Backend.SmtpGateways.csproj": {
+              "projectPath": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Diseño Web\\NorthWind\\NorthWind.Sales.Backend.SmtpGateways\\NorthWind.Sales.Backend.SmtpGateways.csproj"
             },
             "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Diseño Web\\NorthWind\\NorthWind.Sales.Backend.UseCases\\NorthWind.Sales.Backend.UseCases.csproj": {
               "projectPath": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Diseño Web\\NorthWind\\NorthWind.Sales.Backend.UseCases\\NorthWind.Sales.Backend.UseCases.csproj"

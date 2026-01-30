@@ -1,8 +1,4 @@
 ﻿namespace NorthWind.Sales.WebApi;
-
-using NorthWind.Sales.Backend.DataContext.EFCore.Options;
-using NorthWind.Sales.Backend.Ioc;
-using Swashbuckle.AspNetCore;
 // Clase auxiliar para configurar los servicios del proyecto.
 internal static class Startup
 {
@@ -18,10 +14,13 @@ internal static class Startup
         builder.Services.AddSwaggerGen();
 
         // Registrar los servicios de la aplicación
-        builder.Services.AddNorthWindSalesServices(dbOptions => builder.Configuration
-        .GetSection(DBOptions.SectionKey)
-        .Bind(dbOptions));    
-
+        builder.Services.AddNorthWindSalesServices(
+            dbObtions =>
+                builder.Configuration.GetSection(DBOptions.SectionKey)
+                .Bind(dbObtions),
+              smtpOptions =>
+               builder.Configuration.GetSection(SmtpOptions.SectionKey)
+                 .Bind(smtpOptions));
         // Agregar el soport para CORS para que clientes que se ejecutan en el navegador Web
         // (como por ejemplo: React, Vue, Angular, Svelte, Solid, Next, Blazor, etc) puedan
         // utilizar la Web API

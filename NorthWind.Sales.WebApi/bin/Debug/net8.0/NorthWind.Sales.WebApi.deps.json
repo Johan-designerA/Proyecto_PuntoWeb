@@ -623,6 +623,25 @@
           }
         }
       },
+      "NorthWind.Entities/1.0.0": {
+        "runtime": {
+          "NorthWind.Entities.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "NorthWind.Events.Entities/1.0.0": {
+        "dependencies": {
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "9.0.10"
+        },
+        "runtime": {
+          "NorthWind.Events.Entities.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
       "NorthWind.Exceptions.Entities/1.0.0": {
         "dependencies": {
           "NorthWind.Sales.Validators.Entities": "1.0.0"
@@ -636,6 +655,8 @@
       },
       "NorthWind.Sales.Backend.BusinessObjects/1.0.0": {
         "dependencies": {
+          "NorthWind.Entities": "1.0.0",
+          "NorthWind.Events.Entities": "1.0.0",
           "NorthWind.Exceptions.Entities": "1.0.0",
           "NorthWind.Sales.Entities": "1.0.0",
           "NorthWind.Validation.Entities": "1.0.0"
@@ -678,6 +699,7 @@
           "NorthWind.Sales.Backend.DataContext.EFCore": "1.0.0",
           "NorthWind.Sales.Backend.Presenters": "1.0.0",
           "NorthWind.Sales.Backend.Repositories": "1.0.0",
+          "NorthWind.Sales.Backend.SmtpGateways": "1.0.0",
           "NorthWind.Sales.Backend.UseCases": "1.0.0",
           "NorthWind.Sales.Validators.Entities": "1.0.0",
           "NorthWind.ValidationService.FluentValidation": "1.0.0"
@@ -708,6 +730,17 @@
         },
         "runtime": {
           "NorthWind.Sales.Backend.Repositories.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "NorthWind.Sales.Backend.SmtpGateways/1.0.0": {
+        "dependencies": {
+          "NorthWind.Sales.Backend.BusinessObjects": "1.0.0"
+        },
+        "runtime": {
+          "NorthWind.Sales.Backend.SmtpGateways.dll": {
             "assemblyVersion": "1.0.0.0",
             "fileVersion": "1.0.0.0"
           }
@@ -1112,6 +1145,16 @@
       "path": "system.windows.extensions/6.0.0",
       "hashPath": "system.windows.extensions.6.0.0.nupkg.sha512"
     },
+    "NorthWind.Entities/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "NorthWind.Events.Entities/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
     "NorthWind.Exceptions.Entities/1.0.0": {
       "type": "project",
       "serviceable": false,
@@ -1143,6 +1186,11 @@
       "sha512": ""
     },
     "NorthWind.Sales.Backend.Repositories/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "NorthWind.Sales.Backend.SmtpGateways/1.0.0": {
       "type": "project",
       "serviceable": false,
       "sha512": ""

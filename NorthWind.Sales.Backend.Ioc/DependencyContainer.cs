@@ -1,16 +1,10 @@
-﻿using Microsoft.Extensions.DependencyInjection;
-using NorthWind.Sales.Backend.DataContext.EFCore;
-using NorthWind.Sales.Backend.DataContext.EFCore.Options;
-using NorthWind.Sales.Backend.Presenters;
-using NorthWind.Sales.Backend.Repositories;
-using NorthWind.Sales.Backend.UseCases;
-
+﻿
 namespace NorthWind.Sales.Backend.Ioc;
 
 public static class DependencyContainer
 {
     public static IServiceCollection AddNorthWindSalesServices (this IServiceCollection services,
-        Action<DBOptions> configureDBOptions)
+        Action<DBOptions> configureDBOptions, Action<SmtpOptions> configureSmtpOptions)
     {
         // Agregar cada uno de los servicios al contenedor global para consolidar los servicios
         // que expone cada uno de los proyectos de la solución Backend.
@@ -24,7 +18,9 @@ public static class DependencyContainer
             .AddValidators()
             .AddValidationExceptionHandler()
             .AddUpdateExceptionHandler()
-            .AddUnhandledExceptionHandler();
+            .AddUnhandledExceptionHandler()
+            .AddEventServices()
+            .AddMailServices(configureSmtpOptions);
 
         return services;
     }

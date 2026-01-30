@@ -30,6 +30,7 @@ public static class DependencyContainer
         services.AddScoped<ICreateOrderInputPort, CreateOrderInteractor>();
         services.AddModelValidator<CreateOrderDto, CreateOrderCustomerValidator>();
         services.AddModelValidator < CreateOrderDto, CreateOrderProductValidator>();
+        services.AddScoped<IDomainEventHandler<SpecialOrderCreatedEvent>,SendEMailWhenSpecialOrderCreatedEventHandler>();
 
         return services;
     }
