@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("NorthWind.Sales.Backend.DataContext.EFCore")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c4ccd85525e70d641119f9781222d2caec50d366")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+be91088f82ee30c8a318bcf6485000f7579a4704")]
 [assembly: System.Reflection.AssemblyProductAttribute("NorthWind.Sales.Backend.DataContext.EFCore")]
 [assembly: System.Reflection.AssemblyTitleAttribute("NorthWind.Sales.Backend.DataContext.EFCore")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

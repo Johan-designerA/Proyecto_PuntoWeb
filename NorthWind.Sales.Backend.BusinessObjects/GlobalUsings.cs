@@ -6,3 +6,5 @@ global using NorthWind.Sales.Backend.BusinessObjects.Aggregates;
 global using NorthWind.Validation.Entities.Interfaces;
 global using NorthWind.Exceptions.Entities.Exceptions;
 global using NorthWind.Entities.Interfaces;
+global using NorthWind.Entities.Abstractions;
+global using System.Linq.Expressions;

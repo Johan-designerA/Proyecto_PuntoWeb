@@ -41,7 +41,7 @@ IDomainLogger domainLogger,IDomainTransaction domainTransaction) : ICreateOrderI
             // 
             await ouputPort.Handle(Order);
 
-            if (Order.OrderDetails.Count > 3)
+            if (new SpecialOrderSpecification().IsSatisfiedBy(Order))
             {
                 await domainEventHub.Raise(
                 new SpecialOrderCreatedEvent(
