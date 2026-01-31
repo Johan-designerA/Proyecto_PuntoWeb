@@ -452,7 +452,7 @@
           "dependencies": {
             "NorthWind.Membership.Frontend.RazorViews": {
               "target": "Package",
-              "version": "[1.0.1, )"
+              "version": "[1.0.2, )"
             }
           },
           "imports": [

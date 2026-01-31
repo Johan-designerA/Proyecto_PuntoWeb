@@ -7,3 +7,4 @@ global using NorthWind.Sales.Backend.SmtpGateways.Options;
 global using NorthWind.Sales.Backend.UseCases;
 global using NorthWind.UserServices;
 global using NorthWind.Membership.Backend.AspNetIdentity.Options;
+global using NorthWind.Membership.Backend.Options;

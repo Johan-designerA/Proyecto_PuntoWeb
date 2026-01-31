@@ -3,7 +3,9 @@ namespace NorthWind.Sales.Backend.Ioc;
 public static class DependencyContainer
 {
     public static IServiceCollection AddNorthWindSalesServices (this IServiceCollection services,
-        Action<DBOptions> configureDBOptions, Action<SmtpOptions> configureSmtpOptions, Action<MembershipDBOptions> configureMembershipDBOptions)
+        Action<DBOptions> configureDBOptions, Action<SmtpOptions> configureSmtpOptions,
+        Action<MembershipDBOptions> configureMembershipDBOptions,
+        Action<JwtOptions> configureJwtOptions)
     {
         // Agregar cada uno de los servicios al contenedor global para consolidar los servicios
         // que expone cada uno de los proyectos de la solución Backend.
@@ -24,7 +26,7 @@ public static class DependencyContainer
             .AddDomainLogsServices()
             .AddTransactionServices()
             .AddUserServices()
-            .AddMembershipCoreServices()
+            .AddMembershipCoreServices(configureJwtOptions)
             .AddMembershipIdentityServices(configureMembershipDBOptions);
 
         return services;
