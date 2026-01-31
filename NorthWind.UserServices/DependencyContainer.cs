@@ -6,7 +6,7 @@ public static class DependencyContainer
     this IServiceCollection services)
     {
         services.AddHttpContextAccessor();
-        services.AddSingleton<IUserService, UserServiceFake>();
+        services.AddSingleton<IUserService, UserService>(); ;
         return services;
     }
 }

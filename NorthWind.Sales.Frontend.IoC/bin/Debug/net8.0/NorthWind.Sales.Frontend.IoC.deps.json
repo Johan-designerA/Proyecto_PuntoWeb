@@ -8,7 +8,6 @@
     ".NETCoreApp,Version=v8.0": {
       "NorthWind.Sales.Frontend.IoC/1.0.0": {
         "dependencies": {
-          "NorthWind.Membership.Frontend.RazorViews": "1.0.2",
           "NorthWind.Sales.Frontend.Views": "1.0.0",
           "NorthWind.Sales.Frontend.WebApiGateways": "1.0.0",
           "NorthWind.Sales.Validators.Entities": "1.0.0",
@@ -26,33 +25,45 @@
           }
         }
       },
-      "Microsoft.AspNetCore.Authorization/8.0.22": {
+      "Microsoft.AspNetCore.Authorization/8.0.23": {
         "dependencies": {
-          "Microsoft.AspNetCore.Metadata": "8.0.22",
+          "Microsoft.AspNetCore.Metadata": "8.0.23",
           "Microsoft.Extensions.Logging.Abstractions": "9.0.10",
           "Microsoft.Extensions.Options": "9.0.10"
         },
         "runtime": {
           "lib/net8.0/Microsoft.AspNetCore.Authorization.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.2225.52808"
+            "fileVersion": "8.0.2325.60905"
           }
         }
       },
-      "Microsoft.AspNetCore.Components/8.0.22": {
+      "Microsoft.AspNetCore.Components/8.0.23": {
         "dependencies": {
-          "Microsoft.AspNetCore.Authorization": "8.0.22"
+          "Microsoft.AspNetCore.Authorization": "8.0.23"
         },
         "runtime": {
           "lib/net8.0/Microsoft.AspNetCore.Components.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.2225.52808"
+            "fileVersion": "8.0.2325.60905"
+          }
+        }
+      },
+      "Microsoft.AspNetCore.Components.Authorization/8.0.23": {
+        "dependencies": {
+          "Microsoft.AspNetCore.Authorization": "8.0.23",
+          "Microsoft.AspNetCore.Components": "8.0.23"
+        },
+        "runtime": {
+          "lib/net8.0/Microsoft.AspNetCore.Components.Authorization.dll": {
+            "assemblyVersion": "8.0.0.0",
+            "fileVersion": "8.0.2325.60905"
           }
         }
       },
       "Microsoft.AspNetCore.Components.Forms/8.0.22": {
         "dependencies": {
-          "Microsoft.AspNetCore.Components": "8.0.22"
+          "Microsoft.AspNetCore.Components": "8.0.23"
         },
         "runtime": {
           "lib/net8.0/Microsoft.AspNetCore.Components.Forms.dll": {
@@ -63,7 +74,7 @@
       },
       "Microsoft.AspNetCore.Components.Web/8.0.22": {
         "dependencies": {
-          "Microsoft.AspNetCore.Components": "8.0.22",
+          "Microsoft.AspNetCore.Components": "8.0.23",
           "Microsoft.AspNetCore.Components.Forms": "8.0.22",
           "Microsoft.Extensions.DependencyInjection": "9.0.10",
           "Microsoft.Extensions.Primitives": "9.0.10",
@@ -77,11 +88,11 @@
           }
         }
       },
-      "Microsoft.AspNetCore.Metadata/8.0.22": {
+      "Microsoft.AspNetCore.Metadata/8.0.23": {
         "runtime": {
           "lib/net8.0/Microsoft.AspNetCore.Metadata.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.2225.52808"
+            "fileVersion": "8.0.2325.60905"
           }
         }
       },
@@ -240,6 +251,48 @@
           }
         }
       },
+      "Microsoft.IdentityModel.Abstractions/8.15.0": {
+        "runtime": {
+          "lib/net8.0/Microsoft.IdentityModel.Abstractions.dll": {
+            "assemblyVersion": "8.15.0.0",
+            "fileVersion": "8.15.0.61118"
+          }
+        }
+      },
+      "Microsoft.IdentityModel.JsonWebTokens/8.15.0": {
+        "dependencies": {
+          "Microsoft.IdentityModel.Tokens": "8.15.0"
+        },
+        "runtime": {
+          "lib/net8.0/Microsoft.IdentityModel.JsonWebTokens.dll": {
+            "assemblyVersion": "8.15.0.0",
+            "fileVersion": "8.15.0.61118"
+          }
+        }
+      },
+      "Microsoft.IdentityModel.Logging/8.15.0": {
+        "dependencies": {
+          "Microsoft.IdentityModel.Abstractions": "8.15.0"
+        },
+        "runtime": {
+          "lib/net8.0/Microsoft.IdentityModel.Logging.dll": {
+            "assemblyVersion": "8.15.0.0",
+            "fileVersion": "8.15.0.61118"
+          }
+        }
+      },
+      "Microsoft.IdentityModel.Tokens/8.15.0": {
+        "dependencies": {
+          "Microsoft.Extensions.Logging.Abstractions": "9.0.10",
+          "Microsoft.IdentityModel.Logging": "8.15.0"
+        },
+        "runtime": {
+          "lib/net8.0/Microsoft.IdentityModel.Tokens.dll": {
+            "assemblyVersion": "8.15.0.0",
+            "fileVersion": "8.15.0.61118"
+          }
+        }
+      },
       "Microsoft.JSInterop/8.0.22": {
         "runtime": {
           "lib/net8.0/Microsoft.JSInterop.dll": {
@@ -260,18 +313,20 @@
           }
         }
       },
-      "NorthWind.Membership.Frontend.RazorViews/1.0.2": {
+      "NorthWind.Membership.Frontend.RazorViews/1.0.3": {
         "dependencies": {
+          "Microsoft.AspNetCore.Components.Authorization": "8.0.23",
           "Microsoft.AspNetCore.Components.Web": "8.0.22",
           "Microsoft.Extensions.Http": "9.0.10",
+          "Microsoft.IdentityModel.JsonWebTokens": "8.15.0",
           "NorthWind.HttpDelegatingHandlers": "1.0.0",
           "NorthWind.Membership.Entities": "1.0.2",
           "NorthWind.RazorComponents": "1.0.0"
         },
         "runtime": {
           "lib/net8.0/NorthWind.Membership.Frontend.RazorViews.dll": {
-            "assemblyVersion": "1.0.2.0",
-            "fileVersion": "1.0.2.0"
+            "assemblyVersion": "1.0.3.0",
+            "fileVersion": "1.0.3.0"
           }
         }
       },
@@ -336,6 +391,7 @@
       "NorthWind.Sales.Frontend.Views/1.0.0": {
         "dependencies": {
           "Microsoft.AspNetCore.Components.Web": "8.0.22",
+          "NorthWind.Membership.Frontend.RazorViews": "1.0.3",
           "NorthWind.RazorComponents": "1.0.0",
           "NorthWind.Sales.Frontend.BusinnessObjects": "1.0.0"
         },
@@ -410,19 +466,26 @@
       "path": "fluentvalidation/11.9.0",
       "hashPath": "fluentvalidation.11.9.0.nupkg.sha512"
     },
-    "Microsoft.AspNetCore.Authorization/8.0.22": {
+    "Microsoft.AspNetCore.Authorization/8.0.23": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-D7GY8e30UCkjQO9z2cQ1XT/+T1CSAae+KxojcI5SRb8iKmhVjMrAyspdslGMVhS5zOnPgObUp1666BriQmzv3g==",
-      "path": "microsoft.aspnetcore.authorization/8.0.22",
-      "hashPath": "microsoft.aspnetcore.authorization.8.0.22.nupkg.sha512"
+      "sha512": "sha512-U01NoHXo3BqNwrHictnqkfntNAYCRsovNF6g4knJu0kDztTJLYY7N+p75uK69cvnUeysFlDY2A/LQ0p/HBrn5w==",
+      "path": "microsoft.aspnetcore.authorization/8.0.23",
+      "hashPath": "microsoft.aspnetcore.authorization.8.0.23.nupkg.sha512"
     },
-    "Microsoft.AspNetCore.Components/8.0.22": {
+    "Microsoft.AspNetCore.Components/8.0.23": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-qlW2tz9umukb/XTA+D7p+OiOz6l10rtn0jwh2A46LN8VwikutX5HbCE3pdc1x7eG2LdSKb2OLOTpdhaDp4NB3g==",
-      "path": "microsoft.aspnetcore.components/8.0.22",
-      "hashPath": "microsoft.aspnetcore.components.8.0.22.nupkg.sha512"
+      "sha512": "sha512-/aTnL/6+KFFenhdoaYc2K7iMyG+2cRFD6DFlbQzUQWseY2brQgHbRC0tlTOdjFEWUGoYPiJCv52NrRYsArKMDQ==",
+      "path": "microsoft.aspnetcore.components/8.0.23",
+      "hashPath": "microsoft.aspnetcore.components.8.0.23.nupkg.sha512"
+    },
+    "Microsoft.AspNetCore.Components.Authorization/8.0.23": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-Kq8417WHRaPeHAfMw8cOLykl5aqWFVg21Su4DzOi1uZf4APfhnskRtlRG5GzGnkfV9fwrGOs/CCaPuLFoXJRhw==",
+      "path": "microsoft.aspnetcore.components.authorization/8.0.23",
+      "hashPath": "microsoft.aspnetcore.components.authorization.8.0.23.nupkg.sha512"
     },
     "Microsoft.AspNetCore.Components.Forms/8.0.22": {
       "type": "package",
@@ -438,12 +501,12 @@
       "path": "microsoft.aspnetcore.components.web/8.0.22",
       "hashPath": "microsoft.aspnetcore.components.web.8.0.22.nupkg.sha512"
     },
-    "Microsoft.AspNetCore.Metadata/8.0.22": {
+    "Microsoft.AspNetCore.Metadata/8.0.23": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-Ha5M7eC//ZyBzJTc7CmUs0RJkqfBRXc38xzewR8VqZov8jURWuyaSv2XNiokjt7H77cZjQ7sLL0I/RD5JnQ/nA==",
-      "path": "microsoft.aspnetcore.metadata/8.0.22",
-      "hashPath": "microsoft.aspnetcore.metadata.8.0.22.nupkg.sha512"
+      "sha512": "sha512-fQ4Xe9LdshopDxYjV7LBOsEfJ8LxzxPYbsoSljqUHGYlJq8IHG98bTo8IjDKfGpSUmNLpSAXdOwwTvms7MX7qQ==",
+      "path": "microsoft.aspnetcore.metadata/8.0.23",
+      "hashPath": "microsoft.aspnetcore.metadata.8.0.23.nupkg.sha512"
     },
     "Microsoft.Extensions.Configuration/9.0.10": {
       "type": "package",
@@ -536,6 +599,34 @@
       "path": "microsoft.extensions.primitives/9.0.10",
       "hashPath": "microsoft.extensions.primitives.9.0.10.nupkg.sha512"
     },
+    "Microsoft.IdentityModel.Abstractions/8.15.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-e/DApa1GfxUqHSBHcpiQg8yaghKAvFVBQFcWh25jNoRobDZbduTUACY8bZ54eeGWXvimGmEDdF0zkS5Dq16XPQ==",
+      "path": "microsoft.identitymodel.abstractions/8.15.0",
+      "hashPath": "microsoft.identitymodel.abstractions.8.15.0.nupkg.sha512"
+    },
+    "Microsoft.IdentityModel.JsonWebTokens/8.15.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-3513f5VzvOZy3ELd42wGnh1Q3e83tlGAuXFSNbENpgWYoAhLLzgFtd5PiaOPGAU0gqKhYGVzKavghLUGfX3HQg==",
+      "path": "microsoft.identitymodel.jsonwebtokens/8.15.0",
+      "hashPath": "microsoft.identitymodel.jsonwebtokens.8.15.0.nupkg.sha512"
+    },
+    "Microsoft.IdentityModel.Logging/8.15.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-1gJLjhy0LV2RQMJ9NGzi5Tnb2l+c37o8D8Lrk2mrvmb6OQHZ7XJstd/XxvncXgBpad4x9CGXdipbZzJJCXKyAg==",
+      "path": "microsoft.identitymodel.logging/8.15.0",
+      "hashPath": "microsoft.identitymodel.logging.8.15.0.nupkg.sha512"
+    },
+    "Microsoft.IdentityModel.Tokens/8.15.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-zUE9ysJXBtXlHHRtcRK3Sp8NzdCI1z/BRDTXJQ2TvBoI0ENRtnufYIep0O5TSCJRJGDwwuLTUx+l/bEYZUxpCA==",
+      "path": "microsoft.identitymodel.tokens/8.15.0",
+      "hashPath": "microsoft.identitymodel.tokens.8.15.0.nupkg.sha512"
+    },
     "Microsoft.JSInterop/8.0.22": {
       "type": "package",
       "serviceable": true,
@@ -550,12 +641,12 @@
       "path": "northwind.membership.entities/1.0.2",
       "hashPath": "northwind.membership.entities.1.0.2.nupkg.sha512"
     },
-    "NorthWind.Membership.Frontend.RazorViews/1.0.2": {
+    "NorthWind.Membership.Frontend.RazorViews/1.0.3": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-7kq471tKoAvbaOHFCiP3R4qhPcWUdhJv9hNMVSWISf/wGa4uAnNUJcitlotg+Xaa/XHvb/m9dKVJ/UaAtnCWwA==",
-      "path": "northwind.membership.frontend.razorviews/1.0.2",
-      "hashPath": "northwind.membership.frontend.razorviews.1.0.2.nupkg.sha512"
+      "sha512": "sha512-AbDoSk+xXXgBLfY6w9BpcF4YGwRblPZBCE6NUGQ0fhFNF+83kmrVimrMpHNMHQQZygK9fCUd7ediFFPIi+kZ6A==",
+      "path": "northwind.membership.frontend.razorviews/1.0.3",
+      "hashPath": "northwind.membership.frontend.razorviews.1.0.3.nupkg.sha512"
     },
     "System.Diagnostics.DiagnosticSource/9.0.10": {
       "type": "package",

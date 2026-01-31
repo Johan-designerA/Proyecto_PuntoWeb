@@ -12,7 +12,8 @@ membershipHttpClient =>
 {
     membershipHttpClient.BaseAddress =
         new Uri(builder.Configuration["WebApiAddress"]);
-}
-);
+},
+httpClientBuilder =>
+httpClientBuilder.AddMembershipBearerTokenHandler());
 
 await builder.Build().RunAsync();

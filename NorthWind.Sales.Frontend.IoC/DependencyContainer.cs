@@ -5,9 +5,10 @@ public static class DependencyContainer
 {
     public static IServiceCollection AddNorthWindSalesServices(
     this IServiceCollection services,
-    Action<HttpClient> configureHttpClient, Action<HttpClient> configureMembershipHttpClient)
+    Action<HttpClient> configureHttpClient, Action<HttpClient> configureMembershipHttpClient,
+    Action<IHttpClientBuilder> configureHttpClientBuilder)
     {
-        services.AddWebApiGateWays(configureHttpClient)
+        services.AddWebApiGateWays(configureHttpClient, configureHttpClientBuilder)
         .AddViewsServices()
         .AddValidationService()
         .AddValidators()

@@ -20,7 +20,8 @@ public static class CreateOrderController
     {
         // CreateOrder: helper
         // Minimal APIs
-        app.MapPost(EndPoints.CreateOrder, CreateOrder);
+        app.MapPost(EndPoints.CreateOrder, CreateOrder)
+            .RequireAuthorization();
         //app.MapPost("/CreateOrder", CreateOrder);
         return app;
     }

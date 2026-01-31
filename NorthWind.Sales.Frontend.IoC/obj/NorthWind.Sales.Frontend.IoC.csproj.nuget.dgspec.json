@@ -345,12 +345,6 @@
       "frameworks": {
         "net8.0": {
           "targetAlias": "net8.0",
-          "dependencies": {
-            "NorthWind.Membership.Frontend.RazorViews": {
-              "target": "Package",
-              "version": "[1.0.2, )"
-            }
-          },
           "imports": [
             "net461",
             "net462",
@@ -428,6 +422,10 @@
             "Microsoft.AspNetCore.Components.Web": {
               "target": "Package",
               "version": "[8.0.22, )"
+            },
+            "NorthWind.Membership.Frontend.RazorViews": {
+              "target": "Package",
+              "version": "[1.0.3, )"
             }
           },
           "imports": [

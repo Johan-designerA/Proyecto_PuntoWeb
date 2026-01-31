@@ -3,3 +3,7 @@ global using NorthWind.Sales.Backend.Ioc;
 global using NorthWind.Sales.Backend.SmtpGateways.Options;
 global using NorthWind.Membership.Backend.AspNetIdentity.Options;
 global using NorthWind.Membership.Backend.Options;
+global using Microsoft.AspNetCore.Authentication.JwtBearer;
+global using Microsoft.IdentityModel.Tokens;
+global using System.Text;
+global using Microsoft.OpenApi.Models;

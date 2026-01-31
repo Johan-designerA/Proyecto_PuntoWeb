@@ -3,28 +3,24 @@
   "WorkspaceRootPath": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{17B98D55-1713-438D-9918-36E7E2DC38F9}|NorthWind.Sales.Frontend.IoC\\NorthWind.Sales.Frontend.IoC.csproj|c:\\users\\user\\onedrive\\documentos\\deberes de dise\u00F1o web\\northwind\\northwind.sales.frontend.ioc\\northwind.sales.frontend.ioc.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
-      "RelativeMoniker": "D:0:0:{17B98D55-1713-438D-9918-36E7E2DC38F9}|NorthWind.Sales.Frontend.IoC\\NorthWind.Sales.Frontend.IoC.csproj|solutionrelative:northwind.sales.frontend.ioc\\northwind.sales.frontend.ioc.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+      "AbsoluteMoniker": "D:0:0:{824D0A30-B8AA-4FC5-B193-ADB380A3C6EE}|NorthWind.Sales.Frontend.Views\\NorthWind.Sales.Frontend.Views.csproj|c:\\users\\user\\onedrive\\documentos\\deberes de dise\u00F1o web\\northwind\\northwind.sales.frontend.views\\pages\\createorder.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{824D0A30-B8AA-4FC5-B193-ADB380A3C6EE}|NorthWind.Sales.Frontend.Views\\NorthWind.Sales.Frontend.Views.csproj|solutionrelative:northwind.sales.frontend.views\\pages\\createorder.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{B1529F32-518A-4CCA-84C8-51C71B12155B}|NorthWind.Sales.WebApi\\NorthWind.Sales.WebApi.csproj|c:\\users\\user\\onedrive\\documentos\\deberes de dise\u00F1o web\\northwind\\northwind.sales.webapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{B1529F32-518A-4CCA-84C8-51C71B12155B}|NorthWind.Sales.WebApi\\NorthWind.Sales.WebApi.csproj|solutionrelative:northwind.sales.webapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+      "AbsoluteMoniker": "D:0:0:{824D0A30-B8AA-4FC5-B193-ADB380A3C6EE}|NorthWind.Sales.Frontend.Views\\NorthWind.Sales.Frontend.Views.csproj|c:\\users\\user\\onedrive\\documentos\\deberes de dise\u00F1o web\\northwind\\northwind.sales.frontend.views\\_imports.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{824D0A30-B8AA-4FC5-B193-ADB380A3C6EE}|NorthWind.Sales.Frontend.Views\\NorthWind.Sales.Frontend.Views.csproj|solutionrelative:northwind.sales.frontend.views\\_imports.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{B1529F32-518A-4CCA-84C8-51C71B12155B}|NorthWind.Sales.WebApi\\NorthWind.Sales.WebApi.csproj|c:\\users\\user\\onedrive\\documentos\\deberes de dise\u00F1o web\\northwind\\northwind.sales.webapi\\startup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{B1529F32-518A-4CCA-84C8-51C71B12155B}|NorthWind.Sales.WebApi\\NorthWind.Sales.WebApi.csproj|solutionrelative:northwind.sales.webapi\\startup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{F27A085D-EEF3-42EC-8523-E146096C3025}|NorthWind.Sales.BlazorClient\\NorthWind.Sales.BlazorClient.csproj|c:\\users\\user\\onedrive\\documentos\\deberes de dise\u00F1o web\\northwind\\northwind.sales.blazorclient\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F27A085D-EEF3-42EC-8523-E146096C3025}|NorthWind.Sales.BlazorClient\\NorthWind.Sales.BlazorClient.csproj|solutionrelative:northwind.sales.blazorclient\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{B1529F32-518A-4CCA-84C8-51C71B12155B}|NorthWind.Sales.WebApi\\NorthWind.Sales.WebApi.csproj|c:\\users\\user\\onedrive\\documentos\\deberes de dise\u00F1o web\\northwind\\northwind.sales.webapi\\globalusings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{B1529F32-518A-4CCA-84C8-51C71B12155B}|NorthWind.Sales.WebApi\\NorthWind.Sales.WebApi.csproj|solutionrelative:northwind.sales.webapi\\globalusings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{17B98D55-1713-438D-9918-36E7E2DC38F9}|NorthWind.Sales.Frontend.IoC\\NorthWind.Sales.Frontend.IoC.csproj|c:\\users\\user\\onedrive\\documentos\\deberes de dise\u00F1o web\\northwind\\northwind.sales.frontend.ioc\\dependencycontainer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17B98D55-1713-438D-9918-36E7E2DC38F9}|NorthWind.Sales.Frontend.IoC\\NorthWind.Sales.Frontend.IoC.csproj|solutionrelative:northwind.sales.frontend.ioc\\dependencycontainer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{0D4116D2-151F-430C-A46B-3897BD4FE8B3}|NorthWind.Sales.Backend.Ioc\\NorthWind.Sales.Backend.Ioc.csproj|c:\\users\\user\\onedrive\\documentos\\deberes de dise\u00F1o web\\northwind\\northwind.sales.backend.ioc\\dependencycontainer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{0D4116D2-151F-430C-A46B-3897BD4FE8B3}|NorthWind.Sales.Backend.Ioc\\NorthWind.Sales.Backend.Ioc.csproj|solutionrelative:northwind.sales.backend.ioc\\dependencycontainer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{0D4116D2-151F-430C-A46B-3897BD4FE8B3}|NorthWind.Sales.Backend.Ioc\\NorthWind.Sales.Backend.Ioc.csproj|c:\\users\\user\\onedrive\\documentos\\deberes de dise\u00F1o web\\northwind\\northwind.sales.backend.ioc\\globalusings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{0D4116D2-151F-430C-A46B-3897BD4FE8B3}|NorthWind.Sales.Backend.Ioc\\NorthWind.Sales.Backend.Ioc.csproj|solutionrelative:northwind.sales.backend.ioc\\globalusings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{FBB283E2-DB8C-3049-B1B0-62261297D7FC}|NorthWind.Sales.Frontend.WebApiGateways\\NorthWind.Sales.Frontend.WebApiGateways.csproj|c:\\users\\user\\onedrive\\documentos\\deberes de dise\u00F1o web\\northwind\\northwind.sales.frontend.webapigateways\\dependencycontainer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FBB283E2-DB8C-3049-B1B0-62261297D7FC}|NorthWind.Sales.Frontend.WebApiGateways\\NorthWind.Sales.Frontend.WebApiGateways.csproj|solutionrelative:northwind.sales.frontend.webapigateways\\dependencycontainer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{F27A085D-EEF3-42EC-8523-E146096C3025}|NorthWind.Sales.BlazorClient\\NorthWind.Sales.BlazorClient.csproj|c:\\users\\user\\onedrive\\documentos\\deberes de dise\u00F1o web\\northwind\\northwind.sales.blazorclient\\app.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
@@ -35,12 +31,48 @@
       "RelativeMoniker": "D:0:0:{F27A085D-EEF3-42EC-8523-E146096C3025}|NorthWind.Sales.BlazorClient\\NorthWind.Sales.BlazorClient.csproj|solutionrelative:northwind.sales.blazorclient\\_imports.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{F27A085D-EEF3-42EC-8523-E146096C3025}|NorthWind.Sales.BlazorClient\\NorthWind.Sales.BlazorClient.csproj|c:\\users\\user\\onedrive\\documentos\\deberes de dise\u00F1o web\\northwind\\northwind.sales.blazorclient\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F27A085D-EEF3-42EC-8523-E146096C3025}|NorthWind.Sales.BlazorClient\\NorthWind.Sales.BlazorClient.csproj|solutionrelative:northwind.sales.blazorclient\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{824D0A30-B8AA-4FC5-B193-ADB380A3C6EE}|NorthWind.Sales.Frontend.Views\\NorthWind.Sales.Frontend.Views.csproj|c:\\users\\user\\onedrive\\documentos\\deberes de dise\u00F1o web\\northwind\\northwind.sales.frontend.views\\layout\\mainlayout.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{824D0A30-B8AA-4FC5-B193-ADB380A3C6EE}|NorthWind.Sales.Frontend.Views\\NorthWind.Sales.Frontend.Views.csproj|solutionrelative:northwind.sales.frontend.views\\layout\\mainlayout.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{17B98D55-1713-438D-9918-36E7E2DC38F9}|NorthWind.Sales.Frontend.IoC\\NorthWind.Sales.Frontend.IoC.csproj|c:\\users\\user\\onedrive\\documentos\\deberes de dise\u00F1o web\\northwind\\northwind.sales.frontend.ioc\\dependencycontainer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{17B98D55-1713-438D-9918-36E7E2DC38F9}|NorthWind.Sales.Frontend.IoC\\NorthWind.Sales.Frontend.IoC.csproj|solutionrelative:northwind.sales.frontend.ioc\\dependencycontainer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{5AABD77F-6C12-4DF1-988F-7823DD9065F9}|NorthWind.UserServices\\NorthWind.UserServices.csproj|c:\\users\\user\\onedrive\\documentos\\deberes de dise\u00F1o web\\northwind\\northwind.userservices\\dependencycontainer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AABD77F-6C12-4DF1-988F-7823DD9065F9}|NorthWind.UserServices\\NorthWind.UserServices.csproj|solutionrelative:northwind.userservices\\dependencycontainer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AABD77F-6C12-4DF1-988F-7823DD9065F9}|NorthWind.UserServices\\NorthWind.UserServices.csproj|c:\\users\\user\\onedrive\\documentos\\deberes de dise\u00F1o web\\northwind\\northwind.userservices\\northwind.userservices.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{5AABD77F-6C12-4DF1-988F-7823DD9065F9}|NorthWind.UserServices\\NorthWind.UserServices.csproj|solutionrelative:northwind.userservices\\northwind.userservices.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D7F0C6C-CBAC-459B-BDB8-5E97542E1C1E}|NorthWind.Sales.Backend.Controllers\\NorthWind.Sales.Backend.Controllers.csproj|c:\\users\\user\\onedrive\\documentos\\deberes de dise\u00F1o web\\northwind\\northwind.sales.backend.controllers\\createorder\\createordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7D7F0C6C-CBAC-459B-BDB8-5E97542E1C1E}|NorthWind.Sales.Backend.Controllers\\NorthWind.Sales.Backend.Controllers.csproj|solutionrelative:northwind.sales.backend.controllers\\createorder\\createordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1529F32-518A-4CCA-84C8-51C71B12155B}|NorthWind.Sales.WebApi\\NorthWind.Sales.WebApi.csproj|c:\\users\\user\\onedrive\\documentos\\deberes de dise\u00F1o web\\northwind\\northwind.sales.webapi\\startup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1529F32-518A-4CCA-84C8-51C71B12155B}|NorthWind.Sales.WebApi\\NorthWind.Sales.WebApi.csproj|solutionrelative:northwind.sales.webapi\\startup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1529F32-518A-4CCA-84C8-51C71B12155B}|NorthWind.Sales.WebApi\\NorthWind.Sales.WebApi.csproj|c:\\users\\user\\onedrive\\documentos\\deberes de dise\u00F1o web\\northwind\\northwind.sales.webapi\\extensions\\swaggerextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1529F32-518A-4CCA-84C8-51C71B12155B}|NorthWind.Sales.WebApi\\NorthWind.Sales.WebApi.csproj|solutionrelative:northwind.sales.webapi\\extensions\\swaggerextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1529F32-518A-4CCA-84C8-51C71B12155B}|NorthWind.Sales.WebApi\\NorthWind.Sales.WebApi.csproj|c:\\users\\user\\onedrive\\documentos\\deberes de dise\u00F1o web\\northwind\\northwind.sales.webapi\\globalusings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1529F32-518A-4CCA-84C8-51C71B12155B}|NorthWind.Sales.WebApi\\NorthWind.Sales.WebApi.csproj|solutionrelative:northwind.sales.webapi\\globalusings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1529F32-518A-4CCA-84C8-51C71B12155B}|NorthWind.Sales.WebApi\\NorthWind.Sales.WebApi.csproj|c:\\users\\user\\onedrive\\documentos\\deberes de dise\u00F1o web\\northwind\\northwind.sales.webapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{B1529F32-518A-4CCA-84C8-51C71B12155B}|NorthWind.Sales.WebApi\\NorthWind.Sales.WebApi.csproj|solutionrelative:northwind.sales.webapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17B98D55-1713-438D-9918-36E7E2DC38F9}|NorthWind.Sales.Frontend.IoC\\NorthWind.Sales.Frontend.IoC.csproj|c:\\users\\user\\onedrive\\documentos\\deberes de dise\u00F1o web\\northwind\\northwind.sales.frontend.ioc\\northwind.sales.frontend.ioc.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{17B98D55-1713-438D-9918-36E7E2DC38F9}|NorthWind.Sales.Frontend.IoC\\NorthWind.Sales.Frontend.IoC.csproj|solutionrelative:northwind.sales.frontend.ioc\\northwind.sales.frontend.ioc.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D4116D2-151F-430C-A46B-3897BD4FE8B3}|NorthWind.Sales.Backend.Ioc\\NorthWind.Sales.Backend.Ioc.csproj|c:\\users\\user\\onedrive\\documentos\\deberes de dise\u00F1o web\\northwind\\northwind.sales.backend.ioc\\dependencycontainer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0D4116D2-151F-430C-A46B-3897BD4FE8B3}|NorthWind.Sales.Backend.Ioc\\NorthWind.Sales.Backend.Ioc.csproj|solutionrelative:northwind.sales.backend.ioc\\dependencycontainer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D4116D2-151F-430C-A46B-3897BD4FE8B3}|NorthWind.Sales.Backend.Ioc\\NorthWind.Sales.Backend.Ioc.csproj|c:\\users\\user\\onedrive\\documentos\\deberes de dise\u00F1o web\\northwind\\northwind.sales.backend.ioc\\globalusings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0D4116D2-151F-430C-A46B-3897BD4FE8B3}|NorthWind.Sales.Backend.Ioc\\NorthWind.Sales.Backend.Ioc.csproj|solutionrelative:northwind.sales.backend.ioc\\globalusings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{0D4116D2-151F-430C-A46B-3897BD4FE8B3}|NorthWind.Sales.Backend.Ioc\\NorthWind.Sales.Backend.Ioc.csproj|c:\\users\\user\\onedrive\\documentos\\deberes de dise\u00F1o web\\northwind\\northwind.sales.backend.ioc\\endpointscontainer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -63,16 +95,8 @@
       "RelativeMoniker": "D:0:0:{F27EA4EB-11CA-45CE-BF7C-6BA563D27563}|NorthWind.Result.Entities\\NorthWind.Result.Entities.csproj|solutionrelative:northwind.result.entities\\globalusigs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{5AABD77F-6C12-4DF1-988F-7823DD9065F9}|NorthWind.UserServices\\NorthWind.UserServices.csproj|c:\\users\\user\\onedrive\\documentos\\deberes de dise\u00F1o web\\northwind\\northwind.userservices\\dependencycontainer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5AABD77F-6C12-4DF1-988F-7823DD9065F9}|NorthWind.UserServices\\NorthWind.UserServices.csproj|solutionrelative:northwind.userservices\\dependencycontainer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{5AABD77F-6C12-4DF1-988F-7823DD9065F9}|NorthWind.UserServices\\NorthWind.UserServices.csproj|c:\\users\\user\\onedrive\\documentos\\deberes de dise\u00F1o web\\northwind\\northwind.userservices\\userservicefake.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{5AABD77F-6C12-4DF1-988F-7823DD9065F9}|NorthWind.UserServices\\NorthWind.UserServices.csproj|solutionrelative:northwind.userservices\\userservicefake.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{5AABD77F-6C12-4DF1-988F-7823DD9065F9}|NorthWind.UserServices\\NorthWind.UserServices.csproj|c:\\users\\user\\onedrive\\documentos\\deberes de dise\u00F1o web\\northwind\\northwind.userservices\\northwind.userservices.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
-      "RelativeMoniker": "D:0:0:{5AABD77F-6C12-4DF1-988F-7823DD9065F9}|NorthWind.UserServices\\NorthWind.UserServices.csproj|solutionrelative:northwind.userservices\\northwind.userservices.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
     },
     {
       "AbsoluteMoniker": "D:0:0:{790CC645-9201-4574-AD4E-BEF9C5ED8826}|NorthWind.Sales.Backend.Repositories\\NorthWind.Sales.Backend.Repositories.csproj|c:\\users\\user\\onedrive\\documentos\\deberes de dise\u00F1o web\\northwind\\northwind.sales.backend.repositories\\repositories\\domainlogsrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -215,10 +239,6 @@
       "RelativeMoniker": "D:0:0:{FBB283E2-DB8C-3049-B1B0-62261297D7FC}|NorthWind.Sales.Frontend.WebApiGateways\\NorthWind.Sales.Frontend.WebApiGateways.csproj|solutionrelative:northwind.sales.frontend.webapigateways\\createordergateway.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{FBB283E2-DB8C-3049-B1B0-62261297D7FC}|NorthWind.Sales.Frontend.WebApiGateways\\NorthWind.Sales.Frontend.WebApiGateways.csproj|c:\\users\\user\\onedrive\\documentos\\deberes de dise\u00F1o web\\northwind\\northwind.sales.frontend.webapigateways\\dependencycontainer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{FBB283E2-DB8C-3049-B1B0-62261297D7FC}|NorthWind.Sales.Frontend.WebApiGateways\\NorthWind.Sales.Frontend.WebApiGateways.csproj|solutionrelative:northwind.sales.frontend.webapigateways\\dependencycontainer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{DE4D2052-522B-4D72-81D0-E4BA5B95C1D6}|NorthWind.HttpDelegatingHandlers\\NorthWind.HttpDelegatingHandlers.csproj|c:\\users\\user\\onedrive\\documentos\\deberes de dise\u00F1o web\\northwind\\northwind.httpdelegatinghandlers\\dependencycontainer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{DE4D2052-522B-4D72-81D0-E4BA5B95C1D6}|NorthWind.HttpDelegatingHandlers\\NorthWind.HttpDelegatingHandlers.csproj|solutionrelative:northwind.httpdelegatinghandlers\\dependencycontainer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -281,10 +301,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{824D0A30-B8AA-4FC5-B193-ADB380A3C6EE}|NorthWind.Sales.Frontend.Views\\NorthWind.Sales.Frontend.Views.csproj|c:\\users\\user\\onedrive\\documentos\\deberes de dise\u00F1o web\\northwind\\northwind.sales.frontend.views\\dependencycontainer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{824D0A30-B8AA-4FC5-B193-ADB380A3C6EE}|NorthWind.Sales.Frontend.Views\\NorthWind.Sales.Frontend.Views.csproj|solutionrelative:northwind.sales.frontend.views\\dependencycontainer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{824D0A30-B8AA-4FC5-B193-ADB380A3C6EE}|NorthWind.Sales.Frontend.Views\\NorthWind.Sales.Frontend.Views.csproj|c:\\users\\user\\onedrive\\documentos\\deberes de dise\u00F1o web\\northwind\\northwind.sales.frontend.views\\_imports.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{824D0A30-B8AA-4FC5-B193-ADB380A3C6EE}|NorthWind.Sales.Frontend.Views\\NorthWind.Sales.Frontend.Views.csproj|solutionrelative:northwind.sales.frontend.views\\_imports.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{824D0A30-B8AA-4FC5-B193-ADB380A3C6EE}|NorthWind.Sales.Frontend.Views\\NorthWind.Sales.Frontend.Views.csproj|c:\\users\\user\\onedrive\\documentos\\deberes de dise\u00F1o web\\northwind\\northwind.sales.frontend.views\\viewmodels\\createorder\\createorderviewmodelvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -455,20 +471,12 @@
       "RelativeMoniker": "D:0:0:{42A5D5E3-A8DB-4783-A845-2EFF6A1116BD}|NorthWind.Validation.Entities\\NorthWind.Validation.Entities.csproj|solutionrelative:northwind.validation.entities\\enums\\validationconstraint.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{824D0A30-B8AA-4FC5-B193-ADB380A3C6EE}|NorthWind.Sales.Frontend.Views\\NorthWind.Sales.Frontend.Views.csproj|c:\\users\\user\\onedrive\\documentos\\deberes de dise\u00F1o web\\northwind\\northwind.sales.frontend.views\\layout\\mainlayout.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{824D0A30-B8AA-4FC5-B193-ADB380A3C6EE}|NorthWind.Sales.Frontend.Views\\NorthWind.Sales.Frontend.Views.csproj|solutionrelative:northwind.sales.frontend.views\\layout\\mainlayout.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{824D0A30-B8AA-4FC5-B193-ADB380A3C6EE}|NorthWind.Sales.Frontend.Views\\NorthWind.Sales.Frontend.Views.csproj|c:\\users\\user\\onedrive\\documentos\\deberes de dise\u00F1o web\\northwind\\northwind.sales.frontend.views\\layout\\mainlayout.razor.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
       "RelativeMoniker": "D:0:0:{824D0A30-B8AA-4FC5-B193-ADB380A3C6EE}|NorthWind.Sales.Frontend.Views\\NorthWind.Sales.Frontend.Views.csproj|solutionrelative:northwind.sales.frontend.views\\layout\\mainlayout.razor.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{824D0A30-B8AA-4FC5-B193-ADB380A3C6EE}|NorthWind.Sales.Frontend.Views\\NorthWind.Sales.Frontend.Views.csproj|c:\\users\\user\\onedrive\\documentos\\deberes de dise\u00F1o web\\northwind\\northwind.sales.frontend.views\\pages\\createorder.razor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{824D0A30-B8AA-4FC5-B193-ADB380A3C6EE}|NorthWind.Sales.Frontend.Views\\NorthWind.Sales.Frontend.Views.csproj|solutionrelative:northwind.sales.frontend.views\\pages\\createorder.razor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{824D0A30-B8AA-4FC5-B193-ADB380A3C6EE}|NorthWind.Sales.Frontend.Views\\NorthWind.Sales.Frontend.Views.csproj|c:\\users\\user\\onedrive\\documentos\\deberes de dise\u00F1o web\\northwind\\northwind.sales.frontend.views\\pages\\createorder.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{824D0A30-B8AA-4FC5-B193-ADB380A3C6EE}|NorthWind.Sales.Frontend.Views\\NorthWind.Sales.Frontend.Views.csproj|solutionrelative:northwind.sales.frontend.views\\pages\\createorder.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{F27A085D-EEF3-42EC-8523-E146096C3025}|NorthWind.Sales.BlazorClient\\NorthWind.Sales.BlazorClient.csproj|c:\\users\\user\\onedrive\\documentos\\deberes de dise\u00F1o web\\northwind\\northwind.sales.blazorclient\\pages\\home.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
@@ -539,10 +547,6 @@
       "RelativeMoniker": "D:0:0:{B1529F32-518A-4CCA-84C8-51C71B12155B}|NorthWind.Sales.WebApi\\NorthWind.Sales.WebApi.csproj|solutionrelative:northwind.sales.webapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7D7F0C6C-CBAC-459B-BDB8-5E97542E1C1E}|NorthWind.Sales.Backend.Controllers\\NorthWind.Sales.Backend.Controllers.csproj|c:\\users\\user\\onedrive\\documentos\\deberes de dise\u00F1o web\\northwind\\northwind.sales.backend.controllers\\createorder\\createordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{7D7F0C6C-CBAC-459B-BDB8-5E97542E1C1E}|NorthWind.Sales.Backend.Controllers\\NorthWind.Sales.Backend.Controllers.csproj|solutionrelative:northwind.sales.backend.controllers\\createorder\\createordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{972AE3FB-000A-41B4-B174-2D5C9B60BC87}|NorthWind.Sales.Backend.Presenters\\NorthWind.Sales.Backend.Presenters.csproj|c:\\users\\user\\onedrive\\documentos\\deberes de dise\u00F1o web\\northwind\\northwind.sales.backend.presenters\\createorder\\createorderpresenter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{972AE3FB-000A-41B4-B174-2D5C9B60BC87}|NorthWind.Sales.Backend.Presenters\\NorthWind.Sales.Backend.Presenters.csproj|solutionrelative:northwind.sales.backend.presenters\\createorder\\createorderpresenter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -583,90 +587,85 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "NorthWind.Sales.Frontend.IoC",
-              "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.Sales.Frontend.IoC\\NorthWind.Sales.Frontend.IoC.csproj",
-              "RelativeDocumentMoniker": "NorthWind.Sales.Frontend.IoC\\NorthWind.Sales.Frontend.IoC.csproj",
-              "ToolTip": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.Sales.Frontend.IoC\\NorthWind.Sales.Frontend.IoC.csproj*",
-              "RelativeToolTip": "NorthWind.Sales.Frontend.IoC\\NorthWind.Sales.Frontend.IoC.csproj*",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2026-01-31T01:29:11.514Z",
+              "Title": "CreateOrder.razor",
+              "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.Sales.Frontend.Views\\Pages\\CreateOrder.razor",
+              "RelativeDocumentMoniker": "NorthWind.Sales.Frontend.Views\\Pages\\CreateOrder.razor",
+              "ToolTip": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.Sales.Frontend.Views\\Pages\\CreateOrder.razor",
+              "RelativeToolTip": "NorthWind.Sales.Frontend.Views\\Pages\\CreateOrder.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-29T21:32:10.17Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "appsettings.json",
-              "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.Sales.WebApi\\appsettings.json",
-              "RelativeDocumentMoniker": "NorthWind.Sales.WebApi\\appsettings.json",
-              "ToolTip": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.Sales.WebApi\\appsettings.json",
-              "RelativeToolTip": "NorthWind.Sales.WebApi\\appsettings.json",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAEAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2026-01-30T16:05:07.58Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "GlobalUsings.cs",
-              "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.Sales.WebApi\\GlobalUsings.cs",
-              "RelativeDocumentMoniker": "NorthWind.Sales.WebApi\\GlobalUsings.cs",
-              "ToolTip": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.Sales.WebApi\\GlobalUsings.cs",
-              "RelativeToolTip": "NorthWind.Sales.WebApi\\GlobalUsings.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAA6AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-30T22:10:07.118Z",
+              "Title": "_Imports.razor",
+              "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.Sales.Frontend.Views\\_Imports.razor",
+              "RelativeDocumentMoniker": "NorthWind.Sales.Frontend.Views\\_Imports.razor",
+              "ToolTip": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.Sales.Frontend.Views\\_Imports.razor",
+              "RelativeToolTip": "NorthWind.Sales.Frontend.Views\\_Imports.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-30T02:43:19.956Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 2,
-              "Title": "Startup.cs",
-              "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.Sales.WebApi\\Startup.cs",
-              "RelativeDocumentMoniker": "NorthWind.Sales.WebApi\\Startup.cs",
-              "ToolTip": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.Sales.WebApi\\Startup.cs",
-              "RelativeToolTip": "NorthWind.Sales.WebApi\\Startup.cs",
-              "ViewState": "AgIAACIAAAAAAAAAAAAQwAEAAAAAAAAAAAAAAA==",
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.Sales.BlazorClient\\Program.cs",
+              "RelativeDocumentMoniker": "NorthWind.Sales.BlazorClient\\Program.cs",
+              "ToolTip": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.Sales.BlazorClient\\Program.cs",
+              "RelativeToolTip": "NorthWind.Sales.BlazorClient\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-30T22:07:56.478Z",
+              "WhenOpened": "2026-01-29T20:52:51.133Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{269a02dc-6af8-11d3-bdc4-00c04f688e50}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DependencyContainer.cs",
+              "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.Sales.Frontend.IoC\\DependencyContainer.cs",
+              "RelativeDocumentMoniker": "NorthWind.Sales.Frontend.IoC\\DependencyContainer.cs",
+              "ToolTip": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.Sales.Frontend.IoC\\DependencyContainer.cs",
+              "RelativeToolTip": "NorthWind.Sales.Frontend.IoC\\DependencyContainer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T20:47:49.132Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 4,
               "Title": "DependencyContainer.cs",
-              "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.Sales.Backend.Ioc\\DependencyContainer.cs",
-              "RelativeDocumentMoniker": "NorthWind.Sales.Backend.Ioc\\DependencyContainer.cs",
-              "ToolTip": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.Sales.Backend.Ioc\\DependencyContainer.cs",
-              "RelativeToolTip": "NorthWind.Sales.Backend.Ioc\\DependencyContainer.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.Sales.Frontend.WebApiGateways\\DependencyContainer.cs",
+              "RelativeDocumentMoniker": "NorthWind.Sales.Frontend.WebApiGateways\\DependencyContainer.cs",
+              "ToolTip": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.Sales.Frontend.WebApiGateways\\DependencyContainer.cs",
+              "RelativeToolTip": "NorthWind.Sales.Frontend.WebApiGateways\\DependencyContainer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAsAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-30T15:57:09.414Z",
+              "WhenOpened": "2026-01-29T19:43:15.636Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 5,
-              "Title": "GlobalUsings.cs",
-              "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.Sales.Backend.Ioc\\GlobalUsings.cs",
-              "RelativeDocumentMoniker": "NorthWind.Sales.Backend.Ioc\\GlobalUsings.cs",
-              "ToolTip": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.Sales.Backend.Ioc\\GlobalUsings.cs",
-              "RelativeToolTip": "NorthWind.Sales.Backend.Ioc\\GlobalUsings.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-30T17:44:23.036Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
               "Title": "App.razor",
               "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.Sales.BlazorClient\\App.razor",
               "RelativeDocumentMoniker": "NorthWind.Sales.BlazorClient\\App.razor",
               "ToolTip": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.Sales.BlazorClient\\App.razor",
               "RelativeToolTip": "NorthWind.Sales.BlazorClient\\App.razor",
-              "ViewState": "AgIAAAEAAAAAAAAAAAAUwBcAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAfAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
               "WhenOpened": "2026-01-29T20:58:37.424Z",
               "EditorCaption": ""
@@ -674,12 +673,25 @@
             {
               "$type": "Document",
               "DocumentIndex": 7,
+              "Title": "MainLayout.razor",
+              "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.Sales.Frontend.Views\\Layout\\MainLayout.razor",
+              "RelativeDocumentMoniker": "NorthWind.Sales.Frontend.Views\\Layout\\MainLayout.razor",
+              "ToolTip": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.Sales.Frontend.Views\\Layout\\MainLayout.razor",
+              "RelativeToolTip": "NorthWind.Sales.Frontend.Views\\Layout\\MainLayout.razor",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-29T21:32:27.7Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
               "Title": "_Imports.razor",
               "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.Sales.BlazorClient\\_Imports.razor",
               "RelativeDocumentMoniker": "NorthWind.Sales.BlazorClient\\_Imports.razor",
               "ToolTip": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.Sales.BlazorClient\\_Imports.razor",
               "RelativeToolTip": "NorthWind.Sales.BlazorClient\\_Imports.razor",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAA6AAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAA0AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
               "WhenOpened": "2026-01-29T20:52:13.831Z",
               "EditorCaption": ""
@@ -687,123 +699,19 @@
             {
               "$type": "Document",
               "DocumentIndex": 8,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.Sales.BlazorClient\\Program.cs",
-              "RelativeDocumentMoniker": "NorthWind.Sales.BlazorClient\\Program.cs",
-              "ToolTip": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.Sales.BlazorClient\\Program.cs",
-              "RelativeToolTip": "NorthWind.Sales.BlazorClient\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-29T20:52:51.133Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 9,
-              "Title": "DependencyContainer.cs",
-              "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.Sales.Frontend.IoC\\DependencyContainer.cs",
-              "RelativeDocumentMoniker": "NorthWind.Sales.Frontend.IoC\\DependencyContainer.cs",
-              "ToolTip": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.Sales.Frontend.IoC\\DependencyContainer.cs",
-              "RelativeToolTip": "NorthWind.Sales.Frontend.IoC\\DependencyContainer.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAIAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-29T20:47:49.132Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 10,
-              "Title": "EndpointsContainer.cs",
-              "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.Sales.Backend.Ioc\\EndpointsContainer.cs",
-              "RelativeDocumentMoniker": "NorthWind.Sales.Backend.Ioc\\EndpointsContainer.cs",
-              "ToolTip": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.Sales.Backend.Ioc\\EndpointsContainer.cs",
-              "RelativeToolTip": "NorthWind.Sales.Backend.Ioc\\EndpointsContainer.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAlAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-29T19:21:52.763Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 11,
-              "Title": "NorthWind.Sales.Backend.Ioc.csproj",
-              "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.Sales.Backend.Ioc\\NorthWind.Sales.Backend.Ioc.csproj",
-              "RelativeDocumentMoniker": "NorthWind.Sales.Backend.Ioc\\NorthWind.Sales.Backend.Ioc.csproj",
-              "ToolTip": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.Sales.Backend.Ioc\\NorthWind.Sales.Backend.Ioc.csproj",
-              "RelativeToolTip": "NorthWind.Sales.Backend.Ioc\\NorthWind.Sales.Backend.Ioc.csproj",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2026-01-30T22:03:55.724Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 12,
-              "Title": "NorthWindContext.cs",
-              "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.Sales.Backend.DataContext.EFCore\\DataContexts\\NorthWindContext.cs",
-              "RelativeDocumentMoniker": "NorthWind.Sales.Backend.DataContext.EFCore\\DataContexts\\NorthWindContext.cs",
-              "ToolTip": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.Sales.Backend.DataContext.EFCore\\DataContexts\\NorthWindContext.cs",
-              "RelativeToolTip": "NorthWind.Sales.Backend.DataContext.EFCore\\DataContexts\\NorthWindContext.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAACMAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-30T21:46:08.178Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 14,
-              "Title": "GlobalUsigs.cs",
-              "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.Result.Entities\\GlobalUsigs.cs",
-              "RelativeDocumentMoniker": "NorthWind.Result.Entities\\GlobalUsigs.cs",
-              "ToolTip": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.Result.Entities\\GlobalUsigs.cs",
-              "RelativeToolTip": "NorthWind.Result.Entities\\GlobalUsigs.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-30T18:11:09.789Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 16,
-              "Title": "UserServiceFake.cs",
-              "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.UserServices\\UserServiceFake.cs",
-              "RelativeDocumentMoniker": "NorthWind.UserServices\\UserServiceFake.cs",
-              "ToolTip": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.UserServices\\UserServiceFake.cs",
-              "RelativeToolTip": "NorthWind.UserServices\\UserServiceFake.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-30T18:01:05.471Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 13,
-              "Title": "ResultErrorOnly.cs",
-              "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.Result.Entities\\ResultErrorOnly.cs",
-              "RelativeDocumentMoniker": "NorthWind.Result.Entities\\ResultErrorOnly.cs",
-              "ToolTip": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.Result.Entities\\ResultErrorOnly.cs",
-              "RelativeToolTip": "NorthWind.Result.Entities\\ResultErrorOnly.cs",
-              "ViewState": "AgIAAAcAAAAAAAAAAAAQwBgAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-30T18:11:36.863Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 15,
               "Title": "DependencyContainer.cs",
               "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.UserServices\\DependencyContainer.cs",
               "RelativeDocumentMoniker": "NorthWind.UserServices\\DependencyContainer.cs",
               "ToolTip": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.UserServices\\DependencyContainer.cs",
               "RelativeToolTip": "NorthWind.UserServices\\DependencyContainer.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAA8AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-01-30T17:41:06.944Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 17,
+              "DocumentIndex": 9,
               "Title": "NorthWind.UserServices.csproj",
               "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.UserServices\\NorthWind.UserServices.csproj",
               "RelativeDocumentMoniker": "NorthWind.UserServices\\NorthWind.UserServices.csproj",
@@ -816,7 +724,189 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 138,
+              "DocumentIndex": 10,
+              "Title": "CreateOrderController.cs",
+              "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.Sales.Backend.Controllers\\CreateOrder\\CreateOrderController.cs",
+              "RelativeDocumentMoniker": "NorthWind.Sales.Backend.Controllers\\CreateOrder\\CreateOrderController.cs",
+              "ToolTip": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.Sales.Backend.Controllers\\CreateOrder\\CreateOrderController.cs",
+              "RelativeToolTip": "NorthWind.Sales.Backend.Controllers\\CreateOrder\\CreateOrderController.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAAwBcAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T02:06:35.15Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Startup.cs",
+              "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.Sales.WebApi\\Startup.cs",
+              "RelativeDocumentMoniker": "NorthWind.Sales.WebApi\\Startup.cs",
+              "ToolTip": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.Sales.WebApi\\Startup.cs",
+              "RelativeToolTip": "NorthWind.Sales.WebApi\\Startup.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-30T22:07:56.478Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "SwaggerExtensions.cs",
+              "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.Sales.WebApi\\Extensions\\SwaggerExtensions.cs",
+              "RelativeDocumentMoniker": "NorthWind.Sales.WebApi\\Extensions\\SwaggerExtensions.cs",
+              "ToolTip": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.Sales.WebApi\\Extensions\\SwaggerExtensions.cs",
+              "RelativeToolTip": "NorthWind.Sales.WebApi\\Extensions\\SwaggerExtensions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC0AAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-31T01:52:37.054Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "GlobalUsings.cs",
+              "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.Sales.WebApi\\GlobalUsings.cs",
+              "RelativeDocumentMoniker": "NorthWind.Sales.WebApi\\GlobalUsings.cs",
+              "ToolTip": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.Sales.WebApi\\GlobalUsings.cs",
+              "RelativeToolTip": "NorthWind.Sales.WebApi\\GlobalUsings.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-30T22:10:07.118Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.Sales.WebApi\\appsettings.json",
+              "RelativeDocumentMoniker": "NorthWind.Sales.WebApi\\appsettings.json",
+              "ToolTip": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.Sales.WebApi\\appsettings.json",
+              "RelativeToolTip": "NorthWind.Sales.WebApi\\appsettings.json",
+              "ViewState": "AgIAAAUAAAAAAAAAAABRwBcAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-30T16:05:07.58Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "NorthWind.Sales.Frontend.IoC.csproj",
+              "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.Sales.Frontend.IoC\\NorthWind.Sales.Frontend.IoC.csproj",
+              "RelativeDocumentMoniker": "NorthWind.Sales.Frontend.IoC\\NorthWind.Sales.Frontend.IoC.csproj",
+              "ToolTip": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.Sales.Frontend.IoC\\NorthWind.Sales.Frontend.IoC.csproj",
+              "RelativeToolTip": "NorthWind.Sales.Frontend.IoC\\NorthWind.Sales.Frontend.IoC.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-01-31T01:29:11.514Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "DependencyContainer.cs",
+              "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.Sales.Backend.Ioc\\DependencyContainer.cs",
+              "RelativeDocumentMoniker": "NorthWind.Sales.Backend.Ioc\\DependencyContainer.cs",
+              "ToolTip": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.Sales.Backend.Ioc\\DependencyContainer.cs",
+              "RelativeToolTip": "NorthWind.Sales.Backend.Ioc\\DependencyContainer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-30T15:57:09.414Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "GlobalUsings.cs",
+              "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.Sales.Backend.Ioc\\GlobalUsings.cs",
+              "RelativeDocumentMoniker": "NorthWind.Sales.Backend.Ioc\\GlobalUsings.cs",
+              "ToolTip": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.Sales.Backend.Ioc\\GlobalUsings.cs",
+              "RelativeToolTip": "NorthWind.Sales.Backend.Ioc\\GlobalUsings.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-30T17:44:23.036Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "EndpointsContainer.cs",
+              "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.Sales.Backend.Ioc\\EndpointsContainer.cs",
+              "RelativeDocumentMoniker": "NorthWind.Sales.Backend.Ioc\\EndpointsContainer.cs",
+              "ToolTip": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.Sales.Backend.Ioc\\EndpointsContainer.cs",
+              "RelativeToolTip": "NorthWind.Sales.Backend.Ioc\\EndpointsContainer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T19:21:52.763Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "NorthWind.Sales.Backend.Ioc.csproj",
+              "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.Sales.Backend.Ioc\\NorthWind.Sales.Backend.Ioc.csproj",
+              "RelativeDocumentMoniker": "NorthWind.Sales.Backend.Ioc\\NorthWind.Sales.Backend.Ioc.csproj",
+              "ToolTip": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.Sales.Backend.Ioc\\NorthWind.Sales.Backend.Ioc.csproj",
+              "RelativeToolTip": "NorthWind.Sales.Backend.Ioc\\NorthWind.Sales.Backend.Ioc.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-01-30T22:03:55.724Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "NorthWindContext.cs",
+              "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.Sales.Backend.DataContext.EFCore\\DataContexts\\NorthWindContext.cs",
+              "RelativeDocumentMoniker": "NorthWind.Sales.Backend.DataContext.EFCore\\DataContexts\\NorthWindContext.cs",
+              "ToolTip": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.Sales.Backend.DataContext.EFCore\\DataContexts\\NorthWindContext.cs",
+              "RelativeToolTip": "NorthWind.Sales.Backend.DataContext.EFCore\\DataContexts\\NorthWindContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAACMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-30T21:46:08.178Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "GlobalUsigs.cs",
+              "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.Result.Entities\\GlobalUsigs.cs",
+              "RelativeDocumentMoniker": "NorthWind.Result.Entities\\GlobalUsigs.cs",
+              "ToolTip": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.Result.Entities\\GlobalUsigs.cs",
+              "RelativeToolTip": "NorthWind.Result.Entities\\GlobalUsigs.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-30T18:11:09.789Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "UserServiceFake.cs",
+              "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.UserServices\\UserServiceFake.cs",
+              "RelativeDocumentMoniker": "NorthWind.UserServices\\UserServiceFake.cs",
+              "ToolTip": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.UserServices\\UserServiceFake.cs",
+              "RelativeToolTip": "NorthWind.UserServices\\UserServiceFake.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-30T18:01:05.471Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "ResultErrorOnly.cs",
+              "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.Result.Entities\\ResultErrorOnly.cs",
+              "RelativeDocumentMoniker": "NorthWind.Result.Entities\\ResultErrorOnly.cs",
+              "ToolTip": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.Result.Entities\\ResultErrorOnly.cs",
+              "RelativeToolTip": "NorthWind.Result.Entities\\ResultErrorOnly.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAQwBgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-30T18:11:36.863Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 139,
               "Title": "20260130175804_AddUserNameToDomainLog.cs",
               "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.Sales.Backend.DataContext.EFCore\\Migrations\\NorthWindDomainLogs\\20260130175804_AddUserNameToDomainLog.cs",
               "RelativeDocumentMoniker": "NorthWind.Sales.Backend.DataContext.EFCore\\Migrations\\NorthWindDomainLogs\\20260130175804_AddUserNameToDomainLog.cs",
@@ -829,7 +919,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 18,
+              "DocumentIndex": 24,
               "Title": "DomainLogsRepository.cs",
               "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.Sales.Backend.Repositories\\Repositories\\DomainLogsRepository.cs",
               "RelativeDocumentMoniker": "NorthWind.Sales.Backend.Repositories\\Repositories\\DomainLogsRepository.cs",
@@ -842,7 +932,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 19,
+              "DocumentIndex": 25,
               "Title": "DomainLog.cs",
               "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.Sales.Backend.Repositories\\Entities\\DomainLog.cs",
               "RelativeDocumentMoniker": "NorthWind.Sales.Backend.Repositories\\Entities\\DomainLog.cs",
@@ -855,7 +945,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 20,
+              "DocumentIndex": 26,
               "Title": "NorthWind.Sales.Backend.Repositories.csproj",
               "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.Sales.Backend.Repositories\\NorthWind.Sales.Backend.Repositories.csproj",
               "RelativeDocumentMoniker": "NorthWind.Sales.Backend.Repositories\\NorthWind.Sales.Backend.Repositories.csproj",
@@ -868,7 +958,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 21,
+              "DocumentIndex": 27,
               "Title": "DependencyContainer.cs",
               "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.Exceptions.Entities\\DependencyContainer.cs",
               "RelativeDocumentMoniker": "NorthWind.Exceptions.Entities\\DependencyContainer.cs",
@@ -881,7 +971,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 22,
+              "DocumentIndex": 28,
               "Title": "UnauthorizedAccessExceptionHandler.cs",
               "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.Exceptions.Entities\\ExceptionHandlers\\UnauthorizedAccessExceptionHandler.cs",
               "RelativeDocumentMoniker": "NorthWind.Exceptions.Entities\\ExceptionHandlers\\UnauthorizedAccessExceptionHandler.cs",
@@ -894,7 +984,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 23,
+              "DocumentIndex": 29,
               "Title": "ExceptionMessages.resx",
               "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.Exceptions.Entities\\Resources\\ExceptionMessages.resx",
               "RelativeDocumentMoniker": "NorthWind.Exceptions.Entities\\Resources\\ExceptionMessages.resx",
@@ -906,7 +996,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 24,
+              "DocumentIndex": 30,
               "Title": "UserService.cs",
               "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.UserServices\\UserService.cs",
               "RelativeDocumentMoniker": "NorthWind.UserServices\\UserService.cs",
@@ -919,7 +1009,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 25,
+              "DocumentIndex": 31,
               "Title": "GlobalUsings.cs",
               "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.UserServices\\GlobalUsings.cs",
               "RelativeDocumentMoniker": "NorthWind.UserServices\\GlobalUsings.cs",
@@ -932,7 +1022,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 28,
+              "DocumentIndex": 34,
               "Title": "DomainLog.cs",
               "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.DomainLogs.Entities\\ValueObjects\\DomainLog.cs",
               "RelativeDocumentMoniker": "NorthWind.DomainLogs.Entities\\ValueObjects\\DomainLog.cs",
@@ -945,7 +1035,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 26,
+              "DocumentIndex": 32,
               "Title": "CreateOrderInteractor.cs",
               "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.Sales.Backend.UseCases\\CreateOrder\\CreateOrderInteractor.cs",
               "RelativeDocumentMoniker": "NorthWind.Sales.Backend.UseCases\\CreateOrder\\CreateOrderInteractor.cs",
@@ -958,7 +1048,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 27,
+              "DocumentIndex": 33,
               "Title": "GlobalUsings.cs",
               "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.Sales.Backend.UseCases\\GlobalUsings.cs",
               "RelativeDocumentMoniker": "NorthWind.Sales.Backend.UseCases\\GlobalUsings.cs",
@@ -971,7 +1061,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 29,
+              "DocumentIndex": 35,
               "Title": "DomainLogger.cs",
               "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.DomainLogs.Entities\\Services\\DomainLogger.cs",
               "RelativeDocumentMoniker": "NorthWind.DomainLogs.Entities\\Services\\DomainLogger.cs",
@@ -984,7 +1074,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 30,
+              "DocumentIndex": 36,
               "Title": "GuardUser.cs",
               "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.Entities\\Guards\\GuardUser.cs",
               "RelativeDocumentMoniker": "NorthWind.Entities\\Guards\\GuardUser.cs",
@@ -997,7 +1087,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 31,
+              "DocumentIndex": 37,
               "Title": "GlobalUsings.cs",
               "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.Entities\\GlobalUsings.cs",
               "RelativeDocumentMoniker": "NorthWind.Entities\\GlobalUsings.cs",
@@ -1010,7 +1100,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 33,
+              "DocumentIndex": 39,
               "Title": "IUserService.cs",
               "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.Entities\\Interfaces\\IUserService.cs",
               "RelativeDocumentMoniker": "NorthWind.Entities\\Interfaces\\IUserService.cs",
@@ -1023,7 +1113,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 32,
+              "DocumentIndex": 38,
               "Title": "NorthWind.Entities.csproj",
               "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.Entities\\NorthWind.Entities.csproj",
               "RelativeDocumentMoniker": "NorthWind.Entities\\NorthWind.Entities.csproj",
@@ -1036,7 +1126,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 34,
+              "DocumentIndex": 40,
               "Title": "SpecialOrderSpecification.cs",
               "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.Sales.Backend.BusinessObjects\\Specifications\\SpecialOrderSpecification.cs",
               "RelativeDocumentMoniker": "NorthWind.Sales.Backend.BusinessObjects\\Specifications\\SpecialOrderSpecification.cs",
@@ -1049,7 +1139,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 35,
+              "DocumentIndex": 41,
               "Title": "GlobalUsings.cs",
               "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.Sales.Backend.BusinessObjects\\GlobalUsings.cs",
               "RelativeDocumentMoniker": "NorthWind.Sales.Backend.BusinessObjects\\GlobalUsings.cs",
@@ -1062,7 +1152,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 36,
+              "DocumentIndex": 42,
               "Title": "NorthWind.Sales.Backend.BusinessObjects.csproj",
               "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.Sales.Backend.BusinessObjects\\NorthWind.Sales.Backend.BusinessObjects.csproj",
               "RelativeDocumentMoniker": "NorthWind.Sales.Backend.BusinessObjects\\NorthWind.Sales.Backend.BusinessObjects.csproj",
@@ -1075,7 +1165,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 38,
+              "DocumentIndex": 44,
               "Title": "IMailService.cs",
               "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.Entities\\Interfaces\\IMailService.cs",
               "RelativeDocumentMoniker": "NorthWind.Entities\\Interfaces\\IMailService.cs",
@@ -1088,7 +1178,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 37,
+              "DocumentIndex": 43,
               "Title": "Specification.cs",
               "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.Entities\\Abstractions\\Specification.cs",
               "RelativeDocumentMoniker": "NorthWind.Entities\\Abstractions\\Specification.cs",
@@ -1101,7 +1191,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 39,
+              "DocumentIndex": 45,
               "Title": "IUnitOfWork.cs",
               "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.Entities\\Interfaces\\IUnitOfWork.cs",
               "RelativeDocumentMoniker": "NorthWind.Entities\\Interfaces\\IUnitOfWork.cs",
@@ -1114,7 +1204,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 40,
+              "DocumentIndex": 46,
               "Title": "MailService.cs",
               "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.Sales.Backend.SmtpGateways\\MailService.cs",
               "RelativeDocumentMoniker": "NorthWind.Sales.Backend.SmtpGateways\\MailService.cs",
@@ -1127,7 +1217,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 41,
+              "DocumentIndex": 47,
               "Title": "NorthWind.Sales.Backend.SmtpGateways.csproj",
               "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.Sales.Backend.SmtpGateways\\NorthWind.Sales.Backend.SmtpGateways.csproj",
               "RelativeDocumentMoniker": "NorthWind.Sales.Backend.SmtpGateways\\NorthWind.Sales.Backend.SmtpGateways.csproj",
@@ -1140,7 +1230,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 42,
+              "DocumentIndex": 48,
               "Title": "CreateOrderMessages.resx",
               "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.Sales.Backend.UseCases\\Resources\\CreateOrderMessages.resx",
               "RelativeDocumentMoniker": "NorthWind.Sales.Backend.UseCases\\Resources\\CreateOrderMessages.resx",
@@ -1152,7 +1242,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 43,
+              "DocumentIndex": 49,
               "Title": "DependencyContainer.cs",
               "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.Transactions.Entities\\DependencyContainer.cs",
               "RelativeDocumentMoniker": "NorthWind.Transactions.Entities\\DependencyContainer.cs",
@@ -1165,7 +1255,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 44,
+              "DocumentIndex": 50,
               "Title": "GlobalUsings.cs",
               "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.Transactions.Entities\\GlobalUsings.cs",
               "RelativeDocumentMoniker": "NorthWind.Transactions.Entities\\GlobalUsings.cs",
@@ -1178,7 +1268,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 46,
+              "DocumentIndex": 52,
               "Title": "DomainTransaction.cs",
               "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.Transactions.Entities\\Services\\DomainTransaction.cs",
               "RelativeDocumentMoniker": "NorthWind.Transactions.Entities\\Services\\DomainTransaction.cs",
@@ -1191,7 +1281,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 45,
+              "DocumentIndex": 51,
               "Title": "NorthWind.Transactions.Entities.csproj",
               "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.Transactions.Entities\\NorthWind.Transactions.Entities.csproj",
               "RelativeDocumentMoniker": "NorthWind.Transactions.Entities\\NorthWind.Transactions.Entities.csproj",
@@ -1204,7 +1294,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 47,
+              "DocumentIndex": 53,
               "Title": "IDomainTransaction.cs",
               "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.Transactions.Entities\\Interfaces\\IDomainTransaction.cs",
               "RelativeDocumentMoniker": "NorthWind.Transactions.Entities\\Interfaces\\IDomainTransaction.cs",
@@ -1217,7 +1307,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 48,
+              "DocumentIndex": 54,
               "Title": "GlobalUsing.cs",
               "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.Sales.Frontend.WebApiGateways\\GlobalUsing.cs",
               "RelativeDocumentMoniker": "NorthWind.Sales.Frontend.WebApiGateways\\GlobalUsing.cs",
@@ -1230,7 +1320,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 49,
+              "DocumentIndex": 55,
               "Title": "IDomainEvent.cs",
               "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.Events.Entities\\Interfaces\\IDomainEvent.cs",
               "RelativeDocumentMoniker": "NorthWind.Events.Entities\\Interfaces\\IDomainEvent.cs",
@@ -1243,7 +1333,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 50,
+              "DocumentIndex": 56,
               "Title": "CreateOrderViewModel.cs",
               "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.Sales.Frontend.Views\\ViewModels\\CreateOrder\\CreateOrderViewModel.cs",
               "RelativeDocumentMoniker": "NorthWind.Sales.Frontend.Views\\ViewModels\\CreateOrder\\CreateOrderViewModel.cs",
@@ -1256,7 +1346,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 51,
+              "DocumentIndex": 57,
               "Title": "GlobalUsings.cs.cs",
               "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.Sales.Frontend.Views\\GlobalUsings.cs.cs",
               "RelativeDocumentMoniker": "NorthWind.Sales.Frontend.Views\\GlobalUsings.cs.cs",
@@ -1269,7 +1359,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 52,
+              "DocumentIndex": 58,
               "Title": "CreateOrderGateway.cs",
               "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.Sales.Frontend.WebApiGateways\\CreateOrderGateway.cs",
               "RelativeDocumentMoniker": "NorthWind.Sales.Frontend.WebApiGateways\\CreateOrderGateway.cs",
@@ -1282,20 +1372,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 53,
-              "Title": "DependencyContainer.cs",
-              "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.Sales.Frontend.WebApiGateways\\DependencyContainer.cs",
-              "RelativeDocumentMoniker": "NorthWind.Sales.Frontend.WebApiGateways\\DependencyContainer.cs",
-              "ToolTip": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.Sales.Frontend.WebApiGateways\\DependencyContainer.cs",
-              "RelativeToolTip": "NorthWind.Sales.Frontend.WebApiGateways\\DependencyContainer.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-29T19:43:15.636Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 54,
+              "DocumentIndex": 59,
               "Title": "DependencyContainer.cs",
               "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.HttpDelegatingHandlers\\DependencyContainer.cs",
               "RelativeDocumentMoniker": "NorthWind.HttpDelegatingHandlers\\DependencyContainer.cs",
@@ -1308,7 +1385,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 55,
+              "DocumentIndex": 60,
               "Title": "ExceptionDelegatingHandler.cs",
               "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.HttpDelegatingHandlers\\ExceptionDelegatingHandler.cs",
               "RelativeDocumentMoniker": "NorthWind.HttpDelegatingHandlers\\ExceptionDelegatingHandler.cs",
@@ -1321,7 +1398,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 56,
+              "DocumentIndex": 61,
               "Title": "GlobalUsings.cs",
               "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.HttpDelegatingHandlers\\GlobalUsings.cs",
               "RelativeDocumentMoniker": "NorthWind.HttpDelegatingHandlers\\GlobalUsings.cs",
@@ -1334,7 +1411,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 57,
+              "DocumentIndex": 62,
               "Title": "GuardDBContext.cs",
               "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.Sales.Backend.DataContext.EFCore\\Guards\\GuardDBContext.cs",
               "RelativeDocumentMoniker": "NorthWind.Sales.Backend.DataContext.EFCore\\Guards\\GuardDBContext.cs",
@@ -1347,7 +1424,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 58,
+              "DocumentIndex": 63,
               "Title": "NorthWind.Sales.Backend.DataContext.EFCore.csproj",
               "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.Sales.Backend.DataContext.EFCore\\NorthWind.Sales.Backend.DataContext.EFCore.csproj",
               "RelativeDocumentMoniker": "NorthWind.Sales.Backend.DataContext.EFCore\\NorthWind.Sales.Backend.DataContext.EFCore.csproj",
@@ -1360,7 +1437,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 59,
+              "DocumentIndex": 64,
               "Title": "GuardModel.cs",
               "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.Sales.Backend.BusinessObjects\\Guards\\GuardModel.cs",
               "RelativeDocumentMoniker": "NorthWind.Sales.Backend.BusinessObjects\\Guards\\GuardModel.cs",
@@ -1373,7 +1450,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 60,
+              "DocumentIndex": 65,
               "Title": "ValidationException.cs",
               "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.Exceptions.Entities\\Exceptions\\ValidationException.cs",
               "RelativeDocumentMoniker": "NorthWind.Exceptions.Entities\\Exceptions\\ValidationException.cs",
@@ -1386,7 +1463,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 61,
+              "DocumentIndex": 66,
               "Title": "NorthWind.Exceptions.Entities.csproj",
               "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.Exceptions.Entities\\NorthWind.Exceptions.Entities.csproj",
               "RelativeDocumentMoniker": "NorthWind.Exceptions.Entities\\NorthWind.Exceptions.Entities.csproj",
@@ -1399,7 +1476,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 62,
+              "DocumentIndex": 67,
               "Title": "ValidationExceptionHandler.cs",
               "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.Exceptions.Entities\\ExceptionHandlers\\ValidationExceptionHandler.cs",
               "RelativeDocumentMoniker": "NorthWind.Exceptions.Entities\\ExceptionHandlers\\ValidationExceptionHandler.cs",
@@ -1412,7 +1489,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 63,
+              "DocumentIndex": 68,
               "Title": "UpdateExceptionHandler.cs",
               "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.Exceptions.Entities\\ExceptionHandlers\\UpdateExceptionHandler.cs",
               "RelativeDocumentMoniker": "NorthWind.Exceptions.Entities\\ExceptionHandlers\\UpdateExceptionHandler.cs",
@@ -1425,7 +1502,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 64,
+              "DocumentIndex": 69,
               "Title": "UnhandledExceptionHandler.cs",
               "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.Exceptions.Entities\\ExceptionHandlers\\UnhandledExceptionHandler.cs",
               "RelativeDocumentMoniker": "NorthWind.Exceptions.Entities\\ExceptionHandlers\\UnhandledExceptionHandler.cs",
@@ -1438,7 +1515,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 65,
+              "DocumentIndex": 70,
               "Title": "GlobalUsings.cs",
               "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.Exceptions.Entities\\GlobalUsings.cs",
               "RelativeDocumentMoniker": "NorthWind.Exceptions.Entities\\GlobalUsings.cs",
@@ -1451,7 +1528,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 66,
+              "DocumentIndex": 71,
               "Title": "HttpContextExtensions.cs",
               "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.Exceptions.Entities\\Extensions\\HttpContextExtensions.cs",
               "RelativeDocumentMoniker": "NorthWind.Exceptions.Entities\\Extensions\\HttpContextExtensions.cs",
@@ -1464,7 +1541,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 67,
+              "DocumentIndex": 72,
               "Title": "UpdateException.cs",
               "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.Exceptions.Entities\\Exceptions\\UpdateException.cs",
               "RelativeDocumentMoniker": "NorthWind.Exceptions.Entities\\Exceptions\\UpdateException.cs",
@@ -1477,7 +1554,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 68,
+              "DocumentIndex": 73,
               "Title": "NorthWind.Sales.Validators.Entities.csproj",
               "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.Sales.Validators.Entities\\NorthWind.Sales.Validators.Entities.csproj",
               "RelativeDocumentMoniker": "NorthWind.Sales.Validators.Entities\\NorthWind.Sales.Validators.Entities.csproj",
@@ -1490,7 +1567,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 69,
+              "DocumentIndex": 74,
               "Title": "DependencyContainer.cs",
               "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.Sales.Frontend.Views\\DependencyContainer.cs",
               "RelativeDocumentMoniker": "NorthWind.Sales.Frontend.Views\\DependencyContainer.cs",
@@ -1503,20 +1580,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 70,
-              "Title": "_Imports.razor",
-              "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.Sales.Frontend.Views\\_Imports.razor",
-              "RelativeDocumentMoniker": "NorthWind.Sales.Frontend.Views\\_Imports.razor",
-              "ToolTip": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.Sales.Frontend.Views\\_Imports.razor",
-              "RelativeToolTip": "NorthWind.Sales.Frontend.Views\\_Imports.razor",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAArAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-01-30T02:43:19.956Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 71,
+              "DocumentIndex": 75,
               "Title": "CreateOrderViewModelValidator.cs",
               "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.Sales.Frontend.Views\\ViewModels\\CreateOrder\\CreateOrderViewModelValidator.cs",
               "RelativeDocumentMoniker": "NorthWind.Sales.Frontend.Views\\ViewModels\\CreateOrder\\CreateOrderViewModelValidator.cs",
@@ -1529,7 +1593,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 72,
+              "DocumentIndex": 76,
               "Title": "CreateOrderDetailViewModel.cs",
               "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.Sales.Frontend.Views\\ViewModels\\CreateOrder\\CreateOrderDetailViewModel.cs",
               "RelativeDocumentMoniker": "NorthWind.Sales.Frontend.Views\\ViewModels\\CreateOrder\\CreateOrderDetailViewModel.cs",
@@ -1542,7 +1606,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 73,
+              "DocumentIndex": 77,
               "Title": "ModelValidator.cs",
               "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.RazorComponents\\Validators\\ModelValidator.cs",
               "RelativeDocumentMoniker": "NorthWind.RazorComponents\\Validators\\ModelValidator.cs",
@@ -1555,7 +1619,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 74,
+              "DocumentIndex": 78,
               "Title": "NorthWind.RazorComponents.csproj",
               "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.RazorComponents\\NorthWind.RazorComponents.csproj",
               "RelativeDocumentMoniker": "NorthWind.RazorComponents\\NorthWind.RazorComponents.csproj",
@@ -1568,7 +1632,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 75,
+              "DocumentIndex": 79,
               "Title": "CreateOrderProductValidator.cs",
               "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.Sales.Backend.UseCases\\CreateOrder\\CreateOrderProductValidator.cs",
               "RelativeDocumentMoniker": "NorthWind.Sales.Backend.UseCases\\CreateOrder\\CreateOrderProductValidator.cs",
@@ -1581,7 +1645,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 76,
+              "DocumentIndex": 80,
               "Title": "CreateOrderCustomerValidator.cs",
               "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.Sales.Backend.UseCases\\CreateOrder\\CreateOrderCustomerValidator.cs",
               "RelativeDocumentMoniker": "NorthWind.Sales.Backend.UseCases\\CreateOrder\\CreateOrderCustomerValidator.cs",
@@ -1594,7 +1658,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 77,
+              "DocumentIndex": 81,
               "Title": "NorthWind.Sales.Backend.UseCases.csproj",
               "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.Sales.Backend.UseCases\\NorthWind.Sales.Backend.UseCases.csproj",
               "RelativeDocumentMoniker": "NorthWind.Sales.Backend.UseCases\\NorthWind.Sales.Backend.UseCases.csproj",
@@ -1607,7 +1671,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 78,
+              "DocumentIndex": 82,
               "Title": "OrderDetailConfiguration.cs",
               "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.Sales.Backend.DataContext.EFCore\\Configurations\\OrderDetailConfiguration.cs",
               "RelativeDocumentMoniker": "NorthWind.Sales.Backend.DataContext.EFCore\\Configurations\\OrderDetailConfiguration.cs",
@@ -1620,7 +1684,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 79,
+              "DocumentIndex": 83,
               "Title": "OrderConfiguration.cs",
               "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.Sales.Backend.DataContext.EFCore\\Configurations\\OrderConfiguration.cs",
               "RelativeDocumentMoniker": "NorthWind.Sales.Backend.DataContext.EFCore\\Configurations\\OrderConfiguration.cs",
@@ -1633,7 +1697,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 80,
+              "DocumentIndex": 84,
               "Title": "ProductConfiguration.cs",
               "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.Sales.Backend.DataContext.EFCore\\Configurations\\ProductConfiguration.cs",
               "RelativeDocumentMoniker": "NorthWind.Sales.Backend.DataContext.EFCore\\Configurations\\ProductConfiguration.cs",
@@ -1646,7 +1710,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 81,
+              "DocumentIndex": 85,
               "Title": "CustomerConfiguration.cs",
               "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.Sales.Backend.DataContext.EFCore\\Configurations\\CustomerConfiguration.cs",
               "RelativeDocumentMoniker": "NorthWind.Sales.Backend.DataContext.EFCore\\Configurations\\CustomerConfiguration.cs",
@@ -1659,7 +1723,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 82,
+              "DocumentIndex": 86,
               "Title": "CommandsRepository.cs",
               "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.Sales.Backend.Repositories\\Repositories\\CommandsRepository.cs",
               "RelativeDocumentMoniker": "NorthWind.Sales.Backend.Repositories\\Repositories\\CommandsRepository.cs",
@@ -1672,7 +1736,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 83,
+              "DocumentIndex": 87,
               "Title": "INorthWindSalesQueriesDataContext.cs",
               "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.Sales.Backend.Repositories\\Interfaces\\INorthWindSalesQueriesDataContext.cs",
               "RelativeDocumentMoniker": "NorthWind.Sales.Backend.Repositories\\Interfaces\\INorthWindSalesQueriesDataContext.cs",
@@ -1685,7 +1749,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 84,
+              "DocumentIndex": 88,
               "Title": "Product.cs",
               "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.Sales.Backend.Repositories\\Entities\\Product.cs",
               "RelativeDocumentMoniker": "NorthWind.Sales.Backend.Repositories\\Entities\\Product.cs",
@@ -1698,7 +1762,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 85,
+              "DocumentIndex": 89,
               "Title": "Customer.cs",
               "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.Sales.Backend.Repositories\\Entities\\Customer.cs",
               "RelativeDocumentMoniker": "NorthWind.Sales.Backend.Repositories\\Entities\\Customer.cs",
@@ -1711,7 +1775,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 86,
+              "DocumentIndex": 90,
               "Title": "IQueriesRepository.cs",
               "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.Sales.Backend.BusinessObjects\\Interfaces\\Repositories\\IQueriesRepository.cs",
               "RelativeDocumentMoniker": "NorthWind.Sales.Backend.BusinessObjects\\Interfaces\\Repositories\\IQueriesRepository.cs",
@@ -1724,7 +1788,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 87,
+              "DocumentIndex": 91,
               "Title": "ProductUnitsInStock.cs",
               "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.Sales.Backend.BusinessObjects\\ValueObjects\\ProductUnitsInStock.cs",
               "RelativeDocumentMoniker": "NorthWind.Sales.Backend.BusinessObjects\\ValueObjects\\ProductUnitsInStock.cs",
@@ -1737,7 +1801,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 88,
+              "DocumentIndex": 92,
               "Title": "GlobalUsings.cs",
               "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.Sales.Frontend.IoC\\GlobalUsings.cs",
               "RelativeDocumentMoniker": "NorthWind.Sales.Frontend.IoC\\GlobalUsings.cs",
@@ -1750,7 +1814,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 89,
+              "DocumentIndex": 93,
               "Title": "DependencyContainer.cs",
               "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.Sales.Validators.Entities\\DependencyContainer.cs",
               "RelativeDocumentMoniker": "NorthWind.Sales.Validators.Entities\\DependencyContainer.cs",
@@ -1763,7 +1827,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 90,
+              "DocumentIndex": 94,
               "Title": "GlobalUsings.cs",
               "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.Sales.Validators.Entities\\GlobalUsings.cs",
               "RelativeDocumentMoniker": "NorthWind.Sales.Validators.Entities\\GlobalUsings.cs",
@@ -1776,7 +1840,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 91,
+              "DocumentIndex": 95,
               "Title": "CreateOrderDtoValidator.cs",
               "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.Sales.Validators.Entities\\CreateOrder\\CreateOrderDtoValidator.cs",
               "RelativeDocumentMoniker": "NorthWind.Sales.Validators.Entities\\CreateOrder\\CreateOrderDtoValidator.cs",
@@ -1789,7 +1853,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 93,
+              "DocumentIndex": 97,
               "Title": "CreateOrderDetailDtoValidator.cs",
               "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.Sales.Validators.Entities\\CreateOrder\\CreateOrderDetailDtoValidator.cs",
               "RelativeDocumentMoniker": "NorthWind.Sales.Validators.Entities\\CreateOrder\\CreateOrderDetailDtoValidator.cs",
@@ -1802,7 +1866,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 92,
+              "DocumentIndex": 96,
               "Title": "CreateOrderMessages.resx",
               "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.Sales.Validators.Entities\\Resources\\CreateOrderMessages.resx",
               "RelativeDocumentMoniker": "NorthWind.Sales.Validators.Entities\\Resources\\CreateOrderMessages.resx",
@@ -1814,7 +1878,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 94,
+              "DocumentIndex": 98,
               "Title": "DependencyContainer.cs",
               "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.ValidationService.FluentValidation\\DependencyContainer.cs",
               "RelativeDocumentMoniker": "NorthWind.ValidationService.FluentValidation\\DependencyContainer.cs",
@@ -1827,7 +1891,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 95,
+              "DocumentIndex": 99,
               "Title": "GlobalUsings.cs",
               "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.ValidationService.FluentValidation\\GlobalUsings.cs",
               "RelativeDocumentMoniker": "NorthWind.ValidationService.FluentValidation\\GlobalUsings.cs",
@@ -1840,7 +1904,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 96,
+              "DocumentIndex": 100,
               "Title": "FluentValidationService.cs",
               "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.ValidationService.FluentValidation\\FluentValidationService.cs",
               "RelativeDocumentMoniker": "NorthWind.ValidationService.FluentValidation\\FluentValidationService.cs",
@@ -1853,7 +1917,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 97,
+              "DocumentIndex": 101,
               "Title": "CollectionValidationRules.cs",
               "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.ValidationService.FluentValidation\\CollectionValidationRules.cs",
               "RelativeDocumentMoniker": "NorthWind.ValidationService.FluentValidation\\CollectionValidationRules.cs",
@@ -1866,7 +1930,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 98,
+              "DocumentIndex": 102,
               "Title": "AbstractValidatorImplementation.cs",
               "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.ValidationService.FluentValidation\\AbstractValidatorImplementation.cs",
               "RelativeDocumentMoniker": "NorthWind.ValidationService.FluentValidation\\AbstractValidatorImplementation.cs",
@@ -1879,7 +1943,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 99,
+              "DocumentIndex": 103,
               "Title": "ValidationRules.cs",
               "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.ValidationService.FluentValidation\\ValidationRules.cs",
               "RelativeDocumentMoniker": "NorthWind.ValidationService.FluentValidation\\ValidationRules.cs",
@@ -1892,7 +1956,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 100,
+              "DocumentIndex": 104,
               "Title": "IValidationService.cs",
               "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.Validation.Entities\\Interfaces\\IValidationService.cs",
               "RelativeDocumentMoniker": "NorthWind.Validation.Entities\\Interfaces\\IValidationService.cs",
@@ -1905,7 +1969,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 102,
+              "DocumentIndex": 106,
               "Title": "DependencyContainer.cs",
               "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.Validation.Entities\\DependencyContainer.cs",
               "RelativeDocumentMoniker": "NorthWind.Validation.Entities\\DependencyContainer.cs",
@@ -1918,7 +1982,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 101,
+              "DocumentIndex": 105,
               "Title": "NorthWind.Validation.Entities.csproj",
               "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.Validation.Entities\\NorthWind.Validation.Entities.csproj",
               "RelativeDocumentMoniker": "NorthWind.Validation.Entities\\NorthWind.Validation.Entities.csproj",
@@ -1931,7 +1995,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 103,
+              "DocumentIndex": 107,
               "Title": "GlobalUsings.cs",
               "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.Validation.Entities\\GlobalUsings.cs",
               "RelativeDocumentMoniker": "NorthWind.Validation.Entities\\GlobalUsings.cs",
@@ -1944,7 +2008,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 104,
+              "DocumentIndex": 108,
               "Title": "ModelValidatorHub.cs",
               "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.Validation.Entities\\Services\\ModelValidatorHub.cs",
               "RelativeDocumentMoniker": "NorthWind.Validation.Entities\\Services\\ModelValidatorHub.cs",
@@ -1957,7 +2021,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 105,
+              "DocumentIndex": 109,
               "Title": "AbstractViewModelValidator.cs",
               "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.Validation.Entities\\Abstractions\\AbstractViewModelValidator.cs",
               "RelativeDocumentMoniker": "NorthWind.Validation.Entities\\Abstractions\\AbstractViewModelValidator.cs",
@@ -1970,7 +2034,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 106,
+              "DocumentIndex": 110,
               "Title": "AbstractModelValidator.cs",
               "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.Validation.Entities\\Abstractions\\AbstractModelValidator.cs",
               "RelativeDocumentMoniker": "NorthWind.Validation.Entities\\Abstractions\\AbstractModelValidator.cs",
@@ -1983,7 +2047,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 107,
+              "DocumentIndex": 111,
               "Title": "ICollectionValidationRules.cs",
               "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.Validation.Entities\\Interfaces\\ICollectionValidationRules.cs",
               "RelativeDocumentMoniker": "NorthWind.Validation.Entities\\Interfaces\\ICollectionValidationRules.cs",
@@ -1996,7 +2060,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 109,
+              "DocumentIndex": 113,
               "Title": "ValidationError.cs",
               "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.Validation.Entities\\ValueObjects\\ValidationError.cs",
               "RelativeDocumentMoniker": "NorthWind.Validation.Entities\\ValueObjects\\ValidationError.cs",
@@ -2009,7 +2073,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 108,
+              "DocumentIndex": 112,
               "Title": "IValidationRules.cs",
               "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.Validation.Entities\\Interfaces\\IValidationRules.cs",
               "RelativeDocumentMoniker": "NorthWind.Validation.Entities\\Interfaces\\IValidationRules.cs",
@@ -2022,7 +2086,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 110,
+              "DocumentIndex": 114,
               "Title": "IModelValidatorHub.cs",
               "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.Validation.Entities\\Interfaces\\IModelValidatorHub.cs",
               "RelativeDocumentMoniker": "NorthWind.Validation.Entities\\Interfaces\\IModelValidatorHub.cs",
@@ -2035,7 +2099,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 111,
+              "DocumentIndex": 115,
               "Title": "IModelValidator.cs",
               "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.Validation.Entities\\Interfaces\\IModelValidator.cs",
               "RelativeDocumentMoniker": "NorthWind.Validation.Entities\\Interfaces\\IModelValidator.cs",
@@ -2048,7 +2112,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 112,
+              "DocumentIndex": 116,
               "Title": "ValidationConstraint.cs",
               "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.Validation.Entities\\Enums\\ValidationConstraint.cs",
               "RelativeDocumentMoniker": "NorthWind.Validation.Entities\\Enums\\ValidationConstraint.cs",
@@ -2061,7 +2125,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 117,
+              "DocumentIndex": 119,
               "Title": "Home.razor",
               "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.Sales.BlazorClient\\Pages\\Home.razor",
               "RelativeDocumentMoniker": "NorthWind.Sales.BlazorClient\\Pages\\Home.razor",
@@ -2074,7 +2138,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 119,
+              "DocumentIndex": 121,
               "Title": "app.css",
               "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.Sales.BlazorClient\\wwwroot\\css\\app.css",
               "RelativeDocumentMoniker": "NorthWind.Sales.BlazorClient\\wwwroot\\css\\app.css",
@@ -2087,20 +2151,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 116,
-              "Title": "CreateOrder.razor",
-              "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.Sales.Frontend.Views\\Pages\\CreateOrder.razor",
-              "RelativeDocumentMoniker": "NorthWind.Sales.Frontend.Views\\Pages\\CreateOrder.razor",
-              "ToolTip": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.Sales.Frontend.Views\\Pages\\CreateOrder.razor",
-              "RelativeToolTip": "NorthWind.Sales.Frontend.Views\\Pages\\CreateOrder.razor",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-01-29T21:32:10.17Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 115,
+              "DocumentIndex": 118,
               "Title": "CreateOrder.razor.cs",
               "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.Sales.Frontend.Views\\Pages\\CreateOrder.razor.cs",
               "RelativeDocumentMoniker": "NorthWind.Sales.Frontend.Views\\Pages\\CreateOrder.razor.cs",
@@ -2113,7 +2164,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 114,
+              "DocumentIndex": 117,
               "Title": "MainLayout.razor.css",
               "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.Sales.Frontend.Views\\Layout\\MainLayout.razor.css",
               "RelativeDocumentMoniker": "NorthWind.Sales.Frontend.Views\\Layout\\MainLayout.razor.css",
@@ -2126,20 +2177,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 113,
-              "Title": "MainLayout.razor",
-              "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.Sales.Frontend.Views\\Layout\\MainLayout.razor",
-              "RelativeDocumentMoniker": "NorthWind.Sales.Frontend.Views\\Layout\\MainLayout.razor",
-              "ToolTip": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.Sales.Frontend.Views\\Layout\\MainLayout.razor",
-              "RelativeToolTip": "NorthWind.Sales.Frontend.Views\\Layout\\MainLayout.razor",
-              "ViewState": "AgIAAAAAAAAAAAAAACBzwCkAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-01-29T21:32:27.7Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 125,
+              "DocumentIndex": 127,
               "Title": "NavMenu.razor.css",
               "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.RazorComponents\\NavBars\\NavMenu.razor.css",
               "RelativeDocumentMoniker": "NorthWind.RazorComponents\\NavBars\\NavMenu.razor.css",
@@ -2152,7 +2190,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 120,
+              "DocumentIndex": 122,
               "Title": "NavMenuItem.razor",
               "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.RazorComponents\\NavBars\\NavMenuItem.razor",
               "RelativeDocumentMoniker": "NorthWind.RazorComponents\\NavBars\\NavMenuItem.razor",
@@ -2165,7 +2203,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 121,
+              "DocumentIndex": 123,
               "Title": "NavMenu.razor",
               "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.RazorComponents\\NavBars\\NavMenu.razor",
               "RelativeDocumentMoniker": "NorthWind.RazorComponents\\NavBars\\NavMenu.razor",
@@ -2178,7 +2216,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 122,
+              "DocumentIndex": 124,
               "Title": "NavMenuLayout.razor",
               "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.RazorComponents\\Layouts\\NavMenuLayout.razor",
               "RelativeDocumentMoniker": "NorthWind.RazorComponents\\Layouts\\NavMenuLayout.razor",
@@ -2191,7 +2229,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 118,
+              "DocumentIndex": 120,
               "Title": "index.html",
               "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.Sales.BlazorClient\\wwwroot\\index.html",
               "RelativeDocumentMoniker": "NorthWind.Sales.BlazorClient\\wwwroot\\index.html",
@@ -2204,7 +2242,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 124,
+              "DocumentIndex": 126,
               "Title": "NavMenuLayout.razor.css",
               "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.RazorComponents\\Layouts\\NavMenuLayout.razor.css",
               "RelativeDocumentMoniker": "NorthWind.RazorComponents\\Layouts\\NavMenuLayout.razor.css",
@@ -2217,7 +2255,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 123,
+              "DocumentIndex": 125,
               "Title": "NavMenu.razor.cs",
               "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.RazorComponents\\NavBars\\NavMenu.razor.cs",
               "RelativeDocumentMoniker": "NorthWind.RazorComponents\\NavBars\\NavMenu.razor.cs",
@@ -2230,7 +2268,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 126,
+              "DocumentIndex": 128,
               "Title": "NavMenuItem.razor.css",
               "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.RazorComponents\\NavBars\\NavMenuItem.razor.css",
               "RelativeDocumentMoniker": "NorthWind.RazorComponents\\NavBars\\NavMenuItem.razor.css",
@@ -2243,7 +2281,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 127,
+              "DocumentIndex": 129,
               "Title": "appsettings.json",
               "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.Sales.BlazorClient\\wwwroot\\appsettings.json",
               "RelativeDocumentMoniker": "NorthWind.Sales.BlazorClient\\wwwroot\\appsettings.json",
@@ -2256,7 +2294,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 128,
+              "DocumentIndex": 130,
               "Title": "GlobaUsings.cs",
               "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.Sales.BlazorClient\\GlobaUsings.cs",
               "RelativeDocumentMoniker": "NorthWind.Sales.BlazorClient\\GlobaUsings.cs",
@@ -2269,7 +2307,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 129,
+              "DocumentIndex": 131,
               "Title": "_Imports.razor",
               "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.RazorComponents\\_Imports.razor",
               "RelativeDocumentMoniker": "NorthWind.RazorComponents\\_Imports.razor",
@@ -2282,7 +2320,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 130,
+              "DocumentIndex": 132,
               "Title": "ExceptionDisplay.razor.css",
               "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.RazorComponents\\Exceptions\\ExceptionDisplay.razor.css",
               "RelativeDocumentMoniker": "NorthWind.RazorComponents\\Exceptions\\ExceptionDisplay.razor.css",
@@ -2295,7 +2333,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 131,
+              "DocumentIndex": 133,
               "Title": "ExceptionDisplay.razor",
               "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.RazorComponents\\Exceptions\\ExceptionDisplay.razor",
               "RelativeDocumentMoniker": "NorthWind.RazorComponents\\Exceptions\\ExceptionDisplay.razor",
@@ -2308,7 +2346,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 132,
+              "DocumentIndex": 134,
               "Title": "ICreateOrderGateway.cs",
               "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.Sales.Frontend.BusinnessObjects\\Interfaces\\ICreateOrderGateway.cs",
               "RelativeDocumentMoniker": "NorthWind.Sales.Frontend.BusinnessObjects\\Interfaces\\ICreateOrderGateway.cs",
@@ -2321,7 +2359,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 133,
+              "DocumentIndex": 135,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.Sales.WebApi\\Program.cs",
               "RelativeDocumentMoniker": "NorthWind.Sales.WebApi\\Program.cs",
@@ -2334,20 +2372,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 134,
-              "Title": "CreateOrderController.cs",
-              "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.Sales.Backend.Controllers\\CreateOrder\\CreateOrderController.cs",
-              "RelativeDocumentMoniker": "NorthWind.Sales.Backend.Controllers\\CreateOrder\\CreateOrderController.cs",
-              "ToolTip": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.Sales.Backend.Controllers\\CreateOrder\\CreateOrderController.cs",
-              "RelativeToolTip": "NorthWind.Sales.Backend.Controllers\\CreateOrder\\CreateOrderController.cs",
-              "ViewState": "AgIAAA4AAAAAAAAAAAAAwAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-29T02:06:35.15Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 135,
+              "DocumentIndex": 136,
               "Title": "CreateOrderPresenter.cs",
               "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.Sales.Backend.Presenters\\CreateOrder\\CreateOrderPresenter.cs",
               "RelativeDocumentMoniker": "NorthWind.Sales.Backend.Presenters\\CreateOrder\\CreateOrderPresenter.cs",
@@ -2360,7 +2385,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 136,
+              "DocumentIndex": 137,
               "Title": "INorthWindSalesCommandDataContext.cs",
               "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.Sales.Backend.Repositories\\Interfaces\\INorthWindSalesCommandDataContext.cs",
               "RelativeDocumentMoniker": "NorthWind.Sales.Backend.Repositories\\Interfaces\\INorthWindSalesCommandDataContext.cs",
@@ -2373,7 +2398,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 137,
+              "DocumentIndex": 138,
               "Title": "OrderDetail.cs",
               "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Dise\u00F1o Web\\NorthWind\\NorthWind.Sales.Backend.Repositories\\Entities\\OrderDetail.cs",
               "RelativeDocumentMoniker": "NorthWind.Sales.Backend.Repositories\\Entities\\OrderDetail.cs",
@@ -2383,14 +2408,6 @@
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-01-29T01:50:20.234Z",
               "EditorCaption": ""
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{269a02dc-6af8-11d3-bdc4-00c04f688e50}"
             }
           ]
         }

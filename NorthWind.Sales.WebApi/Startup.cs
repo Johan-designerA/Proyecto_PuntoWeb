@@ -1,5 +1,4 @@
 ﻿
-
 namespace NorthWind.Sales.WebApi;
 // Clase auxiliar para configurar los servicios del proyecto.
 internal static class Startup
@@ -13,7 +12,7 @@ internal static class Startup
         // Agregar el componente que construye los objetos para documentar los endpoints de Swagger
         // con la funcionalidad de ApiExplorer
         // Genera la documentación de Swagger/OpenAPI. Permite probar la API desde el navegador.
-        builder.Services.AddSwaggerGen();
+        builder.Services.AddSwaggerGenBearer();
 
         // Registrar los servicios de la aplicación
         builder.Services.AddNorthWindSalesServices(
@@ -43,6 +42,22 @@ internal static class Startup
             });
         });
 
+        builder.Services.AddAuthentication(JwtBearerDefaults.AuthenticationScheme)
+            .AddJwtBearer(options =>
+            {
+                // Establecer la configuración del Token.
+                builder.Configuration.GetSection(JwtOptions.SectionKey)
+                    .Bind(options.TokenValidationParameters);
+                // Establecer la llave para validación de la firma.
+                string SecurityKey = builder.Configuration
+                     .GetSection(JwtOptions.SectionKey)[nameof(JwtOptions.SecurityKey)];
+                byte[] SecurityKeyBytes = Encoding.UTF8.GetBytes(SecurityKey);
+               
+                options.TokenValidationParameters.IssuerSigningKey =
+                    new SymmetricSecurityKey(SecurityKeyBytes);
+            });
+        builder.Services.AddAuthorization();
+
         return builder.Build();
     }
 
@@ -66,7 +81,9 @@ internal static class Startup
 
         // Agregar el Middleware CORS
         app.UseCors();
-        
+        app.UseAuthentication();
+        app.UseAuthorization();
+
         return app;
     }
 }
