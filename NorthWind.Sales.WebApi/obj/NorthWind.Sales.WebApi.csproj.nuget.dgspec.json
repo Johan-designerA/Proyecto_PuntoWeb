@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Diseño Web\\NorthWind\\NorthWind.Sales.WebApi\\NorthWind.Sales.WebApi.csproj": {}
+    "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Sales.WebApi\\NorthWind.Sales.WebApi.csproj": {}
   },
   "projects": {
-    "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Diseño Web\\NorthWind\\NorthWind.DomainLogs.Entities\\NorthWind.DomainLogs.Entities.csproj": {
+    "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.DomainLogs.Entities\\NorthWind.DomainLogs.Entities.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Diseño Web\\NorthWind\\NorthWind.DomainLogs.Entities\\NorthWind.DomainLogs.Entities.csproj",
+        "projectUniqueName": "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.DomainLogs.Entities\\NorthWind.DomainLogs.Entities.csproj",
         "projectName": "NorthWind.DomainLogs.Entities",
-        "projectPath": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Diseño Web\\NorthWind\\NorthWind.DomainLogs.Entities\\NorthWind.DomainLogs.Entities.csproj",
+        "projectPath": "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.DomainLogs.Entities\\NorthWind.DomainLogs.Entities.csproj",
         "packagesPath": "C:\\Users\\user\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Diseño Web\\NorthWind\\NorthWind.DomainLogs.Entities\\obj\\",
+        "outputPath": "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.DomainLogs.Entities\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -33,8 +33,8 @@
           "net8.0": {
             "targetAlias": "net8.0",
             "projectReferences": {
-              "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Diseño Web\\NorthWind\\NorthWind.Entities\\NorthWind.Entities.csproj": {
-                "projectPath": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Diseño Web\\NorthWind\\NorthWind.Entities\\NorthWind.Entities.csproj"
+              "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Entities\\NorthWind.Entities.csproj": {
+                "projectPath": "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Entities\\NorthWind.Entities.csproj"
               }
             }
           }
@@ -80,14 +80,14 @@
         }
       }
     },
-    "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Diseño Web\\NorthWind\\NorthWind.Entities\\NorthWind.Entities.csproj": {
+    "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Entities\\NorthWind.Entities.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Diseño Web\\NorthWind\\NorthWind.Entities\\NorthWind.Entities.csproj",
+        "projectUniqueName": "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Entities\\NorthWind.Entities.csproj",
         "projectName": "NorthWind.Entities",
-        "projectPath": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Diseño Web\\NorthWind\\NorthWind.Entities\\NorthWind.Entities.csproj",
+        "projectPath": "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Entities\\NorthWind.Entities.csproj",
         "packagesPath": "C:\\Users\\user\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Diseño Web\\NorthWind\\NorthWind.Entities\\obj\\",
+        "outputPath": "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Entities\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -146,14 +146,14 @@
         }
       }
     },
-    "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Diseño Web\\NorthWind\\NorthWind.Events.Entities\\NorthWind.Events.Entities.csproj": {
+    "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Events.Entities\\NorthWind.Events.Entities.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Diseño Web\\NorthWind\\NorthWind.Events.Entities\\NorthWind.Events.Entities.csproj",
+        "projectUniqueName": "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Events.Entities\\NorthWind.Events.Entities.csproj",
         "projectName": "NorthWind.Events.Entities",
-        "projectPath": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Diseño Web\\NorthWind\\NorthWind.Events.Entities\\NorthWind.Events.Entities.csproj",
+        "projectPath": "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Events.Entities\\NorthWind.Events.Entities.csproj",
         "packagesPath": "C:\\Users\\user\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Diseño Web\\NorthWind\\NorthWind.Events.Entities\\obj\\",
+        "outputPath": "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Events.Entities\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -218,14 +218,14 @@
         }
       }
     },
-    "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Diseño Web\\NorthWind\\NorthWind.Exceptions.Entities\\NorthWind.Exceptions.Entities.csproj": {
+    "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Exceptions.Entities\\NorthWind.Exceptions.Entities.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Diseño Web\\NorthWind\\NorthWind.Exceptions.Entities\\NorthWind.Exceptions.Entities.csproj",
+        "projectUniqueName": "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Exceptions.Entities\\NorthWind.Exceptions.Entities.csproj",
         "projectName": "NorthWind.Exceptions.Entities",
-        "projectPath": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Diseño Web\\NorthWind\\NorthWind.Exceptions.Entities\\NorthWind.Exceptions.Entities.csproj",
+        "projectPath": "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Exceptions.Entities\\NorthWind.Exceptions.Entities.csproj",
         "packagesPath": "C:\\Users\\user\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Diseño Web\\NorthWind\\NorthWind.Exceptions.Entities\\obj\\",
+        "outputPath": "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Exceptions.Entities\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -247,8 +247,8 @@
           "net8.0": {
             "targetAlias": "net8.0",
             "projectReferences": {
-              "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Diseño Web\\NorthWind\\NorthWind.Sales.Validators.Entities\\NorthWind.Sales.Validators.Entities.csproj": {
-                "projectPath": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Diseño Web\\NorthWind\\NorthWind.Sales.Validators.Entities\\NorthWind.Sales.Validators.Entities.csproj"
+              "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Sales.Validators.Entities\\NorthWind.Sales.Validators.Entities.csproj": {
+                "projectPath": "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Sales.Validators.Entities\\NorthWind.Sales.Validators.Entities.csproj"
               }
             }
           }
@@ -291,14 +291,14 @@
         }
       }
     },
-    "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Diseño Web\\NorthWind\\NorthWind.Sales.Backend.BusinessObjects\\NorthWind.Sales.Backend.BusinessObjects.csproj": {
+    "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Sales.Backend.BusinessObjects\\NorthWind.Sales.Backend.BusinessObjects.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Diseño Web\\NorthWind\\NorthWind.Sales.Backend.BusinessObjects\\NorthWind.Sales.Backend.BusinessObjects.csproj",
+        "projectUniqueName": "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Sales.Backend.BusinessObjects\\NorthWind.Sales.Backend.BusinessObjects.csproj",
         "projectName": "NorthWind.Sales.Backend.BusinessObjects",
-        "projectPath": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Diseño Web\\NorthWind\\NorthWind.Sales.Backend.BusinessObjects\\NorthWind.Sales.Backend.BusinessObjects.csproj",
+        "projectPath": "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Sales.Backend.BusinessObjects\\NorthWind.Sales.Backend.BusinessObjects.csproj",
         "packagesPath": "C:\\Users\\user\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Diseño Web\\NorthWind\\NorthWind.Sales.Backend.BusinessObjects\\obj\\",
+        "outputPath": "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Sales.Backend.BusinessObjects\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -320,26 +320,26 @@
           "net8.0": {
             "targetAlias": "net8.0",
             "projectReferences": {
-              "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Diseño Web\\NorthWind\\NorthWind.DomainLogs.Entities\\NorthWind.DomainLogs.Entities.csproj": {
-                "projectPath": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Diseño Web\\NorthWind\\NorthWind.DomainLogs.Entities\\NorthWind.DomainLogs.Entities.csproj"
+              "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.DomainLogs.Entities\\NorthWind.DomainLogs.Entities.csproj": {
+                "projectPath": "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.DomainLogs.Entities\\NorthWind.DomainLogs.Entities.csproj"
               },
-              "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Diseño Web\\NorthWind\\NorthWind.Entities\\NorthWind.Entities.csproj": {
-                "projectPath": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Diseño Web\\NorthWind\\NorthWind.Entities\\NorthWind.Entities.csproj"
+              "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Entities\\NorthWind.Entities.csproj": {
+                "projectPath": "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Entities\\NorthWind.Entities.csproj"
               },
-              "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Diseño Web\\NorthWind\\NorthWind.Events.Entities\\NorthWind.Events.Entities.csproj": {
-                "projectPath": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Diseño Web\\NorthWind\\NorthWind.Events.Entities\\NorthWind.Events.Entities.csproj"
+              "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Events.Entities\\NorthWind.Events.Entities.csproj": {
+                "projectPath": "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Events.Entities\\NorthWind.Events.Entities.csproj"
               },
-              "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Diseño Web\\NorthWind\\NorthWind.Exceptions.Entities\\NorthWind.Exceptions.Entities.csproj": {
-                "projectPath": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Diseño Web\\NorthWind\\NorthWind.Exceptions.Entities\\NorthWind.Exceptions.Entities.csproj"
+              "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Exceptions.Entities\\NorthWind.Exceptions.Entities.csproj": {
+                "projectPath": "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Exceptions.Entities\\NorthWind.Exceptions.Entities.csproj"
               },
-              "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Diseño Web\\NorthWind\\NorthWind.Sales.Entities\\NorthWind.Sales.Entities.csproj": {
-                "projectPath": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Diseño Web\\NorthWind\\NorthWind.Sales.Entities\\NorthWind.Sales.Entities.csproj"
+              "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Sales.Entities\\NorthWind.Sales.Entities.csproj": {
+                "projectPath": "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Sales.Entities\\NorthWind.Sales.Entities.csproj"
               },
-              "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Diseño Web\\NorthWind\\NorthWind.Transactions.Entities\\NorthWind.Transactions.Entities.csproj": {
-                "projectPath": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Diseño Web\\NorthWind\\NorthWind.Transactions.Entities\\NorthWind.Transactions.Entities.csproj"
+              "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Transactions.Entities\\NorthWind.Transactions.Entities.csproj": {
+                "projectPath": "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Transactions.Entities\\NorthWind.Transactions.Entities.csproj"
               },
-              "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Diseño Web\\NorthWind\\NorthWind.Validation.Entities\\NorthWind.Validation.Entities.csproj": {
-                "projectPath": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Diseño Web\\NorthWind\\NorthWind.Validation.Entities\\NorthWind.Validation.Entities.csproj"
+              "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Validation.Entities\\NorthWind.Validation.Entities.csproj": {
+                "projectPath": "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Validation.Entities\\NorthWind.Validation.Entities.csproj"
               }
             }
           }
@@ -379,14 +379,14 @@
         }
       }
     },
-    "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Diseño Web\\NorthWind\\NorthWind.Sales.Backend.Controllers\\NorthWind.Sales.Backend.Controllers.csproj": {
+    "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Sales.Backend.Controllers\\NorthWind.Sales.Backend.Controllers.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Diseño Web\\NorthWind\\NorthWind.Sales.Backend.Controllers\\NorthWind.Sales.Backend.Controllers.csproj",
+        "projectUniqueName": "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Sales.Backend.Controllers\\NorthWind.Sales.Backend.Controllers.csproj",
         "projectName": "NorthWind.Sales.Backend.Controllers",
-        "projectPath": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Diseño Web\\NorthWind\\NorthWind.Sales.Backend.Controllers\\NorthWind.Sales.Backend.Controllers.csproj",
+        "projectPath": "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Sales.Backend.Controllers\\NorthWind.Sales.Backend.Controllers.csproj",
         "packagesPath": "C:\\Users\\user\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Diseño Web\\NorthWind\\NorthWind.Sales.Backend.Controllers\\obj\\",
+        "outputPath": "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Sales.Backend.Controllers\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -408,8 +408,8 @@
           "net8.0": {
             "targetAlias": "net8.0",
             "projectReferences": {
-              "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Diseño Web\\NorthWind\\NorthWind.Sales.Backend.BusinessObjects\\NorthWind.Sales.Backend.BusinessObjects.csproj": {
-                "projectPath": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Diseño Web\\NorthWind\\NorthWind.Sales.Backend.BusinessObjects\\NorthWind.Sales.Backend.BusinessObjects.csproj"
+              "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Sales.Backend.BusinessObjects\\NorthWind.Sales.Backend.BusinessObjects.csproj": {
+                "projectPath": "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Sales.Backend.BusinessObjects\\NorthWind.Sales.Backend.BusinessObjects.csproj"
               }
             }
           }
@@ -452,14 +452,14 @@
         }
       }
     },
-    "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Diseño Web\\NorthWind\\NorthWind.Sales.Backend.DataContext.EFCore\\NorthWind.Sales.Backend.DataContext.EFCore.csproj": {
+    "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Sales.Backend.DataContext.EFCore\\NorthWind.Sales.Backend.DataContext.EFCore.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Diseño Web\\NorthWind\\NorthWind.Sales.Backend.DataContext.EFCore\\NorthWind.Sales.Backend.DataContext.EFCore.csproj",
+        "projectUniqueName": "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Sales.Backend.DataContext.EFCore\\NorthWind.Sales.Backend.DataContext.EFCore.csproj",
         "projectName": "NorthWind.Sales.Backend.DataContext.EFCore",
-        "projectPath": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Diseño Web\\NorthWind\\NorthWind.Sales.Backend.DataContext.EFCore\\NorthWind.Sales.Backend.DataContext.EFCore.csproj",
+        "projectPath": "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Sales.Backend.DataContext.EFCore\\NorthWind.Sales.Backend.DataContext.EFCore.csproj",
         "packagesPath": "C:\\Users\\user\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Diseño Web\\NorthWind\\NorthWind.Sales.Backend.DataContext.EFCore\\obj\\",
+        "outputPath": "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Sales.Backend.DataContext.EFCore\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -481,8 +481,8 @@
           "net8.0": {
             "targetAlias": "net8.0",
             "projectReferences": {
-              "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Diseño Web\\NorthWind\\NorthWind.Sales.Backend.Repositories\\NorthWind.Sales.Backend.Repositories.csproj": {
-                "projectPath": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Diseño Web\\NorthWind\\NorthWind.Sales.Backend.Repositories\\NorthWind.Sales.Backend.Repositories.csproj"
+              "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Sales.Backend.Repositories\\NorthWind.Sales.Backend.Repositories.csproj": {
+                "projectPath": "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Sales.Backend.Repositories\\NorthWind.Sales.Backend.Repositories.csproj"
               }
             }
           }
@@ -538,14 +538,14 @@
         }
       }
     },
-    "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Diseño Web\\NorthWind\\NorthWind.Sales.Backend.Ioc\\NorthWind.Sales.Backend.Ioc.csproj": {
+    "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Sales.Backend.Ioc\\NorthWind.Sales.Backend.Ioc.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Diseño Web\\NorthWind\\NorthWind.Sales.Backend.Ioc\\NorthWind.Sales.Backend.Ioc.csproj",
+        "projectUniqueName": "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Sales.Backend.Ioc\\NorthWind.Sales.Backend.Ioc.csproj",
         "projectName": "NorthWind.Sales.Backend.Ioc",
-        "projectPath": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Diseño Web\\NorthWind\\NorthWind.Sales.Backend.Ioc\\NorthWind.Sales.Backend.Ioc.csproj",
+        "projectPath": "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Sales.Backend.Ioc\\NorthWind.Sales.Backend.Ioc.csproj",
         "packagesPath": "C:\\Users\\user\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Diseño Web\\NorthWind\\NorthWind.Sales.Backend.Ioc\\obj\\",
+        "outputPath": "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Sales.Backend.Ioc\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -567,32 +567,32 @@
           "net8.0": {
             "targetAlias": "net8.0",
             "projectReferences": {
-              "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Diseño Web\\NorthWind\\NorthWind.Sales.Backend.Controllers\\NorthWind.Sales.Backend.Controllers.csproj": {
-                "projectPath": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Diseño Web\\NorthWind\\NorthWind.Sales.Backend.Controllers\\NorthWind.Sales.Backend.Controllers.csproj"
+              "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Sales.Backend.Controllers\\NorthWind.Sales.Backend.Controllers.csproj": {
+                "projectPath": "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Sales.Backend.Controllers\\NorthWind.Sales.Backend.Controllers.csproj"
               },
-              "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Diseño Web\\NorthWind\\NorthWind.Sales.Backend.DataContext.EFCore\\NorthWind.Sales.Backend.DataContext.EFCore.csproj": {
-                "projectPath": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Diseño Web\\NorthWind\\NorthWind.Sales.Backend.DataContext.EFCore\\NorthWind.Sales.Backend.DataContext.EFCore.csproj"
+              "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Sales.Backend.DataContext.EFCore\\NorthWind.Sales.Backend.DataContext.EFCore.csproj": {
+                "projectPath": "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Sales.Backend.DataContext.EFCore\\NorthWind.Sales.Backend.DataContext.EFCore.csproj"
               },
-              "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Diseño Web\\NorthWind\\NorthWind.Sales.Backend.Presenters\\NorthWind.Sales.Backend.Presenters.csproj": {
-                "projectPath": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Diseño Web\\NorthWind\\NorthWind.Sales.Backend.Presenters\\NorthWind.Sales.Backend.Presenters.csproj"
+              "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Sales.Backend.Presenters\\NorthWind.Sales.Backend.Presenters.csproj": {
+                "projectPath": "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Sales.Backend.Presenters\\NorthWind.Sales.Backend.Presenters.csproj"
               },
-              "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Diseño Web\\NorthWind\\NorthWind.Sales.Backend.Repositories\\NorthWind.Sales.Backend.Repositories.csproj": {
-                "projectPath": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Diseño Web\\NorthWind\\NorthWind.Sales.Backend.Repositories\\NorthWind.Sales.Backend.Repositories.csproj"
+              "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Sales.Backend.Repositories\\NorthWind.Sales.Backend.Repositories.csproj": {
+                "projectPath": "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Sales.Backend.Repositories\\NorthWind.Sales.Backend.Repositories.csproj"
               },
-              "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Diseño Web\\NorthWind\\NorthWind.Sales.Backend.SmtpGateways\\NorthWind.Sales.Backend.SmtpGateways.csproj": {
-                "projectPath": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Diseño Web\\NorthWind\\NorthWind.Sales.Backend.SmtpGateways\\NorthWind.Sales.Backend.SmtpGateways.csproj"
+              "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Sales.Backend.SmtpGateways\\NorthWind.Sales.Backend.SmtpGateways.csproj": {
+                "projectPath": "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Sales.Backend.SmtpGateways\\NorthWind.Sales.Backend.SmtpGateways.csproj"
               },
-              "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Diseño Web\\NorthWind\\NorthWind.Sales.Backend.UseCases\\NorthWind.Sales.Backend.UseCases.csproj": {
-                "projectPath": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Diseño Web\\NorthWind\\NorthWind.Sales.Backend.UseCases\\NorthWind.Sales.Backend.UseCases.csproj"
+              "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Sales.Backend.UseCases\\NorthWind.Sales.Backend.UseCases.csproj": {
+                "projectPath": "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Sales.Backend.UseCases\\NorthWind.Sales.Backend.UseCases.csproj"
               },
-              "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Diseño Web\\NorthWind\\NorthWind.Sales.Validators.Entities\\NorthWind.Sales.Validators.Entities.csproj": {
-                "projectPath": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Diseño Web\\NorthWind\\NorthWind.Sales.Validators.Entities\\NorthWind.Sales.Validators.Entities.csproj"
+              "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Sales.Validators.Entities\\NorthWind.Sales.Validators.Entities.csproj": {
+                "projectPath": "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Sales.Validators.Entities\\NorthWind.Sales.Validators.Entities.csproj"
               },
-              "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Diseño Web\\NorthWind\\NorthWind.UserServices\\NorthWind.UserServices.csproj": {
-                "projectPath": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Diseño Web\\NorthWind\\NorthWind.UserServices\\NorthWind.UserServices.csproj"
+              "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.UserServices\\NorthWind.UserServices.csproj": {
+                "projectPath": "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.UserServices\\NorthWind.UserServices.csproj"
               },
-              "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Diseño Web\\NorthWind\\NorthWind.ValidationService.FluentValidation\\NorthWind.ValidationService.FluentValidation.csproj": {
-                "projectPath": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Diseño Web\\NorthWind\\NorthWind.ValidationService.FluentValidation\\NorthWind.ValidationService.FluentValidation.csproj"
+              "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.ValidationService.FluentValidation\\NorthWind.ValidationService.FluentValidation.csproj": {
+                "projectPath": "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.ValidationService.FluentValidation\\NorthWind.ValidationService.FluentValidation.csproj"
               }
             }
           }
@@ -642,14 +642,14 @@
         }
       }
     },
-    "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Diseño Web\\NorthWind\\NorthWind.Sales.Backend.Presenters\\NorthWind.Sales.Backend.Presenters.csproj": {
+    "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Sales.Backend.Presenters\\NorthWind.Sales.Backend.Presenters.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Diseño Web\\NorthWind\\NorthWind.Sales.Backend.Presenters\\NorthWind.Sales.Backend.Presenters.csproj",
+        "projectUniqueName": "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Sales.Backend.Presenters\\NorthWind.Sales.Backend.Presenters.csproj",
         "projectName": "NorthWind.Sales.Backend.Presenters",
-        "projectPath": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Diseño Web\\NorthWind\\NorthWind.Sales.Backend.Presenters\\NorthWind.Sales.Backend.Presenters.csproj",
+        "projectPath": "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Sales.Backend.Presenters\\NorthWind.Sales.Backend.Presenters.csproj",
         "packagesPath": "C:\\Users\\user\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Diseño Web\\NorthWind\\NorthWind.Sales.Backend.Presenters\\obj\\",
+        "outputPath": "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Sales.Backend.Presenters\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -671,8 +671,8 @@
           "net8.0": {
             "targetAlias": "net8.0",
             "projectReferences": {
-              "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Diseño Web\\NorthWind\\NorthWind.Sales.Backend.BusinessObjects\\NorthWind.Sales.Backend.BusinessObjects.csproj": {
-                "projectPath": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Diseño Web\\NorthWind\\NorthWind.Sales.Backend.BusinessObjects\\NorthWind.Sales.Backend.BusinessObjects.csproj"
+              "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Sales.Backend.BusinessObjects\\NorthWind.Sales.Backend.BusinessObjects.csproj": {
+                "projectPath": "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Sales.Backend.BusinessObjects\\NorthWind.Sales.Backend.BusinessObjects.csproj"
               }
             }
           }
@@ -718,14 +718,14 @@
         }
       }
     },
-    "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Diseño Web\\NorthWind\\NorthWind.Sales.Backend.Repositories\\NorthWind.Sales.Backend.Repositories.csproj": {
+    "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Sales.Backend.Repositories\\NorthWind.Sales.Backend.Repositories.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Diseño Web\\NorthWind\\NorthWind.Sales.Backend.Repositories\\NorthWind.Sales.Backend.Repositories.csproj",
+        "projectUniqueName": "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Sales.Backend.Repositories\\NorthWind.Sales.Backend.Repositories.csproj",
         "projectName": "NorthWind.Sales.Backend.Repositories",
-        "projectPath": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Diseño Web\\NorthWind\\NorthWind.Sales.Backend.Repositories\\NorthWind.Sales.Backend.Repositories.csproj",
+        "projectPath": "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Sales.Backend.Repositories\\NorthWind.Sales.Backend.Repositories.csproj",
         "packagesPath": "C:\\Users\\user\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Diseño Web\\NorthWind\\NorthWind.Sales.Backend.Repositories\\obj\\",
+        "outputPath": "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Sales.Backend.Repositories\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -747,8 +747,8 @@
           "net8.0": {
             "targetAlias": "net8.0",
             "projectReferences": {
-              "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Diseño Web\\NorthWind\\NorthWind.Sales.Backend.BusinessObjects\\NorthWind.Sales.Backend.BusinessObjects.csproj": {
-                "projectPath": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Diseño Web\\NorthWind\\NorthWind.Sales.Backend.BusinessObjects\\NorthWind.Sales.Backend.BusinessObjects.csproj"
+              "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Sales.Backend.BusinessObjects\\NorthWind.Sales.Backend.BusinessObjects.csproj": {
+                "projectPath": "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Sales.Backend.BusinessObjects\\NorthWind.Sales.Backend.BusinessObjects.csproj"
               }
             }
           }
@@ -794,14 +794,14 @@
         }
       }
     },
-    "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Diseño Web\\NorthWind\\NorthWind.Sales.Backend.SmtpGateways\\NorthWind.Sales.Backend.SmtpGateways.csproj": {
+    "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Sales.Backend.SmtpGateways\\NorthWind.Sales.Backend.SmtpGateways.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Diseño Web\\NorthWind\\NorthWind.Sales.Backend.SmtpGateways\\NorthWind.Sales.Backend.SmtpGateways.csproj",
+        "projectUniqueName": "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Sales.Backend.SmtpGateways\\NorthWind.Sales.Backend.SmtpGateways.csproj",
         "projectName": "NorthWind.Sales.Backend.SmtpGateways",
-        "projectPath": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Diseño Web\\NorthWind\\NorthWind.Sales.Backend.SmtpGateways\\NorthWind.Sales.Backend.SmtpGateways.csproj",
+        "projectPath": "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Sales.Backend.SmtpGateways\\NorthWind.Sales.Backend.SmtpGateways.csproj",
         "packagesPath": "C:\\Users\\user\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Diseño Web\\NorthWind\\NorthWind.Sales.Backend.SmtpGateways\\obj\\",
+        "outputPath": "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Sales.Backend.SmtpGateways\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -823,8 +823,8 @@
           "net8.0": {
             "targetAlias": "net8.0",
             "projectReferences": {
-              "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Diseño Web\\NorthWind\\NorthWind.Sales.Backend.BusinessObjects\\NorthWind.Sales.Backend.BusinessObjects.csproj": {
-                "projectPath": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Diseño Web\\NorthWind\\NorthWind.Sales.Backend.BusinessObjects\\NorthWind.Sales.Backend.BusinessObjects.csproj"
+              "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Sales.Backend.BusinessObjects\\NorthWind.Sales.Backend.BusinessObjects.csproj": {
+                "projectPath": "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Sales.Backend.BusinessObjects\\NorthWind.Sales.Backend.BusinessObjects.csproj"
               }
             }
           }
@@ -864,14 +864,14 @@
         }
       }
     },
-    "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Diseño Web\\NorthWind\\NorthWind.Sales.Backend.UseCases\\NorthWind.Sales.Backend.UseCases.csproj": {
+    "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Sales.Backend.UseCases\\NorthWind.Sales.Backend.UseCases.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Diseño Web\\NorthWind\\NorthWind.Sales.Backend.UseCases\\NorthWind.Sales.Backend.UseCases.csproj",
+        "projectUniqueName": "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Sales.Backend.UseCases\\NorthWind.Sales.Backend.UseCases.csproj",
         "projectName": "NorthWind.Sales.Backend.UseCases",
-        "projectPath": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Diseño Web\\NorthWind\\NorthWind.Sales.Backend.UseCases\\NorthWind.Sales.Backend.UseCases.csproj",
+        "projectPath": "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Sales.Backend.UseCases\\NorthWind.Sales.Backend.UseCases.csproj",
         "packagesPath": "C:\\Users\\user\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Diseño Web\\NorthWind\\NorthWind.Sales.Backend.UseCases\\obj\\",
+        "outputPath": "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Sales.Backend.UseCases\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -893,8 +893,8 @@
           "net8.0": {
             "targetAlias": "net8.0",
             "projectReferences": {
-              "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Diseño Web\\NorthWind\\NorthWind.Sales.Backend.BusinessObjects\\NorthWind.Sales.Backend.BusinessObjects.csproj": {
-                "projectPath": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Diseño Web\\NorthWind\\NorthWind.Sales.Backend.BusinessObjects\\NorthWind.Sales.Backend.BusinessObjects.csproj"
+              "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Sales.Backend.BusinessObjects\\NorthWind.Sales.Backend.BusinessObjects.csproj": {
+                "projectPath": "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Sales.Backend.BusinessObjects\\NorthWind.Sales.Backend.BusinessObjects.csproj"
               }
             }
           }
@@ -940,14 +940,14 @@
         }
       }
     },
-    "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Diseño Web\\NorthWind\\NorthWind.Sales.Entities\\NorthWind.Sales.Entities.csproj": {
+    "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Sales.Entities\\NorthWind.Sales.Entities.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Diseño Web\\NorthWind\\NorthWind.Sales.Entities\\NorthWind.Sales.Entities.csproj",
+        "projectUniqueName": "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Sales.Entities\\NorthWind.Sales.Entities.csproj",
         "projectName": "NorthWind.Sales.Entities",
-        "projectPath": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Diseño Web\\NorthWind\\NorthWind.Sales.Entities\\NorthWind.Sales.Entities.csproj",
+        "projectPath": "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Sales.Entities\\NorthWind.Sales.Entities.csproj",
         "packagesPath": "C:\\Users\\user\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Diseño Web\\NorthWind\\NorthWind.Sales.Entities\\obj\\",
+        "outputPath": "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Sales.Entities\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -1006,14 +1006,14 @@
         }
       }
     },
-    "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Diseño Web\\NorthWind\\NorthWind.Sales.Validators.Entities\\NorthWind.Sales.Validators.Entities.csproj": {
+    "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Sales.Validators.Entities\\NorthWind.Sales.Validators.Entities.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Diseño Web\\NorthWind\\NorthWind.Sales.Validators.Entities\\NorthWind.Sales.Validators.Entities.csproj",
+        "projectUniqueName": "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Sales.Validators.Entities\\NorthWind.Sales.Validators.Entities.csproj",
         "projectName": "NorthWind.Sales.Validators.Entities",
-        "projectPath": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Diseño Web\\NorthWind\\NorthWind.Sales.Validators.Entities\\NorthWind.Sales.Validators.Entities.csproj",
+        "projectPath": "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Sales.Validators.Entities\\NorthWind.Sales.Validators.Entities.csproj",
         "packagesPath": "C:\\Users\\user\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Diseño Web\\NorthWind\\NorthWind.Sales.Validators.Entities\\obj\\",
+        "outputPath": "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Sales.Validators.Entities\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -1035,11 +1035,11 @@
           "net8.0": {
             "targetAlias": "net8.0",
             "projectReferences": {
-              "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Diseño Web\\NorthWind\\NorthWind.Sales.Entities\\NorthWind.Sales.Entities.csproj": {
-                "projectPath": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Diseño Web\\NorthWind\\NorthWind.Sales.Entities\\NorthWind.Sales.Entities.csproj"
+              "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Sales.Entities\\NorthWind.Sales.Entities.csproj": {
+                "projectPath": "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Sales.Entities\\NorthWind.Sales.Entities.csproj"
               },
-              "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Diseño Web\\NorthWind\\NorthWind.Validation.Entities\\NorthWind.Validation.Entities.csproj": {
-                "projectPath": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Diseño Web\\NorthWind\\NorthWind.Validation.Entities\\NorthWind.Validation.Entities.csproj"
+              "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Validation.Entities\\NorthWind.Validation.Entities.csproj": {
+                "projectPath": "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Validation.Entities\\NorthWind.Validation.Entities.csproj"
               }
             }
           }
@@ -1079,14 +1079,14 @@
         }
       }
     },
-    "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Diseño Web\\NorthWind\\NorthWind.Sales.WebApi\\NorthWind.Sales.WebApi.csproj": {
+    "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Sales.WebApi\\NorthWind.Sales.WebApi.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Diseño Web\\NorthWind\\NorthWind.Sales.WebApi\\NorthWind.Sales.WebApi.csproj",
+        "projectUniqueName": "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Sales.WebApi\\NorthWind.Sales.WebApi.csproj",
         "projectName": "NorthWind.Sales.WebApi",
-        "projectPath": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Diseño Web\\NorthWind\\NorthWind.Sales.WebApi\\NorthWind.Sales.WebApi.csproj",
+        "projectPath": "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Sales.WebApi\\NorthWind.Sales.WebApi.csproj",
         "packagesPath": "C:\\Users\\user\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Diseño Web\\NorthWind\\NorthWind.Sales.WebApi\\obj\\",
+        "outputPath": "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Sales.WebApi\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -1108,8 +1108,8 @@
           "net8.0": {
             "targetAlias": "net8.0",
             "projectReferences": {
-              "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Diseño Web\\NorthWind\\NorthWind.Sales.Backend.Ioc\\NorthWind.Sales.Backend.Ioc.csproj": {
-                "projectPath": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Diseño Web\\NorthWind\\NorthWind.Sales.Backend.Ioc\\NorthWind.Sales.Backend.Ioc.csproj"
+              "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Sales.Backend.Ioc\\NorthWind.Sales.Backend.Ioc.csproj": {
+                "projectPath": "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Sales.Backend.Ioc\\NorthWind.Sales.Backend.Ioc.csproj"
               }
             }
           }
@@ -1162,14 +1162,14 @@
         }
       }
     },
-    "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Diseño Web\\NorthWind\\NorthWind.Transactions.Entities\\NorthWind.Transactions.Entities.csproj": {
+    "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Transactions.Entities\\NorthWind.Transactions.Entities.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Diseño Web\\NorthWind\\NorthWind.Transactions.Entities\\NorthWind.Transactions.Entities.csproj",
+        "projectUniqueName": "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Transactions.Entities\\NorthWind.Transactions.Entities.csproj",
         "projectName": "NorthWind.Transactions.Entities",
-        "projectPath": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Diseño Web\\NorthWind\\NorthWind.Transactions.Entities\\NorthWind.Transactions.Entities.csproj",
+        "projectPath": "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Transactions.Entities\\NorthWind.Transactions.Entities.csproj",
         "packagesPath": "C:\\Users\\user\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Diseño Web\\NorthWind\\NorthWind.Transactions.Entities\\obj\\",
+        "outputPath": "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Transactions.Entities\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -1234,14 +1234,14 @@
         }
       }
     },
-    "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Diseño Web\\NorthWind\\NorthWind.UserServices\\NorthWind.UserServices.csproj": {
+    "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.UserServices\\NorthWind.UserServices.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Diseño Web\\NorthWind\\NorthWind.UserServices\\NorthWind.UserServices.csproj",
+        "projectUniqueName": "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.UserServices\\NorthWind.UserServices.csproj",
         "projectName": "NorthWind.UserServices",
-        "projectPath": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Diseño Web\\NorthWind\\NorthWind.UserServices\\NorthWind.UserServices.csproj",
+        "projectPath": "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.UserServices\\NorthWind.UserServices.csproj",
         "packagesPath": "C:\\Users\\user\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Diseño Web\\NorthWind\\NorthWind.UserServices\\obj\\",
+        "outputPath": "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.UserServices\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -1263,8 +1263,8 @@
           "net8.0": {
             "targetAlias": "net8.0",
             "projectReferences": {
-              "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Diseño Web\\NorthWind\\NorthWind.Entities\\NorthWind.Entities.csproj": {
-                "projectPath": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Diseño Web\\NorthWind\\NorthWind.Entities\\NorthWind.Entities.csproj"
+              "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Entities\\NorthWind.Entities.csproj": {
+                "projectPath": "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Entities\\NorthWind.Entities.csproj"
               }
             }
           }
@@ -1307,14 +1307,14 @@
         }
       }
     },
-    "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Diseño Web\\NorthWind\\NorthWind.Validation.Entities\\NorthWind.Validation.Entities.csproj": {
+    "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Validation.Entities\\NorthWind.Validation.Entities.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Diseño Web\\NorthWind\\NorthWind.Validation.Entities\\NorthWind.Validation.Entities.csproj",
+        "projectUniqueName": "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Validation.Entities\\NorthWind.Validation.Entities.csproj",
         "projectName": "NorthWind.Validation.Entities",
-        "projectPath": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Diseño Web\\NorthWind\\NorthWind.Validation.Entities\\NorthWind.Validation.Entities.csproj",
+        "projectPath": "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Validation.Entities\\NorthWind.Validation.Entities.csproj",
         "packagesPath": "C:\\Users\\user\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Diseño Web\\NorthWind\\NorthWind.Validation.Entities\\obj\\",
+        "outputPath": "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Validation.Entities\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -1379,14 +1379,14 @@
         }
       }
     },
-    "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Diseño Web\\NorthWind\\NorthWind.ValidationService.FluentValidation\\NorthWind.ValidationService.FluentValidation.csproj": {
+    "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.ValidationService.FluentValidation\\NorthWind.ValidationService.FluentValidation.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Diseño Web\\NorthWind\\NorthWind.ValidationService.FluentValidation\\NorthWind.ValidationService.FluentValidation.csproj",
+        "projectUniqueName": "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.ValidationService.FluentValidation\\NorthWind.ValidationService.FluentValidation.csproj",
         "projectName": "NorthWind.ValidationService.FluentValidation",
-        "projectPath": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Diseño Web\\NorthWind\\NorthWind.ValidationService.FluentValidation\\NorthWind.ValidationService.FluentValidation.csproj",
+        "projectPath": "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.ValidationService.FluentValidation\\NorthWind.ValidationService.FluentValidation.csproj",
         "packagesPath": "C:\\Users\\user\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Diseño Web\\NorthWind\\NorthWind.ValidationService.FluentValidation\\obj\\",
+        "outputPath": "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.ValidationService.FluentValidation\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -1408,8 +1408,8 @@
           "net8.0": {
             "targetAlias": "net8.0",
             "projectReferences": {
-              "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Diseño Web\\NorthWind\\NorthWind.Validation.Entities\\NorthWind.Validation.Entities.csproj": {
-                "projectPath": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Diseño Web\\NorthWind\\NorthWind.Validation.Entities\\NorthWind.Validation.Entities.csproj"
+              "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Validation.Entities\\NorthWind.Validation.Entities.csproj": {
+                "projectPath": "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Validation.Entities\\NorthWind.Validation.Entities.csproj"
               }
             }
           }

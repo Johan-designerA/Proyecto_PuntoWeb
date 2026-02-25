@@ -14,11 +14,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Diseño Web\\NorthWind\\NorthWind.Result.Entities\\NorthWind.Result.Entities.csproj",
+      "projectUniqueName": "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Result.Entities\\NorthWind.Result.Entities.csproj",
       "projectName": "NorthWind.Result.Entities",
-      "projectPath": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Diseño Web\\NorthWind\\NorthWind.Result.Entities\\NorthWind.Result.Entities.csproj",
+      "projectPath": "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Result.Entities\\NorthWind.Result.Entities.csproj",
       "packagesPath": "C:\\Users\\user\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Diseño Web\\NorthWind\\NorthWind.Result.Entities\\obj\\",
+      "outputPath": "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Result.Entities\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

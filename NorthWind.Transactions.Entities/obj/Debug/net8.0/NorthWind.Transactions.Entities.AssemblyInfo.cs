@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("NorthWind.Transactions.Entities")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+dc9f75b87dcf74b1329a5f19e360e941f024ce09")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+d3c973e5fdbb5296df6a56ed81456eba4d702412")]
 [assembly: System.Reflection.AssemblyProductAttribute("NorthWind.Transactions.Entities")]
 [assembly: System.Reflection.AssemblyTitleAttribute("NorthWind.Transactions.Entities")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -831,11 +831,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Diseño Web\\NorthWind\\NorthWind.Sales.Frontend.WebApiGateways\\NorthWind.Sales.Frontend.WebApiGateways.csproj",
+      "projectUniqueName": "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Sales.Frontend.WebApiGateways\\NorthWind.Sales.Frontend.WebApiGateways.csproj",
       "projectName": "NorthWind.Sales.Frontend.WebApiGateways",
-      "projectPath": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Diseño Web\\NorthWind\\NorthWind.Sales.Frontend.WebApiGateways\\NorthWind.Sales.Frontend.WebApiGateways.csproj",
+      "projectPath": "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Sales.Frontend.WebApiGateways\\NorthWind.Sales.Frontend.WebApiGateways.csproj",
       "packagesPath": "C:\\Users\\user\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Diseño Web\\NorthWind\\NorthWind.Sales.Frontend.WebApiGateways\\obj\\",
+      "outputPath": "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Sales.Frontend.WebApiGateways\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -857,11 +857,11 @@
         "net8.0": {
           "targetAlias": "net8.0",
           "projectReferences": {
-            "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Diseño Web\\NorthWind\\NorthWind.HttpDelegatingHandlers\\NorthWind.HttpDelegatingHandlers.csproj": {
-              "projectPath": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Diseño Web\\NorthWind\\NorthWind.HttpDelegatingHandlers\\NorthWind.HttpDelegatingHandlers.csproj"
+            "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.HttpDelegatingHandlers\\NorthWind.HttpDelegatingHandlers.csproj": {
+              "projectPath": "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.HttpDelegatingHandlers\\NorthWind.HttpDelegatingHandlers.csproj"
             },
-            "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Diseño Web\\NorthWind\\NorthWind.Sales.Frontend.BusinnessObjects\\NorthWind.Sales.Frontend.BusinnessObjects.csproj": {
-              "projectPath": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Diseño Web\\NorthWind\\NorthWind.Sales.Frontend.BusinnessObjects\\NorthWind.Sales.Frontend.BusinnessObjects.csproj"
+            "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Sales.Frontend.BusinnessObjects\\NorthWind.Sales.Frontend.BusinnessObjects.csproj": {
+              "projectPath": "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Sales.Frontend.BusinnessObjects\\NorthWind.Sales.Frontend.BusinnessObjects.csproj"
             }
           }
         }

@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "lzaWXfRJ5P8=",
+  "dgSpecHash": "shpV8Z6qwb4=",
   "success": true,
-  "projectFilePath": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Diseño Web\\NorthWind\\NorthWind.RazorComponents\\NorthWind.RazorComponents.csproj",
+  "projectFilePath": "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.RazorComponents\\NorthWind.RazorComponents.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\user\\.nuget\\packages\\microsoft.aspnetcore.authorization\\8.0.19\\microsoft.aspnetcore.authorization.8.0.19.nupkg.sha512",
     "C:\\Users\\user\\.nuget\\packages\\microsoft.aspnetcore.components\\8.0.19\\microsoft.aspnetcore.components.8.0.19.nupkg.sha512",

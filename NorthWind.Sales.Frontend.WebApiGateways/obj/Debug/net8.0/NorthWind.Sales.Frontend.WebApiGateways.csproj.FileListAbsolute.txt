@@ -38,3 +38,47 @@ C:\Users\user\OneDrive\Documentos\Deberes de Diseño Web\NorthWind\NorthWind.Sal
 C:\Users\user\OneDrive\Documentos\Deberes de Diseño Web\NorthWind\NorthWind.Sales.Frontend.WebApiGateways\bin\Debug\net8.0\NorthWind.Validation.Entities.dll
 C:\Users\user\OneDrive\Documentos\Deberes de Diseño Web\NorthWind\NorthWind.Sales.Frontend.WebApiGateways\bin\Debug\net8.0\NorthWind.HttpDelegatingHandlers.pdb
 C:\Users\user\OneDrive\Documentos\Deberes de Diseño Web\NorthWind\NorthWind.Sales.Frontend.WebApiGateways\bin\Debug\net8.0\NorthWind.Validation.Entities.pdb
+C:\Users\user\Documents\Deberes de Diseño Web\NorthWind\NorthWind.Sales.Frontend.WebApiGateways\bin\Debug\net8.0\NorthWind.Sales.Frontend.WebApiGateways.deps.json
+C:\Users\user\Documents\Deberes de Diseño Web\NorthWind\NorthWind.Sales.Frontend.WebApiGateways\bin\Debug\net8.0\NorthWind.Sales.Frontend.WebApiGateways.dll
+C:\Users\user\Documents\Deberes de Diseño Web\NorthWind\NorthWind.Sales.Frontend.WebApiGateways\bin\Debug\net8.0\NorthWind.Sales.Frontend.WebApiGateways.pdb
+C:\Users\user\Documents\Deberes de Diseño Web\NorthWind\NorthWind.Sales.Frontend.WebApiGateways\bin\Debug\net8.0\NorthWind.HttpDelegatingHandlers.dll
+C:\Users\user\Documents\Deberes de Diseño Web\NorthWind\NorthWind.Sales.Frontend.WebApiGateways\bin\Debug\net8.0\NorthWind.Sales.Entities.dll
+C:\Users\user\Documents\Deberes de Diseño Web\NorthWind\NorthWind.Sales.Frontend.WebApiGateways\bin\Debug\net8.0\NorthWind.Sales.Frontend.BusinnessObjects.dll
+C:\Users\user\Documents\Deberes de Diseño Web\NorthWind\NorthWind.Sales.Frontend.WebApiGateways\bin\Debug\net8.0\NorthWind.Validation.Entities.dll
+C:\Users\user\Documents\Deberes de Diseño Web\NorthWind\NorthWind.Sales.Frontend.WebApiGateways\bin\Debug\net8.0\NorthWind.HttpDelegatingHandlers.pdb
+C:\Users\user\Documents\Deberes de Diseño Web\NorthWind\NorthWind.Sales.Frontend.WebApiGateways\bin\Debug\net8.0\NorthWind.Sales.Frontend.BusinnessObjects.pdb
+C:\Users\user\Documents\Deberes de Diseño Web\NorthWind\NorthWind.Sales.Frontend.WebApiGateways\bin\Debug\net8.0\NorthWind.Sales.Entities.pdb
+C:\Users\user\Documents\Deberes de Diseño Web\NorthWind\NorthWind.Sales.Frontend.WebApiGateways\bin\Debug\net8.0\NorthWind.Validation.Entities.pdb
+C:\Users\user\Documents\Deberes de Diseño Web\NorthWind\NorthWind.Sales.Frontend.WebApiGateways\obj\Debug\net8.0\NorthWind.Sales.Frontend.WebApiGateways.csproj.AssemblyReference.cache
+C:\Users\user\Documents\Deberes de Diseño Web\NorthWind\NorthWind.Sales.Frontend.WebApiGateways\obj\Debug\net8.0\NorthWind.Sales.Frontend.WebApiGateways.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Documents\Deberes de Diseño Web\NorthWind\NorthWind.Sales.Frontend.WebApiGateways\obj\Debug\net8.0\NorthWind.Sales.Frontend.WebApiGateways.AssemblyInfoInputs.cache
+C:\Users\user\Documents\Deberes de Diseño Web\NorthWind\NorthWind.Sales.Frontend.WebApiGateways\obj\Debug\net8.0\NorthWind.Sales.Frontend.WebApiGateways.AssemblyInfo.cs
+C:\Users\user\Documents\Deberes de Diseño Web\NorthWind\NorthWind.Sales.Frontend.WebApiGateways\obj\Debug\net8.0\NorthWind.Sales.Frontend.WebApiGateways.csproj.CoreCompileInputs.cache
+C:\Users\user\Documents\Deberes de Diseño Web\NorthWind\NorthWind.Sales.Frontend.WebApiGateways\obj\Debug\net8.0\NorthWind.Sales.Frontend.WebApiGateways.sourcelink.json
+C:\Users\user\Documents\Deberes de Diseño Web\NorthWind\NorthWind.Sales.Frontend.WebApiGateways\obj\Debug\net8.0\NorthWin.FAE2B56E.Up2Date
+C:\Users\user\Documents\Deberes de Diseño Web\NorthWind\NorthWind.Sales.Frontend.WebApiGateways\obj\Debug\net8.0\NorthWind.Sales.Frontend.WebApiGateways.dll
+C:\Users\user\Documents\Deberes de Diseño Web\NorthWind\NorthWind.Sales.Frontend.WebApiGateways\obj\Debug\net8.0\refint\NorthWind.Sales.Frontend.WebApiGateways.dll
+C:\Users\user\Documents\Deberes de Diseño Web\NorthWind\NorthWind.Sales.Frontend.WebApiGateways\obj\Debug\net8.0\NorthWind.Sales.Frontend.WebApiGateways.pdb
+C:\Users\user\Documents\Deberes de Diseño Web\NorthWind\NorthWind.Sales.Frontend.WebApiGateways\obj\Debug\net8.0\ref\NorthWind.Sales.Frontend.WebApiGateways.dll
+C:\Users\user\Documents\DeberesDeWeb\NorthWind\NorthWind.Sales.Frontend.WebApiGateways\bin\Debug\net8.0\NorthWind.Sales.Frontend.WebApiGateways.deps.json
+C:\Users\user\Documents\DeberesDeWeb\NorthWind\NorthWind.Sales.Frontend.WebApiGateways\bin\Debug\net8.0\NorthWind.Sales.Frontend.WebApiGateways.dll
+C:\Users\user\Documents\DeberesDeWeb\NorthWind\NorthWind.Sales.Frontend.WebApiGateways\bin\Debug\net8.0\NorthWind.Sales.Frontend.WebApiGateways.pdb
+C:\Users\user\Documents\DeberesDeWeb\NorthWind\NorthWind.Sales.Frontend.WebApiGateways\bin\Debug\net8.0\NorthWind.HttpDelegatingHandlers.dll
+C:\Users\user\Documents\DeberesDeWeb\NorthWind\NorthWind.Sales.Frontend.WebApiGateways\bin\Debug\net8.0\NorthWind.Sales.Entities.dll
+C:\Users\user\Documents\DeberesDeWeb\NorthWind\NorthWind.Sales.Frontend.WebApiGateways\bin\Debug\net8.0\NorthWind.Sales.Frontend.BusinnessObjects.dll
+C:\Users\user\Documents\DeberesDeWeb\NorthWind\NorthWind.Sales.Frontend.WebApiGateways\bin\Debug\net8.0\NorthWind.Validation.Entities.dll
+C:\Users\user\Documents\DeberesDeWeb\NorthWind\NorthWind.Sales.Frontend.WebApiGateways\bin\Debug\net8.0\NorthWind.HttpDelegatingHandlers.pdb
+C:\Users\user\Documents\DeberesDeWeb\NorthWind\NorthWind.Sales.Frontend.WebApiGateways\bin\Debug\net8.0\NorthWind.Sales.Frontend.BusinnessObjects.pdb
+C:\Users\user\Documents\DeberesDeWeb\NorthWind\NorthWind.Sales.Frontend.WebApiGateways\bin\Debug\net8.0\NorthWind.Sales.Entities.pdb
+C:\Users\user\Documents\DeberesDeWeb\NorthWind\NorthWind.Sales.Frontend.WebApiGateways\bin\Debug\net8.0\NorthWind.Validation.Entities.pdb
+C:\Users\user\Documents\DeberesDeWeb\NorthWind\NorthWind.Sales.Frontend.WebApiGateways\obj\Debug\net8.0\NorthWind.Sales.Frontend.WebApiGateways.csproj.AssemblyReference.cache
+C:\Users\user\Documents\DeberesDeWeb\NorthWind\NorthWind.Sales.Frontend.WebApiGateways\obj\Debug\net8.0\NorthWind.Sales.Frontend.WebApiGateways.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Documents\DeberesDeWeb\NorthWind\NorthWind.Sales.Frontend.WebApiGateways\obj\Debug\net8.0\NorthWind.Sales.Frontend.WebApiGateways.AssemblyInfoInputs.cache
+C:\Users\user\Documents\DeberesDeWeb\NorthWind\NorthWind.Sales.Frontend.WebApiGateways\obj\Debug\net8.0\NorthWind.Sales.Frontend.WebApiGateways.AssemblyInfo.cs
+C:\Users\user\Documents\DeberesDeWeb\NorthWind\NorthWind.Sales.Frontend.WebApiGateways\obj\Debug\net8.0\NorthWind.Sales.Frontend.WebApiGateways.csproj.CoreCompileInputs.cache
+C:\Users\user\Documents\DeberesDeWeb\NorthWind\NorthWind.Sales.Frontend.WebApiGateways\obj\Debug\net8.0\NorthWind.Sales.Frontend.WebApiGateways.sourcelink.json
+C:\Users\user\Documents\DeberesDeWeb\NorthWind\NorthWind.Sales.Frontend.WebApiGateways\obj\Debug\net8.0\NorthWin.FAE2B56E.Up2Date
+C:\Users\user\Documents\DeberesDeWeb\NorthWind\NorthWind.Sales.Frontend.WebApiGateways\obj\Debug\net8.0\NorthWind.Sales.Frontend.WebApiGateways.dll
+C:\Users\user\Documents\DeberesDeWeb\NorthWind\NorthWind.Sales.Frontend.WebApiGateways\obj\Debug\net8.0\refint\NorthWind.Sales.Frontend.WebApiGateways.dll
+C:\Users\user\Documents\DeberesDeWeb\NorthWind\NorthWind.Sales.Frontend.WebApiGateways\obj\Debug\net8.0\NorthWind.Sales.Frontend.WebApiGateways.pdb
+C:\Users\user\Documents\DeberesDeWeb\NorthWind\NorthWind.Sales.Frontend.WebApiGateways\obj\Debug\net8.0\ref\NorthWind.Sales.Frontend.WebApiGateways.dll

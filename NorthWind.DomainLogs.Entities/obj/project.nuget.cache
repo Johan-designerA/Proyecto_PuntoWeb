@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "9b+VxoB/L74=",
+  "dgSpecHash": "58xozlvbqxc=",
   "success": true,
-  "projectFilePath": "C:\\Users\\user\\OneDrive\\Documentos\\Deberes de Diseño Web\\NorthWind\\NorthWind.DomainLogs.Entities\\NorthWind.DomainLogs.Entities.csproj",
+  "projectFilePath": "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.DomainLogs.Entities\\NorthWind.DomainLogs.Entities.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\user\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\9.0.9\\microsoft.extensions.dependencyinjection.abstractions.9.0.9.nupkg.sha512"
   ],

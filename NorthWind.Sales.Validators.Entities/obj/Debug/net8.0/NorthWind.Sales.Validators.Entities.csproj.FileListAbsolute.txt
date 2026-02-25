@@ -18,3 +18,43 @@ C:\Users\user\OneDrive\Documentos\Deberes de Diseño Web\NorthWind\NorthWind.Sal
 C:\Users\user\OneDrive\Documentos\Deberes de Diseño Web\NorthWind\NorthWind.Sales.Validators.Entities\obj\Debug\net8.0\refint\NorthWind.Sales.Validators.Entities.dll
 C:\Users\user\OneDrive\Documentos\Deberes de Diseño Web\NorthWind\NorthWind.Sales.Validators.Entities\obj\Debug\net8.0\NorthWind.Sales.Validators.Entities.pdb
 C:\Users\user\OneDrive\Documentos\Deberes de Diseño Web\NorthWind\NorthWind.Sales.Validators.Entities\obj\Debug\net8.0\ref\NorthWind.Sales.Validators.Entities.dll
+C:\Users\user\Documents\Deberes de Diseño Web\NorthWind\NorthWind.Sales.Validators.Entities\bin\Debug\net8.0\NorthWind.Sales.Validators.Entities.deps.json
+C:\Users\user\Documents\Deberes de Diseño Web\NorthWind\NorthWind.Sales.Validators.Entities\bin\Debug\net8.0\NorthWind.Sales.Validators.Entities.dll
+C:\Users\user\Documents\Deberes de Diseño Web\NorthWind\NorthWind.Sales.Validators.Entities\bin\Debug\net8.0\NorthWind.Sales.Validators.Entities.pdb
+C:\Users\user\Documents\Deberes de Diseño Web\NorthWind\NorthWind.Sales.Validators.Entities\bin\Debug\net8.0\NorthWind.Sales.Entities.dll
+C:\Users\user\Documents\Deberes de Diseño Web\NorthWind\NorthWind.Sales.Validators.Entities\bin\Debug\net8.0\NorthWind.Validation.Entities.dll
+C:\Users\user\Documents\Deberes de Diseño Web\NorthWind\NorthWind.Sales.Validators.Entities\bin\Debug\net8.0\NorthWind.Sales.Entities.pdb
+C:\Users\user\Documents\Deberes de Diseño Web\NorthWind\NorthWind.Sales.Validators.Entities\bin\Debug\net8.0\NorthWind.Validation.Entities.pdb
+C:\Users\user\Documents\Deberes de Diseño Web\NorthWind\NorthWind.Sales.Validators.Entities\obj\Debug\net8.0\NorthWind.Sales.Validators.Entities.csproj.AssemblyReference.cache
+C:\Users\user\Documents\Deberes de Diseño Web\NorthWind\NorthWind.Sales.Validators.Entities\obj\Debug\net8.0\NorthWind.Sales.Validators.Entities.Resources.CreateOrderMessages.resources
+C:\Users\user\Documents\Deberes de Diseño Web\NorthWind\NorthWind.Sales.Validators.Entities\obj\Debug\net8.0\NorthWind.Sales.Validators.Entities.csproj.GenerateResource.cache
+C:\Users\user\Documents\Deberes de Diseño Web\NorthWind\NorthWind.Sales.Validators.Entities\obj\Debug\net8.0\NorthWind.Sales.Validators.Entities.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Documents\Deberes de Diseño Web\NorthWind\NorthWind.Sales.Validators.Entities\obj\Debug\net8.0\NorthWind.Sales.Validators.Entities.AssemblyInfoInputs.cache
+C:\Users\user\Documents\Deberes de Diseño Web\NorthWind\NorthWind.Sales.Validators.Entities\obj\Debug\net8.0\NorthWind.Sales.Validators.Entities.AssemblyInfo.cs
+C:\Users\user\Documents\Deberes de Diseño Web\NorthWind\NorthWind.Sales.Validators.Entities\obj\Debug\net8.0\NorthWind.Sales.Validators.Entities.csproj.CoreCompileInputs.cache
+C:\Users\user\Documents\Deberes de Diseño Web\NorthWind\NorthWind.Sales.Validators.Entities\obj\Debug\net8.0\NorthWind.Sales.Validators.Entities.sourcelink.json
+C:\Users\user\Documents\Deberes de Diseño Web\NorthWind\NorthWind.Sales.Validators.Entities\obj\Debug\net8.0\NorthWin.B5DC4725.Up2Date
+C:\Users\user\Documents\Deberes de Diseño Web\NorthWind\NorthWind.Sales.Validators.Entities\obj\Debug\net8.0\NorthWind.Sales.Validators.Entities.dll
+C:\Users\user\Documents\Deberes de Diseño Web\NorthWind\NorthWind.Sales.Validators.Entities\obj\Debug\net8.0\refint\NorthWind.Sales.Validators.Entities.dll
+C:\Users\user\Documents\Deberes de Diseño Web\NorthWind\NorthWind.Sales.Validators.Entities\obj\Debug\net8.0\NorthWind.Sales.Validators.Entities.pdb
+C:\Users\user\Documents\Deberes de Diseño Web\NorthWind\NorthWind.Sales.Validators.Entities\obj\Debug\net8.0\ref\NorthWind.Sales.Validators.Entities.dll
+C:\Users\user\Documents\DeberesDeWeb\NorthWind\NorthWind.Sales.Validators.Entities\bin\Debug\net8.0\NorthWind.Sales.Validators.Entities.deps.json
+C:\Users\user\Documents\DeberesDeWeb\NorthWind\NorthWind.Sales.Validators.Entities\bin\Debug\net8.0\NorthWind.Sales.Validators.Entities.dll
+C:\Users\user\Documents\DeberesDeWeb\NorthWind\NorthWind.Sales.Validators.Entities\bin\Debug\net8.0\NorthWind.Sales.Validators.Entities.pdb
+C:\Users\user\Documents\DeberesDeWeb\NorthWind\NorthWind.Sales.Validators.Entities\bin\Debug\net8.0\NorthWind.Sales.Entities.dll
+C:\Users\user\Documents\DeberesDeWeb\NorthWind\NorthWind.Sales.Validators.Entities\bin\Debug\net8.0\NorthWind.Validation.Entities.dll
+C:\Users\user\Documents\DeberesDeWeb\NorthWind\NorthWind.Sales.Validators.Entities\bin\Debug\net8.0\NorthWind.Sales.Entities.pdb
+C:\Users\user\Documents\DeberesDeWeb\NorthWind\NorthWind.Sales.Validators.Entities\bin\Debug\net8.0\NorthWind.Validation.Entities.pdb
+C:\Users\user\Documents\DeberesDeWeb\NorthWind\NorthWind.Sales.Validators.Entities\obj\Debug\net8.0\NorthWind.Sales.Validators.Entities.csproj.AssemblyReference.cache
+C:\Users\user\Documents\DeberesDeWeb\NorthWind\NorthWind.Sales.Validators.Entities\obj\Debug\net8.0\NorthWind.Sales.Validators.Entities.Resources.CreateOrderMessages.resources
+C:\Users\user\Documents\DeberesDeWeb\NorthWind\NorthWind.Sales.Validators.Entities\obj\Debug\net8.0\NorthWind.Sales.Validators.Entities.csproj.GenerateResource.cache
+C:\Users\user\Documents\DeberesDeWeb\NorthWind\NorthWind.Sales.Validators.Entities\obj\Debug\net8.0\NorthWind.Sales.Validators.Entities.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Documents\DeberesDeWeb\NorthWind\NorthWind.Sales.Validators.Entities\obj\Debug\net8.0\NorthWind.Sales.Validators.Entities.AssemblyInfoInputs.cache
+C:\Users\user\Documents\DeberesDeWeb\NorthWind\NorthWind.Sales.Validators.Entities\obj\Debug\net8.0\NorthWind.Sales.Validators.Entities.AssemblyInfo.cs
+C:\Users\user\Documents\DeberesDeWeb\NorthWind\NorthWind.Sales.Validators.Entities\obj\Debug\net8.0\NorthWind.Sales.Validators.Entities.csproj.CoreCompileInputs.cache
+C:\Users\user\Documents\DeberesDeWeb\NorthWind\NorthWind.Sales.Validators.Entities\obj\Debug\net8.0\NorthWind.Sales.Validators.Entities.sourcelink.json
+C:\Users\user\Documents\DeberesDeWeb\NorthWind\NorthWind.Sales.Validators.Entities\obj\Debug\net8.0\NorthWin.B5DC4725.Up2Date
+C:\Users\user\Documents\DeberesDeWeb\NorthWind\NorthWind.Sales.Validators.Entities\obj\Debug\net8.0\NorthWind.Sales.Validators.Entities.dll
+C:\Users\user\Documents\DeberesDeWeb\NorthWind\NorthWind.Sales.Validators.Entities\obj\Debug\net8.0\refint\NorthWind.Sales.Validators.Entities.dll
+C:\Users\user\Documents\DeberesDeWeb\NorthWind\NorthWind.Sales.Validators.Entities\obj\Debug\net8.0\NorthWind.Sales.Validators.Entities.pdb
+C:\Users\user\Documents\DeberesDeWeb\NorthWind\NorthWind.Sales.Validators.Entities\obj\Debug\net8.0\ref\NorthWind.Sales.Validators.Entities.dll

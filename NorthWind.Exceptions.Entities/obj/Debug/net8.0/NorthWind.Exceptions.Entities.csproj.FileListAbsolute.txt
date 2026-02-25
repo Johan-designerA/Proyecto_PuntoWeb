@@ -20,3 +20,47 @@ C:\Users\user\OneDrive\Documentos\Deberes de Diseño Web\NorthWind\NorthWind.Exc
 C:\Users\user\OneDrive\Documentos\Deberes de Diseño Web\NorthWind\NorthWind.Exceptions.Entities\obj\Debug\net8.0\refint\NorthWind.Exceptions.Entities.dll
 C:\Users\user\OneDrive\Documentos\Deberes de Diseño Web\NorthWind\NorthWind.Exceptions.Entities\obj\Debug\net8.0\NorthWind.Exceptions.Entities.pdb
 C:\Users\user\OneDrive\Documentos\Deberes de Diseño Web\NorthWind\NorthWind.Exceptions.Entities\obj\Debug\net8.0\ref\NorthWind.Exceptions.Entities.dll
+C:\Users\user\Documents\Deberes de Diseño Web\NorthWind\NorthWind.Exceptions.Entities\bin\Debug\net8.0\NorthWind.Exceptions.Entities.deps.json
+C:\Users\user\Documents\Deberes de Diseño Web\NorthWind\NorthWind.Exceptions.Entities\bin\Debug\net8.0\NorthWind.Exceptions.Entities.dll
+C:\Users\user\Documents\Deberes de Diseño Web\NorthWind\NorthWind.Exceptions.Entities\bin\Debug\net8.0\NorthWind.Exceptions.Entities.pdb
+C:\Users\user\Documents\Deberes de Diseño Web\NorthWind\NorthWind.Exceptions.Entities\bin\Debug\net8.0\NorthWind.Sales.Entities.dll
+C:\Users\user\Documents\Deberes de Diseño Web\NorthWind\NorthWind.Exceptions.Entities\bin\Debug\net8.0\NorthWind.Sales.Validators.Entities.dll
+C:\Users\user\Documents\Deberes de Diseño Web\NorthWind\NorthWind.Exceptions.Entities\bin\Debug\net8.0\NorthWind.Validation.Entities.dll
+C:\Users\user\Documents\Deberes de Diseño Web\NorthWind\NorthWind.Exceptions.Entities\bin\Debug\net8.0\NorthWind.Sales.Validators.Entities.pdb
+C:\Users\user\Documents\Deberes de Diseño Web\NorthWind\NorthWind.Exceptions.Entities\bin\Debug\net8.0\NorthWind.Sales.Entities.pdb
+C:\Users\user\Documents\Deberes de Diseño Web\NorthWind\NorthWind.Exceptions.Entities\bin\Debug\net8.0\NorthWind.Validation.Entities.pdb
+C:\Users\user\Documents\Deberes de Diseño Web\NorthWind\NorthWind.Exceptions.Entities\obj\Debug\net8.0\NorthWind.Exceptions.Entities.csproj.AssemblyReference.cache
+C:\Users\user\Documents\Deberes de Diseño Web\NorthWind\NorthWind.Exceptions.Entities\obj\Debug\net8.0\NorthWind.Exceptions.Entities.Resources.ExceptionMessages.resources
+C:\Users\user\Documents\Deberes de Diseño Web\NorthWind\NorthWind.Exceptions.Entities\obj\Debug\net8.0\NorthWind.Exceptions.Entities.csproj.GenerateResource.cache
+C:\Users\user\Documents\Deberes de Diseño Web\NorthWind\NorthWind.Exceptions.Entities\obj\Debug\net8.0\NorthWind.Exceptions.Entities.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Documents\Deberes de Diseño Web\NorthWind\NorthWind.Exceptions.Entities\obj\Debug\net8.0\NorthWind.Exceptions.Entities.AssemblyInfoInputs.cache
+C:\Users\user\Documents\Deberes de Diseño Web\NorthWind\NorthWind.Exceptions.Entities\obj\Debug\net8.0\NorthWind.Exceptions.Entities.AssemblyInfo.cs
+C:\Users\user\Documents\Deberes de Diseño Web\NorthWind\NorthWind.Exceptions.Entities\obj\Debug\net8.0\NorthWind.Exceptions.Entities.csproj.CoreCompileInputs.cache
+C:\Users\user\Documents\Deberes de Diseño Web\NorthWind\NorthWind.Exceptions.Entities\obj\Debug\net8.0\NorthWind.Exceptions.Entities.sourcelink.json
+C:\Users\user\Documents\Deberes de Diseño Web\NorthWind\NorthWind.Exceptions.Entities\obj\Debug\net8.0\NorthWin.65329DA7.Up2Date
+C:\Users\user\Documents\Deberes de Diseño Web\NorthWind\NorthWind.Exceptions.Entities\obj\Debug\net8.0\NorthWind.Exceptions.Entities.dll
+C:\Users\user\Documents\Deberes de Diseño Web\NorthWind\NorthWind.Exceptions.Entities\obj\Debug\net8.0\refint\NorthWind.Exceptions.Entities.dll
+C:\Users\user\Documents\Deberes de Diseño Web\NorthWind\NorthWind.Exceptions.Entities\obj\Debug\net8.0\NorthWind.Exceptions.Entities.pdb
+C:\Users\user\Documents\Deberes de Diseño Web\NorthWind\NorthWind.Exceptions.Entities\obj\Debug\net8.0\ref\NorthWind.Exceptions.Entities.dll
+C:\Users\user\Documents\DeberesDeWeb\NorthWind\NorthWind.Exceptions.Entities\bin\Debug\net8.0\NorthWind.Exceptions.Entities.deps.json
+C:\Users\user\Documents\DeberesDeWeb\NorthWind\NorthWind.Exceptions.Entities\bin\Debug\net8.0\NorthWind.Exceptions.Entities.dll
+C:\Users\user\Documents\DeberesDeWeb\NorthWind\NorthWind.Exceptions.Entities\bin\Debug\net8.0\NorthWind.Exceptions.Entities.pdb
+C:\Users\user\Documents\DeberesDeWeb\NorthWind\NorthWind.Exceptions.Entities\bin\Debug\net8.0\NorthWind.Sales.Entities.dll
+C:\Users\user\Documents\DeberesDeWeb\NorthWind\NorthWind.Exceptions.Entities\bin\Debug\net8.0\NorthWind.Sales.Validators.Entities.dll
+C:\Users\user\Documents\DeberesDeWeb\NorthWind\NorthWind.Exceptions.Entities\bin\Debug\net8.0\NorthWind.Validation.Entities.dll
+C:\Users\user\Documents\DeberesDeWeb\NorthWind\NorthWind.Exceptions.Entities\bin\Debug\net8.0\NorthWind.Sales.Validators.Entities.pdb
+C:\Users\user\Documents\DeberesDeWeb\NorthWind\NorthWind.Exceptions.Entities\bin\Debug\net8.0\NorthWind.Sales.Entities.pdb
+C:\Users\user\Documents\DeberesDeWeb\NorthWind\NorthWind.Exceptions.Entities\bin\Debug\net8.0\NorthWind.Validation.Entities.pdb
+C:\Users\user\Documents\DeberesDeWeb\NorthWind\NorthWind.Exceptions.Entities\obj\Debug\net8.0\NorthWind.Exceptions.Entities.csproj.AssemblyReference.cache
+C:\Users\user\Documents\DeberesDeWeb\NorthWind\NorthWind.Exceptions.Entities\obj\Debug\net8.0\NorthWind.Exceptions.Entities.Resources.ExceptionMessages.resources
+C:\Users\user\Documents\DeberesDeWeb\NorthWind\NorthWind.Exceptions.Entities\obj\Debug\net8.0\NorthWind.Exceptions.Entities.csproj.GenerateResource.cache
+C:\Users\user\Documents\DeberesDeWeb\NorthWind\NorthWind.Exceptions.Entities\obj\Debug\net8.0\NorthWind.Exceptions.Entities.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Documents\DeberesDeWeb\NorthWind\NorthWind.Exceptions.Entities\obj\Debug\net8.0\NorthWind.Exceptions.Entities.AssemblyInfoInputs.cache
+C:\Users\user\Documents\DeberesDeWeb\NorthWind\NorthWind.Exceptions.Entities\obj\Debug\net8.0\NorthWind.Exceptions.Entities.AssemblyInfo.cs
+C:\Users\user\Documents\DeberesDeWeb\NorthWind\NorthWind.Exceptions.Entities\obj\Debug\net8.0\NorthWind.Exceptions.Entities.csproj.CoreCompileInputs.cache
+C:\Users\user\Documents\DeberesDeWeb\NorthWind\NorthWind.Exceptions.Entities\obj\Debug\net8.0\NorthWind.Exceptions.Entities.sourcelink.json
+C:\Users\user\Documents\DeberesDeWeb\NorthWind\NorthWind.Exceptions.Entities\obj\Debug\net8.0\NorthWin.65329DA7.Up2Date
+C:\Users\user\Documents\DeberesDeWeb\NorthWind\NorthWind.Exceptions.Entities\obj\Debug\net8.0\NorthWind.Exceptions.Entities.dll
+C:\Users\user\Documents\DeberesDeWeb\NorthWind\NorthWind.Exceptions.Entities\obj\Debug\net8.0\refint\NorthWind.Exceptions.Entities.dll
+C:\Users\user\Documents\DeberesDeWeb\NorthWind\NorthWind.Exceptions.Entities\obj\Debug\net8.0\NorthWind.Exceptions.Entities.pdb
+C:\Users\user\Documents\DeberesDeWeb\NorthWind\NorthWind.Exceptions.Entities\obj\Debug\net8.0\ref\NorthWind.Exceptions.Entities.dll
