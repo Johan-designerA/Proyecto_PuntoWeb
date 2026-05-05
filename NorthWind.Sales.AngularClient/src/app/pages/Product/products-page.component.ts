@@ -28,6 +28,9 @@ export class ProductsPageComponent implements OnInit {
   name: ['', [Validators.required, Validators.maxLength(40)]],
   unitsInStock: [null as number | null, [Validators.required, nonNegativeNumberValidator()]],
   unitPrice: [null as number | null, [Validators.required, Validators.min(0.01)]],
+  estado: [true],
+  iva: [0],
+  imagen: [''],
 });
 
   protected products: Product[] = [];
@@ -53,7 +56,17 @@ export class ProductsPageComponent implements OnInit {
       required: 'El precio unitario es obligatorio.',
       min: 'El precio unitario debe ser mayor que cero.',
     },
+    estado: {
+      required: 'Debe seleccionar un estado.',
+    },
   };
+
+  protected readonly statusOptions = [
+    { value: true, label: 'Activo' },
+    { value: false, label: 'Bloqueado' },
+  ];
+
+  protected imageFileName = '';
 
 
   ngOnInit(): void {
@@ -183,6 +196,41 @@ onlyDecimal(event: Event, controlName: string): void {
     });
   }
 
+  onImageSelected(event: Event): void {
+    const input = event.target as HTMLInputElement;
+    const file = input.files?.[0];
+
+    if (!file) {
+      this.form.controls.imagen.setValue('');
+      this.imageFileName = '';
+      return;
+    }
+
+    if (!file.type.startsWith('image/')) {
+      this.errors = ['Debe seleccionar un archivo de imagen valido.'];
+      input.value = '';
+      return;
+    }
+
+    const reader = new FileReader();
+    reader.onload = () => {
+      const result = reader.result?.toString() ?? '';
+      const base64 = result.includes(',') ? result.split(',')[1] : result;
+      this.form.controls.imagen.setValue(base64);
+      this.imageFileName = file.name;
+    };
+    reader.readAsDataURL(file);
+  }
+
+  clearImage(): void {
+    this.form.controls.imagen.setValue('');
+    this.imageFileName = '';
+  }
+
+  getProductImage(product: Product): string | null {
+    return product.imagen ? `data:image/*;base64,${product.imagen}` : null;
+  }
+
 
   loadProducts(page = this.pageNumber): void {
     this.loading = true;
@@ -199,11 +247,23 @@ onlyDecimal(event: Event, controlName: string): void {
     let request$;
 
     if (cleanValue !== '') {
+      const searchValue = field === 'estado'
+        ? this.toStatusSearchValue(cleanValue)
+        : cleanValue;
+
+      if (field === 'estado' && searchValue === null) {
+        this.loading = false;
+        this.products = [];
+        this.totalPages = 0;
+        this.totalCount = 0;
+        return;
+      }
+
       request$ = this.productsService.getProducts(
         page,
         this.pageSize,
         field,
-        cleanValue
+        searchValue ?? cleanValue
       );
     } else {
       request$ = this.productsService.getProducts(
@@ -234,7 +294,11 @@ onlyDecimal(event: Event, controlName: string): void {
     name: '',
     unitsInStock: null,
     unitPrice: null,
+    estado: true,
+    iva: 0,
+    imagen: '',
   });
+  this.imageFileName = '';
 
   setTimeout(() => {
     const input = document.querySelector(
@@ -251,7 +315,11 @@ onlyDecimal(event: Event, controlName: string): void {
   this.form.reset({
     ...product,
     unitPrice: Number(product.unitPrice), // mantener number
+    estado: product.estado ?? true,
+    iva: product.iva ?? 0,
+    imagen: product.imagen ?? '',
   });
+  this.imageFileName = product.imagen ? 'Imagen actual' : '';
 
   // 🔥 FORZAR formato visual 2 decimales
   setTimeout(() => {
@@ -280,6 +348,9 @@ onlyDecimal(event: Event, controlName: string): void {
       name: raw.name.trim().toUpperCase(),
       unitsInStock: Number(raw.unitsInStock),
      unitPrice: raw.unitPrice ? parseFloat(Number(raw.unitPrice).toFixed(2)) : 0,
+      estado: raw.estado,
+      iva: raw.iva ?? 0,
+      imagen: raw.imagen || null,
     };
 
     const request = this.editing
@@ -320,7 +391,7 @@ remove(product: Product): void {
     },
   });
 }
-  fieldErrors(fieldName: 'name' | 'unitsInStock' | 'unitPrice'): string[] {
+  fieldErrors(fieldName: 'name' | 'unitsInStock' | 'unitPrice' | 'estado'): string[] {
     return getFieldErrors(this.form.get(fieldName), this.validationMessages[fieldName]);
   }
 
@@ -329,7 +400,22 @@ remove(product: Product): void {
     { value: 'name', label: 'Nombre' },
     { value: 'unitsInStock', label: 'Stock' },
     { value: 'unitPrice', label: 'Precio' },
+    { value: 'estado', label: 'Estado' },
   ];
+
+private toStatusSearchValue(value: string): string | null {
+  const lowerValue = value.toLowerCase();
+
+  if ('activo'.includes(lowerValue)) {
+    return 'true';
+  }
+
+  if ('bloqueado'.includes(lowerValue)) {
+    return 'false';
+  }
+
+  return null;
+}
 
 
 blockNameInvalidKeys(event: KeyboardEvent): void {

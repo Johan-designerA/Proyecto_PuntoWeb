@@ -17,6 +17,8 @@ IEntityTypeConfiguration<Customer>
      .HasMaxLength(40);
         builder.Property(c => c.CurrentBalance)
         .HasPrecision(8, 2);
+        builder.Property(c => c.Estado)
+        .HasDefaultValue(false);
        
     }
 }

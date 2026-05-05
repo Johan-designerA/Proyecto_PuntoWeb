@@ -14,5 +14,8 @@ internal class SaveProductDtoValidator : AbstractModelValidator<SaveProductDto>
 
         AddRuleFor(p => p.UnitPrice)
             .GreaterThan<decimal>(0, "El precio unitario debe ser mayor que cero.");
+
+        AddRuleFor(p => p.Iva)
+            .Must(value => value >= 0m, "El IVA no puede ser negativo.");
     }
 }

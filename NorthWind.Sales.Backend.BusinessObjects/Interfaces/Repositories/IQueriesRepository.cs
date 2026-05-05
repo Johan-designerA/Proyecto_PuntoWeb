@@ -12,4 +12,7 @@ public interface IQueriesRepository
     Task<bool> ProductHasOrders(int productId);
     Task<PagedResultDto<SaleSummaryDto>> GetSales(PagedRequestDto request);
     Task<SaleDetailDto?> GetSale(int saleId, PagedRequestDto request);
+    Task<IEnumerable<CountryDto>> GetCountries();
+    Task<IEnumerable<CityDto>> GetCitiesByCountry(int countryId);
+    Task<IEnumerable<PostalCodeDto>> GetPostalCodesByCity(int cityId);
 }

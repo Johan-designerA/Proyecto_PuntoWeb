@@ -52,7 +52,10 @@ internal class ProductsService(
             Id = productId,
             Name = product.Name,
             UnitsInStock = product.UnitsInStock,
-            UnitPrice = product.UnitPrice
+            UnitPrice = product.UnitPrice,
+            Estado = product.Estado,
+            Iva = product.Iva,
+            Imagen = product.Imagen
         };
     }
 

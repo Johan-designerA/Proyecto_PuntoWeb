@@ -123,7 +123,10 @@ protected productTotalPages = 0;
       quantity: [{ value: quantity, disabled: true }],
 
       // 🔥 AGREGA ESTO
-      unitsInStock: [{ value: product.unitsInStock, disabled: true }]
+        unitsInStock: [{ value: product.unitsInStock, disabled: true }],
+        estado: [{ value: product.estado ?? true, disabled: true }],
+        iva: [{ value: product.iva ?? 0, disabled: true }],
+        imagen: [{ value: product.imagen ?? null, disabled: true }]
     });
   }
 
@@ -131,7 +134,7 @@ protected productTotalPages = 0;
   loadProducts(): void {
     this.productsService.getProducts(1, 50).subscribe({
       next: r => {
-        this.products = (r.items ?? []).filter(p => p.unitsInStock > 0);
+          this.products = (r.items ?? []).filter(p => p.unitsInStock > 0 && p.estado);
         this.filteredProducts = [...this.products];
       },
       error: () => {
@@ -547,7 +550,10 @@ const payloadPostgres: CreateOrderRequestPostgresql = {
         this.productsService.updateProduct(productId, {
           name: rawDetail.productName,
           unitPrice: rawDetail.unitPrice,
-          unitsInStock: newStock < 0 ? 0 : newStock
+          unitsInStock: newStock < 0 ? 0 : newStock,
+          estado: rawDetail.estado ?? true,
+          iva: rawDetail.iva ?? 0,
+          imagen: rawDetail.imagen ?? null
         }).subscribe({
           error: err => console.error('Error actualizando stock', err)
         });
@@ -696,7 +702,7 @@ get totalAmount(): number {
 
   selectProduct(product: Product): void {
 
-    if (product.unitsInStock === 0) return;
+    if (product.unitsInStock === 0 || !product.estado) return;
 
     this.selectedProduct = product;
     this.quantityControl.setValue(null);
@@ -737,7 +743,7 @@ get totalAmount(): number {
     this.productsService.getProducts(1, 20, undefined, searchParam)
       .subscribe({
         next: (res) => {
-          this.filteredProducts = (res.items ?? []).filter(p => p.unitsInStock > 0);
+          this.filteredProducts = (res.items ?? []).filter(p => p.unitsInStock > 0 && p.estado);
         },
         error: () => {
           this.filteredProducts = [];
@@ -800,7 +806,7 @@ loadProductsModal(page = 1): void {
 
   request$.subscribe({
     next: (res) => {
-      this.filteredProducts = (res.items ?? []).filter(p => p.unitsInStock > 0);
+      this.filteredProducts = (res.items ?? []).filter(p => p.unitsInStock > 0 && p.estado);
       this.productTotalPages = res.totalPages;
     },
     error: () => {
@@ -839,7 +845,10 @@ loadProductsModal(page = 1): void {
       id: raw.productId,
       name: raw.productName,
       unitPrice: raw.unitPrice,
-      unitsInStock: raw.unitsInStock
+      unitsInStock: raw.unitsInStock,
+      estado: raw.estado ?? true,
+      iva: raw.iva ?? 0,
+      imagen: raw.imagen ?? null
     } as Product;
 
     this.quantityControl.setValue(raw.quantity);
@@ -996,7 +1005,10 @@ loadProductsModal(page = 1): void {
         productName: [{ value: d.productName, disabled: true }],
         unitPrice: [{ value: d.unitPrice, disabled: true }],
         quantity: [{ value: d.quantity, disabled: true }],
-        unitsInStock: [{ value: d.unitsInStock, disabled: true }]
+        unitsInStock: [{ value: d.unitsInStock, disabled: true }],
+        estado: [{ value: d.estado ?? true, disabled: true }],
+        iva: [{ value: d.iva ?? 0, disabled: true }],
+        imagen: [{ value: d.imagen ?? null, disabled: true }]
       })
     );
 

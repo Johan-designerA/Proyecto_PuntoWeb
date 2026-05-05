@@ -81,7 +81,8 @@ internal class CustomersService(
             Id = customer.Id,
             Name = customer.Name,
             LastName = customer.LastName, // 👈 IMPORTANTE
-            CurrentBalance = customer.CurrentBalance
+            CurrentBalance = customer.CurrentBalance,
+            Estado = customer.Estado
         };
     }
 

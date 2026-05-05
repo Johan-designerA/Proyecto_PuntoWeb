@@ -151,6 +151,66 @@
     ]
   },
   {
+    "ContainingType": "Microsoft.AspNetCore.Builder.LocationsController\u002B\u003C\u003Ec",
+    "Method": "\u003CUseLocationsController\u003Eb__0_2",
+    "RelativePath": "locations/cities/{cityId:int}/postal-codes",
+    "HttpMethod": "GET",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "cityId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Microsoft.AspNetCore.Builder.LocationsController\u002B\u003C\u003Ec",
+    "Method": "\u003CUseLocationsController\u003Eb__0_0",
+    "RelativePath": "locations/countries",
+    "HttpMethod": "GET",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Microsoft.AspNetCore.Builder.LocationsController\u002B\u003C\u003Ec",
+    "Method": "\u003CUseLocationsController\u003Eb__0_1",
+    "RelativePath": "locations/countries/{countryId:int}/cities",
+    "HttpMethod": "GET",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "countryId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
     "ContainingType": "Microsoft.AspNetCore.Builder.ProductsController\u002B\u003C\u003Ec",
     "Method": "\u003CUseProductsController\u003Eb__0_0",
     "RelativePath": "products/",

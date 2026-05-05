@@ -145,7 +145,11 @@ internal class UsersService(
     }
 
     private static string NormalizeRole(string? role) =>
-        IsAdministrator(role) ? "Administrador" : "Empleado";
+        IsAdministrator(role)
+            ? "Administrador"
+            : string.Equals(role, "Cliente", StringComparison.OrdinalIgnoreCase)
+                ? "Cliente"
+                : "Empleado";
 
     // =========================
     // VALIDACIÓN PASSWORD

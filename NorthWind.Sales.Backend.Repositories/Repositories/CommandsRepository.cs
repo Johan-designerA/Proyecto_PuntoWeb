@@ -31,7 +31,8 @@ internal class CommandsRepository(INorthWindSalesCommandDataContext context) : I
             Id = customer.Id,
             Name = customer.Name,
             LastName= customer.LastName,
-            CurrentBalance = customer.CurrentBalance
+            CurrentBalance = customer.CurrentBalance,
+            Estado = customer.Estado
         };
 
         await context.AddCustomerAsync(entity);
@@ -42,7 +43,8 @@ internal class CommandsRepository(INorthWindSalesCommandDataContext context) : I
             Id = entity.Id,
             Name = entity.Name,
             LastName=entity.LastName,
-            CurrentBalance = entity.CurrentBalance
+            CurrentBalance = entity.CurrentBalance,
+            Estado = entity.Estado
         };
     }
 
@@ -57,6 +59,7 @@ internal class CommandsRepository(INorthWindSalesCommandDataContext context) : I
         entity.Name = customer.Name;
         entity.LastName = customer.LastName;
         entity.CurrentBalance = customer.CurrentBalance;
+        entity.Estado = customer.Estado;
         await context.SaveChangesAsync();
         return true;
     }
@@ -69,7 +72,7 @@ internal class CommandsRepository(INorthWindSalesCommandDataContext context) : I
             return false;
         }
 
-        context.RemoveCustomer(entity);
+        entity.Estado = false;
         await context.SaveChangesAsync();
         return true;
     }
@@ -80,7 +83,10 @@ internal class CommandsRepository(INorthWindSalesCommandDataContext context) : I
         {
             Name = product.Name,
             UnitsInStock = product.UnitsInStock,
-            UnitPrice = product.UnitPrice
+            UnitPrice = product.UnitPrice,
+            Estado = product.Estado,
+            Iva = product.Iva,
+            Imagen = product.Imagen
         };
 
         await context.AddProductAsync(entity);
@@ -91,7 +97,10 @@ internal class CommandsRepository(INorthWindSalesCommandDataContext context) : I
             Id = entity.Id,
             Name = entity.Name,
             UnitsInStock = entity.UnitsInStock,
-            UnitPrice = entity.UnitPrice
+            UnitPrice = entity.UnitPrice,
+            Estado = entity.Estado,
+            Iva = entity.Iva,
+            Imagen = entity.Imagen
         };
     }
 
@@ -106,6 +115,9 @@ internal class CommandsRepository(INorthWindSalesCommandDataContext context) : I
         entity.Name = product.Name;
         entity.UnitsInStock = product.UnitsInStock;
         entity.UnitPrice = product.UnitPrice;
+        entity.Estado = product.Estado;
+        entity.Iva = product.Iva;
+        entity.Imagen = product.Imagen;
         await context.SaveChangesAsync();
         return true;
     }
@@ -118,7 +130,7 @@ internal class CommandsRepository(INorthWindSalesCommandDataContext context) : I
             return false;
         }
 
-        context.RemoveProduct(entity);
+        entity.Estado = false;
         await context.SaveChangesAsync();
         return true;
     }

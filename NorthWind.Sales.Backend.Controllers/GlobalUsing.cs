@@ -10,3 +10,4 @@ global using NorthWind.Sales.Entities.Dtos.Customers;
 global using NorthWind.Sales.Entities.Dtos.Products;
 global using NorthWind.Sales.Entities.Dtos.Users;
 global using NorthWind.Sales.Entities.ValueObjects;
+global using NorthWind.Sales.Backend.BusinessObjects.Interfaces.Locations;

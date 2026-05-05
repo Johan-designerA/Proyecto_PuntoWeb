@@ -16,4 +16,5 @@ global using NorthWind.Sales.Entities.Dtos.Customers;
 global using NorthWind.Sales.Entities.Dtos.Products;
 global using NorthWind.Sales.Entities.Dtos.Sales;
 global using NorthWind.Sales.Entities.Dtos.Users;
+global using NorthWind.Sales.Entities.Dtos.Locations;
 global using System.Globalization;

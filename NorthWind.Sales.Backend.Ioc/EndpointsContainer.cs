@@ -14,6 +14,7 @@ public static class EndpointsContainer
         app.UseCreateOrderController();
         app.UseCustomersController();
         app.UseProductsController();
+        app.UseLocationsController();
         app.UseSalesController();
         app.UseUsersController();
         app.UseMembershipEndpoints();

@@ -4,8 +4,13 @@ internal class NorthWindSalesContext(IOptions<DBOptions> dbOptions) : DbContext
 {
     public DbSet<Order> Orders { get; set; }
     public DbSet<Repositories.Entities.OrderDetail> OrderDetails { get; set; }
+    public DbSet<OrderInternetSales> OrderInternetSales { get; set; }
+    public DbSet<OrderDetailsInternetSales> OrderDetailsInternetSales { get; set; }
     public DbSet<Customer> Customers { get; set; }
     public DbSet<Product> Products { get; set; }
+    public DbSet<Country> Countries { get; set; }
+    public DbSet<City> Cities { get; set; }
+    public DbSet<PostalCode> PostalCodes { get; set; }
     protected override void OnConfiguring(DbContextOptionsBuilder optionsBuilder)
     {
         //base.OnConfiguring(optionsBuilder);
@@ -17,5 +22,26 @@ internal class NorthWindSalesContext(IOptions<DBOptions> dbOptions) : DbContext
     {
         //base.OnModelCreating(modelBuilder);
         modelBuilder.ApplyConfigurationsFromAssembly(Assembly.GetExecutingAssembly());
+    }
+
+    public override int SaveChanges()
+    {
+        ApplyCustomerBlockingRule();
+        return base.SaveChanges();
+    }
+
+    public override Task<int> SaveChangesAsync(CancellationToken cancellationToken = default)
+    {
+        ApplyCustomerBlockingRule();
+        return base.SaveChangesAsync(cancellationToken);
+    }
+
+    private void ApplyCustomerBlockingRule()
+    {
+        foreach (var entry in ChangeTracker.Entries<Customer>()
+            .Where(e => e.State is EntityState.Added or EntityState.Modified))
+        {
+            entry.Entity.Estado = entry.Entity.CurrentBalance > 0;
+        }
     }
 }

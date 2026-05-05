@@ -11,7 +11,10 @@ INorthWindDomainLogsDataContext context) : IDomainLogsRepository
         {
             CreatedDate = log.DateTime,
             Information = log.Information,
-            UserName = log.UserName
+            UserName = log.UserName,
+            Hora = log.DateTime,
+            Usuario = log.UserName,
+            Evento = log.Information
         });
     }
     public async Task SaveChanges() =>

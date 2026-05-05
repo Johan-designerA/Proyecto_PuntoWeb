@@ -1,7 +1,7 @@
 {
   "mainAssemblyName": "NorthWind.Sales.BlazorClient",
   "resources": {
-    "hash": "sha256-lsI02lMepg6+NfY0AkhAq0vJX6VlnihjsDf4OrYtbxg=",
+    "hash": "sha256-HXAtdZa1eQK/JI7DzKkK4Fi0s1RgpBY2XsShtUAtmjg=",
     "jsModuleNative": {
       "dotnet.native.js": "sha256-nElGk+CZFyq0PbPm4JU8avD6lER7x9Z1C54BK7qY12Q="
     },
@@ -224,27 +224,27 @@
       "NorthWind.Membership.Entities.wasm": "sha256-hIpZoM/7ABlHEe4XKESMqbfMRZQhjXM2qxXQqx119gw=",
       "NorthWind.Membership.Frontend.RazorViews.wasm": "sha256-VUX17sijJKm/KZmwuXP5Mat7g9pfMgTWyay659aOctI=",
       "NorthWind.RazorComponents.wasm": "sha256-/RwLy94vTy5GOb/SVclc04WGjpbXQA+PoHj7QXoB4sk=",
-      "NorthWind.Sales.Entities.wasm": "sha256-waQS+V1WAgfzdnJPAyvSJiaAxSke/Oh4P6ezu8RwmPg=",
-      "NorthWind.Sales.Frontend.BusinnessObjects.wasm": "sha256-5m2v7XPDbhDewLXPR2QEcPFz0IwDgL6PlGU+INM63HA=",
-      "NorthWind.Sales.Frontend.IoC.wasm": "sha256-pNVBoBbmuSa2qOdZBU9sZcubgouJXz7KliX55l7+lFc=",
-      "NorthWind.Sales.Frontend.Views.wasm": "sha256-BjMnZibznWhowdQjOPYk55/Qg1uU9+iiTfGMG0Kwe5o=",
-      "NorthWind.Sales.Frontend.WebApiGateways.wasm": "sha256-7P1IDe4G0rD8TfNY+zrr096VppxIyZA0MV9SM52DOK4=",
-      "NorthWind.Sales.Validators.Entities.wasm": "sha256-Q/NXYebw2iXfH+arhEz8kjsHLTEwbq+CRtbp0N1oQ7g=",
+      "NorthWind.Sales.Entities.wasm": "sha256-LMTgp7Yn6df07FUFdN9oMRttwEOCRBJtxiQe2OBOIhA=",
+      "NorthWind.Sales.Frontend.BusinnessObjects.wasm": "sha256-kHStioRL4k4x+RToixAjnu6V/4iIT++GbnKViUlNcGw=",
+      "NorthWind.Sales.Frontend.IoC.wasm": "sha256-lbR48znbSCefGQUHk68Y53g+AYvi+Ck789TGrULKgrU=",
+      "NorthWind.Sales.Frontend.Views.wasm": "sha256-NzfsG3FREtuexDG3KR66YQRCmlJH2pGypfz+DSZkV08=",
+      "NorthWind.Sales.Frontend.WebApiGateways.wasm": "sha256-/jOdZXoGEYiwngjOm8CZAxu7NyKYbH9IEcxEbC+7dKo=",
+      "NorthWind.Sales.Validators.Entities.wasm": "sha256-F9UKaVbj2qrLW8467FCCI/x5qnunfSfTVKjquXQt1Xk=",
       "NorthWind.ValidationService.FluentValidation.wasm": "sha256-zWkXGR3kBrtF2Q98NsM4OwwOCWyYc/Ts9ZbZ2M4xSxw=",
-      "NorthWind.Sales.BlazorClient.wasm": "sha256-Rx5aF4qtK9ciO1JolyDRHsR5d4mPZloe6uYRPoryOcc="
+      "NorthWind.Sales.BlazorClient.wasm": "sha256-yv8m/Y4TtxvaoM0KcbUO1wspWQO++K2UVXOKA5hVBQg="
     },
     "pdb": {
-      "NorthWind.Sales.Frontend.IoC.pdb": "sha256-FhkW8DX7Snk5KblT/Ulh3qLe6gcR2ovZiZoCM5mem1w=",
+      "NorthWind.Sales.Frontend.IoC.pdb": "sha256-N3PXiHonQYWerSxr/Nt+jkV+D2lISCDdnd/5XzAdirk=",
       "NorthWind.RazorComponents.pdb": "sha256-Vq/UtxA6/xRFpj+ajh0hHQURc9lau6ccRT3vPi019Js=",
-      "NorthWind.Sales.Entities.pdb": "sha256-Pw6gwCy8PJGImGOG/RM6Oh5mjDppd9MBXZw731BWWB0=",
-      "NorthWind.Sales.Frontend.BusinnessObjects.pdb": "sha256-jr36M+m+3XrB6Saafz8/nG7Dl5Tj7ntmROdLwyZT9Hg=",
-      "NorthWind.Sales.Frontend.Views.pdb": "sha256-SDXNRMWfR0ZxSfjiKfgx+VKrI+dSrP7wI8AZAkJbzY4=",
-      "NorthWind.Sales.Frontend.WebApiGateways.pdb": "sha256-jYbZ8JX3NElp1nY/9J2tERqfXa9QyxqqZdbP0g3uCgc=",
-      "NorthWind.Sales.Validators.Entities.pdb": "sha256-JZWMB6araBDTyM5/NmY82o5ACoqtiuECJqRan+K7Kx4=",
+      "NorthWind.Sales.Entities.pdb": "sha256-L0azIR6U6dbYJNZ0gkAP8gEUVM5efLUrRitKZ4f7lMM=",
+      "NorthWind.Sales.Frontend.BusinnessObjects.pdb": "sha256-YsM8i/717UZPZcqPChJ8Sn8BKviTyA3IU8QOe51tu3M=",
+      "NorthWind.Sales.Frontend.Views.pdb": "sha256-b3tceda+nTKYIBQUTm3ObTUyHBs2xOsanJApVDG0e+Y=",
+      "NorthWind.Sales.Frontend.WebApiGateways.pdb": "sha256-qazjpjguxdtFHe/MUB1O8XHlTdHHvHzls5ODm+HULTk=",
+      "NorthWind.Sales.Validators.Entities.pdb": "sha256-G+VU/s11c+6+xJPJl0U5gC5tt5OHciQmOaRnjAUs2eM=",
       "NorthWind.ValidationService.FluentValidation.pdb": "sha256-BPlHyHjK0LAe2zGXkh8FogJUJeP+m6VVj2bgSSUeztA=",
       "NorthWind.Membership.Entities.pdb": "sha256-BvVW9nGXhDMRAAuw1y8FWahCCNT0jiMNf4Oi0jQS2SM=",
       "NorthWind.Membership.Frontend.RazorViews.pdb": "sha256-KGmxFyVoFsMM6XEwdMRkgfsEAZ5XNvv4kOtDuyV7+KA=",
-      "NorthWind.Sales.BlazorClient.pdb": "sha256-hpLBSH4xNe9j2BzQQGR5MmOvLul/tjOfdXzEFCxKc+w="
+      "NorthWind.Sales.BlazorClient.pdb": "sha256-hUzRmgYqQpc988eXCU33PB5Bb8yqpu9QXsAGaST5ktA="
     }
   },
   "cacheBootResources": true,

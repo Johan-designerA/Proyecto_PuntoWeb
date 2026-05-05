@@ -15,6 +15,9 @@ INorthWindSalesQueriesDataContext
     public new IQueryable<Repositories.Entities.OrderDetail> OrderDetails => base.OrderDetails;
     public new IQueryable<Customer> Customers => base.Customers;
     public new IQueryable<Product> Products => base.Products;
+    public new IQueryable<Country> Countries => base.Countries;
+    public new IQueryable<City> Cities => base.Cities;
+    public new IQueryable<PostalCode> PostalCodes => base.PostalCodes;
     public Task<int> CountAsync<ReturnType>(IQueryable<ReturnType> queryable) =>
         queryable.CountAsync();
     public Task<bool> AnyAsync<ReturnType>(IQueryable<ReturnType> queryable) =>

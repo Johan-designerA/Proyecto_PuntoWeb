@@ -24,5 +24,5 @@ internal class UpdateUserDtoValidator : AbstractModelValidator<UpdateUserDto>
     }
 
     private static bool BeValidRole(string? role) =>
-        role is "Empleado" or "Administrador" or "Employee" or "Administrator";
+        role is "Empleado" or "Administrador" or "Cliente" or "Employee" or "Administrator";
 }

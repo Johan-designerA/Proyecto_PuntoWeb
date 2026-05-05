@@ -223,6 +223,15 @@ internal class UsersRepository(
             });
         }
 
+        if (!await context.Roles.AnyAsync(role => role.Name == MembershipRoles.Cliente))
+        {
+            context.Roles.Add(new IdentityRole
+            {
+                Name = MembershipRoles.Cliente,
+                NormalizedName = MembershipRoles.Cliente.ToUpperInvariant()
+            });
+        }
+
         await context.SaveChangesAsync();
     }
 

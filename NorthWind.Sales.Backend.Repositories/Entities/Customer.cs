@@ -7,4 +7,5 @@ public class Customer
     public string Name { get; set; }
     public string LastName { get; set; }
     public decimal CurrentBalance { get; set; }
+    public bool Estado { get; set; }
 }

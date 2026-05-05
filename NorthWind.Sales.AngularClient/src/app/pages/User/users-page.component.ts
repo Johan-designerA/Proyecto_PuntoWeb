@@ -51,13 +51,13 @@ export class UsersPageComponent implements OnInit {
     email: ['', [Validators.required, Validators.email, Validators.maxLength(256), Validators.pattern(/^\S+$/)]],
     password: [''],
     confirmPassword: [''],
-    role: ['Empleado' as 'Empleado' | 'Administrador', [Validators.required]],
+    role: ['Empleado' as 'Empleado' | 'Administrador' | 'Cliente', [Validators.required]],
     status: ['Activo' as 'Activo' | 'Bloqueado', [Validators.required]] // 🔥 NUEVO
   });
 
   protected readonly statusOptions: Array<'Activo' | 'Bloqueado'> = ['Activo', 'Bloqueado'];
 
-  protected readonly roleOptions: Array<'Empleado' | 'Administrador'> = ['Empleado', 'Administrador'];
+  protected readonly roleOptions: Array<'Empleado' | 'Administrador' | 'Cliente'> = ['Empleado', 'Administrador', 'Cliente'];
   protected users: AppUser[] = [];
   protected pageNumber = 1;
   protected pageSize = 5;
@@ -191,7 +191,11 @@ export class UsersPageComponent implements OnInit {
       lastName: user.lastName,
       email: user.email,
       password: '',
-      role: user.role === 'Administrador' || user.role === 'Administrator' ? 'Administrador' : 'Empleado',
+      role: user.role === 'Administrador' || user.role === 'Administrator'
+        ? 'Administrador'
+        : user.role === 'Cliente'
+          ? 'Cliente'
+          : 'Empleado',
       status: user.emailConfirmed ? 'Activo' : 'Bloqueado'
     });
   }

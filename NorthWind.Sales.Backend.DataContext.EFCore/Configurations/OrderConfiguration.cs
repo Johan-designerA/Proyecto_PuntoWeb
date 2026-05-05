@@ -11,6 +11,9 @@ internal class OrderConfiguration : IEntityTypeConfiguration<Order>
             .HasMaxLength(5)
             .IsFixedLength();
 
+        builder.Property(o => o.EmployeeId)
+            .IsRequired(false);
+
         builder.Property(o => o.ShipAddress)
             .IsRequired()
             .HasMaxLength(60);

@@ -57,6 +57,7 @@ export class CustomersPageComponent implements OnInit {
         Validators.min(0)
       ]
     ],
+    estado: [true],
   });
 
   protected customers: Customer[] = [];
@@ -78,6 +79,12 @@ export class CustomersPageComponent implements OnInit {
     { value: 'name', label: 'Nombre' },
     { value: 'lastname', label: 'Apellido' }, // 👈
     { value: 'currentBalance', label: 'Saldo' },
+    { value: 'estado', label: 'Estado' },
+  ];
+
+  protected readonly statusOptions = [
+    { value: true, label: 'Activo' },
+    { value: false, label: 'Bloqueado' },
   ];
 
   protected readonly validationMessages = {
@@ -97,6 +104,9 @@ export class CustomersPageComponent implements OnInit {
     currentBalance: {
       required: 'El saldo es obligatorio.',
       nonNegative: 'No puede ser negativo.',
+    },
+    estado: {
+      required: 'Debe seleccionar un estado.',
     },
   };
 
@@ -161,6 +171,7 @@ export class CustomersPageComponent implements OnInit {
     if (value === '') {
       this.form.get(controlName)?.setValue(null, { emitEvent: false });
       input.value = '';
+      this.syncEstadoFromBalance(null);
       return;
     }
 
@@ -176,6 +187,17 @@ export class CustomersPageComponent implements OnInit {
     input.value = cleanValue;
 
     this.form.get(controlName)?.setValue(cleanValue, {
+      emitEvent: false,
+    });
+
+    this.syncEstadoFromBalance(cleanValue);
+  }
+
+  private syncEstadoFromBalance(value: string | number | null): void {
+    const balance = Number(value ?? 0);
+    const estado = balance <= 0;
+
+    this.form.controls.estado.setValue(estado, {
       emitEvent: false,
     });
   }
@@ -220,7 +242,14 @@ export class CustomersPageComponent implements OnInit {
 
     if (cleanValue !== '') {
 
-      if (field === 'currentBalance') {
+      if (field === 'estado') {
+        const lowerValue = cleanValue.toLowerCase();
+        if ('activo'.includes(lowerValue)) {
+          searchParam = `${field}:true`;
+        } else if ('bloqueado'.includes(lowerValue)) {
+          searchParam = `${field}:false`;
+        }
+      } else if (field === 'currentBalance') {
         const numeric = Number(cleanValue);
 
         if (!isNaN(numeric)) {
@@ -251,7 +280,7 @@ export class CustomersPageComponent implements OnInit {
 
   startCreate(): void {
     this.editing = false;
-    this.form.reset({ id: '', name: '', lastName: '', currentBalance: 0 });
+    this.form.reset({ id: '', name: '', lastName: '', currentBalance: 0, estado: true });
     this.form.controls.id.enable();
   }
 
@@ -260,10 +289,19 @@ export class CustomersPageComponent implements OnInit {
 
     this.form.reset({
       ...customer,
-      currentBalance: this.formatBalance(customer.currentBalance) as any
+      currentBalance: this.formatBalance(customer.currentBalance) as any,
+      estado: Number(customer.currentBalance) <= 0
     });
 
     this.form.controls.id.disable();
+  }
+
+  protected getCustomerEstado(customer: Customer): boolean {
+    return Number(customer.currentBalance) <= 0;
+  }
+
+  private toBooleanEstado(value: unknown): boolean {
+    return value === true || value === 'true';
   }
 
   private formatBalance(value: number | null): string {
@@ -288,6 +326,7 @@ export class CustomersPageComponent implements OnInit {
       name: raw.name.trim(),
       lastName: raw.lastName.trim(),
       currentBalance: Number(raw.currentBalance),
+      estado: this.toBooleanEstado(raw.estado),
     };
 
     const request = this.editing
@@ -334,7 +373,7 @@ export class CustomersPageComponent implements OnInit {
     });
   }
 
-  fieldErrors(fieldName: 'id' | 'name' | 'lastName' | 'currentBalance'): string[] {
+  fieldErrors(fieldName: 'id' | 'name' | 'lastName' | 'currentBalance' | 'estado'): string[] {
     return getFieldErrors(this.form.get(fieldName), this.validationMessages[fieldName]);
   }
 

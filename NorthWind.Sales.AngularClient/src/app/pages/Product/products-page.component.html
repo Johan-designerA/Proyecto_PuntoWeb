@@ -24,18 +24,32 @@
         <thead>
           <tr>
             <th>ID</th>
+            <th>Imagen</th>
             <th>Producto</th>
             <th>Stock</th>
             <th>Precio</th>
+            <th>Estado</th>
             <th></th>
           </tr>
         </thead>
         <tbody>
           <tr *ngFor="let product of products">
             <td>{{ product.id }}</td>
+            <td>
+              <img *ngIf="getProductImage(product) as imageUrl; else noImageTpl" class="product-thumb"
+                [src]="imageUrl" [alt]="product.name" />
+              <ng-template #noImageTpl>
+                <span class="muted">Sin imagen</span>
+              </ng-template>
+            </td>
             <td>{{ product.name }}</td>
             <td>{{ product.unitsInStock }}</td>
             <td>{{ product.unitPrice | currency: 'USD' }}</td>
+            <td>
+              <span class="status-badge" [class.active]="product.estado" [class.blocked]="!product.estado">
+                {{ product.estado ? 'Activo' : 'Bloqueado' }}
+              </span>
+            </td>
             <td class="actions">
               <button type="button" class="link" (click)="startEdit(product)">Editar</button>
               <button type="button" class="link danger" (click)="remove(product)">Eliminar</button>
@@ -88,6 +102,26 @@
 
 
         <small class="field-error" *ngFor="let error of fieldErrors('unitPrice')">{{ error }}</small>
+      </label>
+
+      <label>
+        <span>Estado</span>
+        <select formControlName="estado">
+          <option *ngFor="let option of statusOptions" [ngValue]="option.value">
+            {{ option.label }}
+          </option>
+        </select>
+
+        <small class="field-error" *ngFor="let error of fieldErrors('estado')">{{ error }}</small>
+      </label>
+
+      <label>
+        <span>Imagen del producto</span>
+        <input type="file" accept="image/*" (change)="onImageSelected($event)" />
+        <div class="file-summary" *ngIf="imageFileName">
+          <span>{{ imageFileName }}</span>
+          <button type="button" class="link danger" (click)="clearImage()">Quitar</button>
+        </div>
       </label>
 
       <ul class="errors" *ngIf="errors.length > 0">

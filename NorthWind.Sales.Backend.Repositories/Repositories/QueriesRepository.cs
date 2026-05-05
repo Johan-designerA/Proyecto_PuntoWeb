@@ -67,6 +67,13 @@ IQueriesRepository
                     }
                     break;
 
+                case "estado":
+                    if (bool.TryParse(searchRaw, out var customerEstado))
+                    {
+                        query = query.Where(c => c.Estado == customerEstado);
+                    }
+                    break;
+
                 default:
                     break;
             }
@@ -84,7 +91,8 @@ IQueriesRepository
                     Id = c.Id,
                     Name = c.Name,
                     LastName = c.LastName, // 👈 IMPORTANTE
-                    CurrentBalance = c.CurrentBalance
+                    CurrentBalance = c.CurrentBalance,
+                    Estado = c.Estado
                 })
         );
 
@@ -99,7 +107,8 @@ IQueriesRepository
                 Id = c.Id,
                 Name = c.Name,
                 LastName = c.LastName,
-                CurrentBalance = c.CurrentBalance
+                CurrentBalance = c.CurrentBalance,
+                Estado = c.Estado
             }));
 
     public Task<bool> CustomerHasOrders(string customerId) =>
@@ -143,6 +152,13 @@ IQueriesRepository
                         query = query.Where(p => p.UnitPrice == price.Value);
                     break;
 
+                case "estado":
+                    if (bool.TryParse(searchRaw, out var productEstado))
+                    {
+                        query = query.Where(p => p.Estado == productEstado);
+                    }
+                    break;
+
                 default:
                     break;
             }
@@ -161,7 +177,10 @@ IQueriesRepository
                     Id = p.Id,
                     Name = p.Name,
                     UnitsInStock = p.UnitsInStock,
-                    UnitPrice = p.UnitPrice
+                    UnitPrice = p.UnitPrice,
+                    Estado = p.Estado,
+                    Iva = p.Iva,
+                    Imagen = p.Imagen
                 })
         );
 
@@ -194,7 +213,10 @@ IQueriesRepository
                 Id = p.Id,
                 Name = p.Name,
                 UnitsInStock = p.UnitsInStock,
-                UnitPrice = p.UnitPrice
+                UnitPrice = p.UnitPrice,
+                Estado = p.Estado,
+                Iva = p.Iva,
+                Imagen = p.Imagen
             }));
 
     public Task<bool> ProductHasOrders(int productId) =>
@@ -391,4 +413,35 @@ IQueriesRepository
                 ? 0
                 : (int)Math.Ceiling(totalCount / (double)request.PageSize)
         };
+
+    public async Task<IEnumerable<CountryDto>> GetCountries() =>
+        await context.ToListAsync(context.Countries
+            .OrderBy(c => c.Name)
+            .Select(c => new CountryDto
+            {
+                Id = c.Id,
+                Name = c.Name
+            }));
+
+    public async Task<IEnumerable<CityDto>> GetCitiesByCountry(int countryId) =>
+        await context.ToListAsync(context.Cities
+            .Where(c => c.CountryId == countryId)
+            .OrderBy(c => c.Name)
+            .Select(c => new CityDto
+            {
+                Id = c.Id,
+                Name = c.Name,
+                CountryId = c.CountryId
+            }));
+
+    public async Task<IEnumerable<PostalCodeDto>> GetPostalCodesByCity(int cityId) =>
+        await context.ToListAsync(context.PostalCodes
+            .Where(p => p.CityId == cityId)
+            .OrderBy(p => p.Code)
+            .Select(p => new PostalCodeDto
+            {
+                Id = p.Id,
+                Code = p.Code,
+                CityId = p.CityId
+            }));
 }

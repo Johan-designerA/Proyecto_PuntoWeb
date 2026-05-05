@@ -6,4 +6,5 @@ public class SaveCustomerDto
     public string Name { get; set; } = string.Empty;
     public string LastName { get; set; } // 👈 obligatorio
     public decimal CurrentBalance { get; set; }
+    public bool Estado { get; set; }
 }

@@ -27,7 +27,7 @@ export interface AppUser {
   email: string;
   firstName: string;
   lastName: string;
-  role: 'Empleado' | 'Administrador' | 'Employee' | 'Administrator';
+  role: 'Empleado' | 'Administrador' | 'Cliente' | 'Employee' | 'Administrator';
   emailConfirmed: boolean;
 }
 
@@ -36,7 +36,7 @@ export interface CreateUserRequest {
   password: string;
   firstName: string;
   lastName: string;
-  role: 'Empleado' | 'Administrador';
+  role: 'Empleado' | 'Administrador' | 'Cliente';
   emailConfirmed: boolean;
 }
 
@@ -45,7 +45,7 @@ export interface UpdateUserRequest {
   password?: string | null;
   firstName: string;
   lastName: string;
-  role: 'Empleado' | 'Administrador';
+  role: 'Empleado' | 'Administrador' | 'Cliente';
   emailConfirmed: boolean;
 }
 
@@ -54,6 +54,7 @@ export interface Customer {
   name: string;
   lastName: string; // 👈 NUEVO
   currentBalance: number;
+  estado: boolean;
 }
 
 export interface SaveCustomerRequest {
@@ -61,6 +62,7 @@ export interface SaveCustomerRequest {
   name: string;
   lastName: string; // 👈 NUEVO
   currentBalance: number;
+  estado: boolean;
 }
 
 export interface Product {
@@ -68,12 +70,18 @@ export interface Product {
   name: string;
   unitsInStock: number;
   unitPrice: number;
+  estado: boolean;
+  iva?: number;
+  imagen?: string | null;
 }
 
 export interface SaveProductRequest {
   name: string;
   unitsInStock: number;
   unitPrice: number;
+  estado?: boolean;
+  iva?: number;
+  imagen?: string | null;
 }
 
 export interface SaleSummary {
