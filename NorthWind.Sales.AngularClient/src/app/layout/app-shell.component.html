@@ -1,0 +1,31 @@
+<div class="shell">
+  <aside class="sidebar">
+    <div class="brand">
+      <span class="eyebrow">NorthWind Sales</span>
+      <h1>Panel Comercial</h1>
+      <p>Gestiona clientes, productos y ventas en una sola interfaz.</p>
+    </div>
+
+    <nav class="nav">
+      <a routerLink="/app/sales" routerLinkActive="active">Ver ventas</a>
+      <a routerLink="/app/create-sale" routerLinkActive="active">Crear venta</a>
+      <a routerLink="/app/customers" routerLinkActive="active">Clientes</a>
+      <a *ngIf="authService.isAdmin()" routerLink="/app/products" routerLinkActive="active">Productos</a>
+      <a *ngIf="authService.isAdmin()" routerLink="/app/users" routerLinkActive="active">Usuarios</a>
+    </nav>
+
+    <section class="profile">
+      <div>
+        <strong>{{ authService.fullName() || 'Usuario autenticado' }}</strong>
+        <span>{{ authService.userName() }}</span>
+        <span>{{ authService.roles().join(' / ') }}</span>
+      </div>
+
+      <button type="button" class="ghost" (click)="logout()">Cerrar sesion</button>
+    </section>
+  </aside>
+
+  <main class="content">
+    <router-outlet />
+  </main>
+</div>

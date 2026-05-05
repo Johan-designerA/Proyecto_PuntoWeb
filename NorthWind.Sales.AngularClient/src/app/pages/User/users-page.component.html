@@ -1,0 +1,253 @@
+<section class="page-grid">
+  <article class="panel stretch">
+
+    <header class="section-header">
+      <div>
+        <span class="section-tag">Administración</span>
+        <h2>Usuarios</h2>
+      </div>
+
+      <form [formGroup]="searchForm" class="search-row">
+
+        <!-- CAMPO -->
+        <select formControlName="field">
+          <option value="firstName">Nombre</option>
+          <option value="lastName">Apellido</option>
+          <option value="email">Correo</option>
+          <option value="role">Rol</option>
+          <option value="status">Estado</option>
+        </select>
+
+        <!-- VALOR -->
+        <input
+          type="text"
+          formControlName="value"
+          placeholder="Escriba el valor"
+        />
+
+      </form>
+    </header>
+
+    <!-- TABLA -->
+    <div class="table-shell" *ngIf="!loading; else loadingTpl">
+
+      <table>
+
+        <thead>
+          <tr>
+            <th>Nombre</th>
+            <th>Apellido</th>
+            <th>Correo</th>
+            <th>Rol</th>
+            <th>Estado</th>
+            <th>Acciones</th>
+          </tr>
+        </thead>
+
+        <tbody>
+          <tr *ngFor="let user of users">
+
+            <td>{{ user.firstName }}</td>
+            <td>{{ user.lastName }}</td>
+            <td>{{ user.email }}</td>
+            <td>{{ user.role }}</td>
+
+            <td>
+              <span [class.active]="user.emailConfirmed"
+                    [class.blocked]="!user.emailConfirmed">
+                {{ user.emailConfirmed ? 'Activo' : 'Bloqueado' }}
+              </span>
+            </td>
+
+            <td class="actions">
+              <button type="button" class="link" (click)="startEdit(user)">
+                Editar
+              </button>
+              <button type="button" class="link danger" (click)="remove(user)">
+                Eliminar
+              </button>
+            </td>
+
+          </tr>
+        </tbody>
+
+      </table>
+
+    </div>
+
+    <!-- PAGINACIÓN -->
+<!-- PAGINACIÓN -->
+<!-- PAGINACIÓN -->
+<div class="pagination" *ngIf="totalPages > 1">
+
+  <!-- ANTERIOR -->
+  <button
+    class="page-btn nav"
+    type="button"
+    (click)="loadUsers(pageNumber - 1)"
+    [disabled]="pageNumber === 1">
+    Anterior
+  </button>
+
+  <!-- PÁGINAS -->
+  <button
+    class="page-btn"
+    *ngFor="let page of pages"
+    type="button"
+    (click)="loadUsers(page)"
+    [class.active]="page === pageNumber">
+    {{ page }}
+  </button>
+
+  <!-- SIGUIENTE -->
+  <button
+    class="page-btn nav"
+    type="button"
+    (click)="loadUsers(pageNumber + 1)"
+    [disabled]="pageNumber === totalPages">
+    Siguiente
+  </button>
+
+</div>
+
+  </article>
+
+  <!-- FORMULARIO -->
+  <article class="panel">
+
+    <header class="section-header compact">
+      <div>
+        <span class="section-tag">{{ editing ? 'Edición' : 'Nuevo' }}</span>
+        <h2>{{ editing ? 'Editar usuario' : 'Crear usuario' }}</h2>
+      </div>
+    </header>
+
+    <form class="form-grid"
+          [formGroup]="form"
+          (ngSubmit)="submit()"
+          autocomplete="off">
+
+      <!-- NOMBRE -->
+      <label>
+        <span>Nombre</span>
+        <input type="text"
+               formControlName="firstName"
+               maxlength="20"
+               (keypress)="onlyLetters($event)"
+               (input)="blockSpaces($event, 'firstName')" />
+        <small class="field-error" *ngFor="let error of fieldErrors('firstName')">
+          {{ error }}
+        </small>
+      </label>
+
+      <!-- APELLIDO -->
+      <label>
+        <span>Apellido</span>
+        <input type="text"
+               formControlName="lastName"
+               maxlength="20"
+               (keypress)="onlyLetters($event)"
+               (input)="blockSpaces($event, 'lastName')" />
+        <small class="field-error" *ngFor="let error of fieldErrors('lastName')">
+          {{ error }}
+        </small>
+      </label>
+
+      <!-- EMAIL -->
+      <label>
+        <span>Correo</span>
+        <input type="email"
+               formControlName="email"
+               maxlength="256"
+               autocomplete="off"
+               (keydown)="blockEmailSpaces($event)"
+               (paste)="blockEmailPaste($event)"
+               [class.invalid]="isFieldInvalid('email')" />
+
+        <small class="field-error" *ngFor="let error of fieldErrors('email')">
+          {{ error }}
+        </small>
+      </label>
+
+      <!-- PASSWORD -->
+      <label>
+        <span>{{ editing ? 'Nueva contraseña' : 'Contraseña' }}</span>
+
+        <div class="input-with-icon">
+          <input [type]="showPassword ? 'text' : 'password'"
+                 formControlName="password"
+                 maxlength="20"
+                 autocomplete="new-password"
+                 (input)="blockSpaces($event, 'password')" />
+
+          <span class="eye-icon" (click)="togglePassword()">
+            {{ showPassword ? '👁' : '🙈' }}
+          </span>
+        </div>
+
+        <small class="field-error" *ngFor="let error of fieldErrors('password')">
+          {{ error }}
+        </small>
+      </label>
+
+      <!-- CONFIRM PASSWORD -->
+      <label>
+        <span>Confirmar contraseña</span>
+
+        <div class="input-with-icon">
+          <input [type]="showConfirmPassword ? 'text' : 'password'"
+                 formControlName="confirmPassword"
+                 maxlength="20"
+                 (input)="blockSpaces($event, 'confirmPassword')" />
+
+          <span class="eye-icon" (click)="toggleConfirmPassword()">
+            {{ showConfirmPassword ? '👁' : '🙈' }}
+          </span>
+        </div>
+
+        <small class="field-error"
+               *ngIf="form.get('confirmPassword')?.touched && !passwordsMatch()">
+          Las contraseñas no coinciden
+        </small>
+      </label>
+
+      <!-- ROL -->
+      <label>
+        <span>Rol</span>
+        <select formControlName="role">
+          <option *ngFor="let role of roleOptions" [value]="role">
+            {{ role }}
+          </option>
+        </select>
+      </label>
+
+      <!-- ESTADO -->
+      <label>
+        <span>Estado</span>
+        <select formControlName="status">
+          <option *ngFor="let s of statusOptions" [value]="s">
+            {{ s }}
+          </option>
+        </select>
+      </label>
+
+      <!-- ERRORES -->
+      <ul class="errors" *ngIf="errors.length > 0">
+        <li *ngFor="let error of errors">{{ error }}</li>
+      </ul>
+
+      <p class="info" *ngIf="infoMessage">{{ infoMessage }}</p>
+
+      <!-- SUBMIT -->
+      <button type="submit" [disabled]="submitting">
+        {{ submitting ? 'Guardando...' : editing ? 'Actualizar' : 'Crear' }}
+      </button>
+
+    </form>
+
+  </article>
+</section>
+
+<ng-template #loadingTpl>
+  <p class="empty-state">Cargando usuarios...</p>
+</ng-template>

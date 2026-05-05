@@ -1,96 +1,108 @@
-﻿
-
-namespace NorthWind.Sales.Backend.UseCases.CreateOrder;
+﻿namespace NorthWind.Sales.Backend.UseCases.CreateOrder;
 
 internal class CreateOrderProductValidator(
-IQueriesRepository repository) : IModelValidator<CreateOrderDto>
+    IQueriesRepository repository
+) : IModelValidator<CreateOrderDto>
 {
     readonly List<ValidationError> ErrorsField = [];
-    public IEnumerable<ValidationError> Errors =>
-    ErrorsField;
+
+    public IEnumerable<ValidationError> Errors => ErrorsField;
+
     public ValidationConstraint Constraint =>
-    ValidationConstraint.ValidateIfThereAreNoPreviousErrors;
+        ValidationConstraint.ValidateIfThereAreNoPreviousErrors;
+
     public async Task<bool> Validate(CreateOrderDto model)
     {
-        // Obtener los Ids de productos con las cantidades requeridas.
-        // Si hay productos repetidos, se suman las cantidades.
         IEnumerable<ProductUnitsInStock> RequiredQuantities =
-        model.OrderDetails
-        .GroupBy(d => d.ProductId)
-        .Select(d => new ProductUnitsInStock(
-        d.Key, (short)d.Sum(d => d.Quantity)));
+            model.OrderDetails
+            .GroupBy(d => d.ProductId)
+            .Select(d => new ProductUnitsInStock(
+                d.Key,
+                (short)d.Sum(x => x.Quantity)));
+
         IEnumerable<int> ProductIds =
-        RequiredQuantities.Select(d => d.ProductId);
-        // Obtener las existencias en almacén.
+            RequiredQuantities.Select(d => d.ProductId);
+
         IEnumerable<ProductUnitsInStock> InStockQuantities =
-        await repository.GetProductsUnitsInStock(ProductIds);
-        // Realizar una operación Lef Join (Uno a muchos) para obtener una
-        // colección de elementos:
-        // {int ProductId, short Required, short? InStock}.
-        // Cada elemento de la colección hará referencia al Id del producto
-        // solicitado, la cantidad solicitada y la cantidad disponible
-        // en almacén. Si el producto no existe en almacén, la propiedad
-        // InStock tendrá null.
-        var RequiredVsInStock = RequiredQuantities
-        .GroupJoin(InStockQuantities,
-        required => required.ProductId, inStock => inStock.ProductId,
-        (oneRequired, manyInStock) => new { oneRequired, manyInStock })
-        .SelectMany(groupResult =>
-        groupResult.manyInStock.DefaultIfEmpty(), // null si no existe el Id
-        (groupResult, singleInStock) =>
-        new
-        {
-            groupResult.oneRequired.ProductId,
-            Required = groupResult.oneRequired.UnitsInStock,
-            InStock = singleInStock?.UnitsInStock
-        });
-        // Verificar que cada producto exista y que la cantidad
-        // en existencia sea mayor o igual a la cantidad requerida.
+            await repository.GetProductsUnitsInStock(ProductIds);
+
+        var RequiredVsInStock =
+            RequiredQuantities
+            .GroupJoin(
+                InStockQuantities,
+                required => required.ProductId,
+                inStock => inStock.ProductId,
+                (oneRequired, manyInStock) => new { oneRequired, manyInStock }
+            )
+            .SelectMany(
+                groupResult => groupResult.manyInStock.DefaultIfEmpty(),
+                (groupResult, singleInStock) => new
+                {
+                    groupResult.oneRequired.ProductId,
+                    Required = groupResult.oneRequired.UnitsInStock,
+                    InStock = singleInStock?.UnitsInStock
+                });
+
         foreach (var Item in RequiredVsInStock)
         {
+            // ❌ PRODUCTO NO EXISTE
             if (!Item.InStock.HasValue)
             {
-                // Obtener el nombre de la propiedad en el formato:
-                // OrderDetails[x].ProductId
                 string PropertyName =
-                GetPropertyNameWithIndex(model, Item.ProductId,
-                nameof(CreateOrderDetailDto.ProductId));
+                    GetPropertyNameWithIndex(model, Item.ProductId,
+                    nameof(CreateOrderDetailDto.ProductId));
+
+                var product = await repository.GetProduct(Item.ProductId);
+                string productName = product?.Name ?? $"ID {Item.ProductId}";
+
                 ErrorsField.Add(new ValidationError(PropertyName,
-                string.Format(
-                CreateOrderMessages.ProductIdNotFoundErrorTemplate,
-                Item.ProductId)));
+                    string.Format(
+                        CreateOrderMessages.ProductIdNotFoundErrorTemplate,
+                        productName
+                    )));
             }
             else
             {
+                // ❌ STOCK INSUFICIENTE
                 if (Item.InStock < Item.Required)
                 {
-                    // Obtener el nombre de la propiedad en el formato:
-                    // OrderDetails[x].Quantity
                     string PropertyName =
-                    GetPropertyNameWithIndex(model, Item.ProductId,
-                    nameof(CreateOrderDetailDto.Quantity));
+                        GetPropertyNameWithIndex(model, Item.ProductId,
+                        nameof(CreateOrderDetailDto.Quantity));
+
+                    var product = await repository.GetProduct(Item.ProductId);
+                    string productName = product?.Name ?? $"ID {Item.ProductId}";
+
                     ErrorsField.Add(new ValidationError(PropertyName,
-                    string.Format(CreateOrderMessages
-                    .UnitsInStockLessThanQuantityErrorTemplate,
-                    Item.Required, Item.InStock, Item.ProductId)));
+                        string.Format(
+                            CreateOrderMessages.UnitsInStockLessThanQuantityErrorTemplate,
+                            Item.Required,
+                            Item.InStock,
+                            productName
+                        )));
                 }
             }
         }
+
         return !ErrorsField.Any();
     }
-    string GetPropertyNameWithIndex(CreateOrderDto model,
-    int productId, string propertyName)
+
+    string GetPropertyNameWithIndex(
+        CreateOrderDto model,
+        int productId,
+        string propertyName)
     {
-        // Localizar el elemento con error de validación.
         var OrderDetail = model.OrderDetails
-        .First(i => i.ProductId == productId);
-        // Obtener su índice.
-        var OrderDetaiIndex = model.OrderDetails.ToList()
-        .IndexOf(OrderDetail);
-        // Devolver el nombre de la propiedad incluyendo su índice.
-        return string.Format("{0}[{1}].{2}",
-        nameof(model.OrderDetails),
-        OrderDetaiIndex,
-        propertyName);
+            .First(i => i.ProductId == productId);
+
+        var OrderDetailIndex = model.OrderDetails.ToList()
+            .IndexOf(OrderDetail);
+
+        return string.Format(
+            "{0}[{1}].{2}",
+            nameof(model.OrderDetails),
+            OrderDetailIndex,
+            propertyName
+        );
     }
 }

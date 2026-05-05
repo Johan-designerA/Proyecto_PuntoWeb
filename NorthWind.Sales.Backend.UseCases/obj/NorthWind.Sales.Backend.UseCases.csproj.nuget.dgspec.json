@@ -1,23 +1,23 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Sales.Backend.UseCases\\NorthWind.Sales.Backend.UseCases.csproj": {}
+    "C:\\MOVILES\\APLICACIONES_MOVILES\\JohanAngular\\NorthWindAngular\\NorthWind.Sales.Backend.UseCases\\NorthWind.Sales.Backend.UseCases.csproj": {}
   },
   "projects": {
-    "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.DomainLogs.Entities\\NorthWind.DomainLogs.Entities.csproj": {
+    "C:\\MOVILES\\APLICACIONES_MOVILES\\JohanAngular\\NorthWindAngular\\NorthWind.DomainLogs.Entities\\NorthWind.DomainLogs.Entities.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.DomainLogs.Entities\\NorthWind.DomainLogs.Entities.csproj",
+        "projectUniqueName": "C:\\MOVILES\\APLICACIONES_MOVILES\\JohanAngular\\NorthWindAngular\\NorthWind.DomainLogs.Entities\\NorthWind.DomainLogs.Entities.csproj",
         "projectName": "NorthWind.DomainLogs.Entities",
-        "projectPath": "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.DomainLogs.Entities\\NorthWind.DomainLogs.Entities.csproj",
-        "packagesPath": "C:\\Users\\user\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.DomainLogs.Entities\\obj\\",
+        "projectPath": "C:\\MOVILES\\APLICACIONES_MOVILES\\JohanAngular\\NorthWindAngular\\NorthWind.DomainLogs.Entities\\NorthWind.DomainLogs.Entities.csproj",
+        "packagesPath": "C:\\Users\\Johan\\.nuget\\packages\\",
+        "outputPath": "C:\\MOVILES\\APLICACIONES_MOVILES\\JohanAngular\\NorthWindAngular\\NorthWind.DomainLogs.Entities\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
-          "C:\\Users\\user\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\Johan\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
@@ -25,16 +25,18 @@
           "net8.0"
         ],
         "sources": {
-          "C:\\NorthWind.Packages": {},
+          "C:\\MOVILES\\APLICACIONES_MOVILES\\JohanAngular\\NorthWind.Packages": {},
           "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {
           "net8.0": {
+            "framework": "net8.0",
             "targetAlias": "net8.0",
             "projectReferences": {
-              "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Entities\\NorthWind.Entities.csproj": {
-                "projectPath": "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Entities\\NorthWind.Entities.csproj"
+              "C:\\MOVILES\\APLICACIONES_MOVILES\\JohanAngular\\NorthWindAngular\\NorthWind.Entities\\NorthWind.Entities.csproj": {
+                "projectPath": "C:\\MOVILES\\APLICACIONES_MOVILES\\JohanAngular\\NorthWindAngular\\NorthWind.Entities\\NorthWind.Entities.csproj"
               }
             }
           }
@@ -49,10 +51,11 @@
           "auditLevel": "low",
           "auditMode": "direct"
         },
-        "SdkAnalysisLevel": "10.0.100"
+        "SdkAnalysisLevel": "10.0.200"
       },
       "frameworks": {
         "net8.0": {
+          "framework": "net8.0",
           "targetAlias": "net8.0",
           "dependencies": {
             "Microsoft.Extensions.DependencyInjection.Abstractions": {
@@ -76,24 +79,24 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.101/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.202/PortableRuntimeIdentifierGraph.json"
         }
       }
     },
-    "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Entities\\NorthWind.Entities.csproj": {
+    "C:\\MOVILES\\APLICACIONES_MOVILES\\JohanAngular\\NorthWindAngular\\NorthWind.Entities\\NorthWind.Entities.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Entities\\NorthWind.Entities.csproj",
+        "projectUniqueName": "C:\\MOVILES\\APLICACIONES_MOVILES\\JohanAngular\\NorthWindAngular\\NorthWind.Entities\\NorthWind.Entities.csproj",
         "projectName": "NorthWind.Entities",
-        "projectPath": "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Entities\\NorthWind.Entities.csproj",
-        "packagesPath": "C:\\Users\\user\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Entities\\obj\\",
+        "projectPath": "C:\\MOVILES\\APLICACIONES_MOVILES\\JohanAngular\\NorthWindAngular\\NorthWind.Entities\\NorthWind.Entities.csproj",
+        "packagesPath": "C:\\Users\\Johan\\.nuget\\packages\\",
+        "outputPath": "C:\\MOVILES\\APLICACIONES_MOVILES\\JohanAngular\\NorthWindAngular\\NorthWind.Entities\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
-          "C:\\Users\\user\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\Johan\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
@@ -101,12 +104,14 @@
           "net8.0"
         ],
         "sources": {
-          "C:\\NorthWind.Packages": {},
+          "C:\\MOVILES\\APLICACIONES_MOVILES\\JohanAngular\\NorthWind.Packages": {},
           "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {
           "net8.0": {
+            "framework": "net8.0",
             "targetAlias": "net8.0",
             "projectReferences": {}
           }
@@ -121,10 +126,11 @@
           "auditLevel": "low",
           "auditMode": "direct"
         },
-        "SdkAnalysisLevel": "10.0.100"
+        "SdkAnalysisLevel": "10.0.200"
       },
       "frameworks": {
         "net8.0": {
+          "framework": "net8.0",
           "targetAlias": "net8.0",
           "imports": [
             "net461",
@@ -142,24 +148,24 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.101/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.202/PortableRuntimeIdentifierGraph.json"
         }
       }
     },
-    "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Events.Entities\\NorthWind.Events.Entities.csproj": {
+    "C:\\MOVILES\\APLICACIONES_MOVILES\\JohanAngular\\NorthWindAngular\\NorthWind.Events.Entities\\NorthWind.Events.Entities.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Events.Entities\\NorthWind.Events.Entities.csproj",
+        "projectUniqueName": "C:\\MOVILES\\APLICACIONES_MOVILES\\JohanAngular\\NorthWindAngular\\NorthWind.Events.Entities\\NorthWind.Events.Entities.csproj",
         "projectName": "NorthWind.Events.Entities",
-        "projectPath": "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Events.Entities\\NorthWind.Events.Entities.csproj",
-        "packagesPath": "C:\\Users\\user\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Events.Entities\\obj\\",
+        "projectPath": "C:\\MOVILES\\APLICACIONES_MOVILES\\JohanAngular\\NorthWindAngular\\NorthWind.Events.Entities\\NorthWind.Events.Entities.csproj",
+        "packagesPath": "C:\\Users\\Johan\\.nuget\\packages\\",
+        "outputPath": "C:\\MOVILES\\APLICACIONES_MOVILES\\JohanAngular\\NorthWindAngular\\NorthWind.Events.Entities\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
-          "C:\\Users\\user\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\Johan\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
@@ -167,12 +173,14 @@
           "net8.0"
         ],
         "sources": {
-          "C:\\NorthWind.Packages": {},
+          "C:\\MOVILES\\APLICACIONES_MOVILES\\JohanAngular\\NorthWind.Packages": {},
           "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {
           "net8.0": {
+            "framework": "net8.0",
             "targetAlias": "net8.0",
             "projectReferences": {}
           }
@@ -187,10 +195,11 @@
           "auditLevel": "low",
           "auditMode": "direct"
         },
-        "SdkAnalysisLevel": "10.0.100"
+        "SdkAnalysisLevel": "10.0.200"
       },
       "frameworks": {
         "net8.0": {
+          "framework": "net8.0",
           "targetAlias": "net8.0",
           "dependencies": {
             "Microsoft.Extensions.DependencyInjection.Abstractions": {
@@ -214,24 +223,24 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.101/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.202/PortableRuntimeIdentifierGraph.json"
         }
       }
     },
-    "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Exceptions.Entities\\NorthWind.Exceptions.Entities.csproj": {
+    "C:\\MOVILES\\APLICACIONES_MOVILES\\JohanAngular\\NorthWindAngular\\NorthWind.Exceptions.Entities\\NorthWind.Exceptions.Entities.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Exceptions.Entities\\NorthWind.Exceptions.Entities.csproj",
+        "projectUniqueName": "C:\\MOVILES\\APLICACIONES_MOVILES\\JohanAngular\\NorthWindAngular\\NorthWind.Exceptions.Entities\\NorthWind.Exceptions.Entities.csproj",
         "projectName": "NorthWind.Exceptions.Entities",
-        "projectPath": "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Exceptions.Entities\\NorthWind.Exceptions.Entities.csproj",
-        "packagesPath": "C:\\Users\\user\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Exceptions.Entities\\obj\\",
+        "projectPath": "C:\\MOVILES\\APLICACIONES_MOVILES\\JohanAngular\\NorthWindAngular\\NorthWind.Exceptions.Entities\\NorthWind.Exceptions.Entities.csproj",
+        "packagesPath": "C:\\Users\\Johan\\.nuget\\packages\\",
+        "outputPath": "C:\\MOVILES\\APLICACIONES_MOVILES\\JohanAngular\\NorthWindAngular\\NorthWind.Exceptions.Entities\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
-          "C:\\Users\\user\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\Johan\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
@@ -239,16 +248,18 @@
           "net8.0"
         ],
         "sources": {
-          "C:\\NorthWind.Packages": {},
+          "C:\\MOVILES\\APLICACIONES_MOVILES\\JohanAngular\\NorthWind.Packages": {},
           "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {
           "net8.0": {
+            "framework": "net8.0",
             "targetAlias": "net8.0",
             "projectReferences": {
-              "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Sales.Validators.Entities\\NorthWind.Sales.Validators.Entities.csproj": {
-                "projectPath": "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Sales.Validators.Entities\\NorthWind.Sales.Validators.Entities.csproj"
+              "C:\\MOVILES\\APLICACIONES_MOVILES\\JohanAngular\\NorthWindAngular\\NorthWind.Sales.Validators.Entities\\NorthWind.Sales.Validators.Entities.csproj": {
+                "projectPath": "C:\\MOVILES\\APLICACIONES_MOVILES\\JohanAngular\\NorthWindAngular\\NorthWind.Sales.Validators.Entities\\NorthWind.Sales.Validators.Entities.csproj"
               }
             }
           }
@@ -263,10 +274,11 @@
           "auditLevel": "low",
           "auditMode": "direct"
         },
-        "SdkAnalysisLevel": "10.0.100"
+        "SdkAnalysisLevel": "10.0.200"
       },
       "frameworks": {
         "net8.0": {
+          "framework": "net8.0",
           "targetAlias": "net8.0",
           "imports": [
             "net461",
@@ -287,24 +299,24 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.101/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.202/PortableRuntimeIdentifierGraph.json"
         }
       }
     },
-    "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Sales.Backend.BusinessObjects\\NorthWind.Sales.Backend.BusinessObjects.csproj": {
+    "C:\\MOVILES\\APLICACIONES_MOVILES\\JohanAngular\\NorthWindAngular\\NorthWind.Sales.Backend.BusinessObjects\\NorthWind.Sales.Backend.BusinessObjects.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Sales.Backend.BusinessObjects\\NorthWind.Sales.Backend.BusinessObjects.csproj",
+        "projectUniqueName": "C:\\MOVILES\\APLICACIONES_MOVILES\\JohanAngular\\NorthWindAngular\\NorthWind.Sales.Backend.BusinessObjects\\NorthWind.Sales.Backend.BusinessObjects.csproj",
         "projectName": "NorthWind.Sales.Backend.BusinessObjects",
-        "projectPath": "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Sales.Backend.BusinessObjects\\NorthWind.Sales.Backend.BusinessObjects.csproj",
-        "packagesPath": "C:\\Users\\user\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Sales.Backend.BusinessObjects\\obj\\",
+        "projectPath": "C:\\MOVILES\\APLICACIONES_MOVILES\\JohanAngular\\NorthWindAngular\\NorthWind.Sales.Backend.BusinessObjects\\NorthWind.Sales.Backend.BusinessObjects.csproj",
+        "packagesPath": "C:\\Users\\Johan\\.nuget\\packages\\",
+        "outputPath": "C:\\MOVILES\\APLICACIONES_MOVILES\\JohanAngular\\NorthWindAngular\\NorthWind.Sales.Backend.BusinessObjects\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
-          "C:\\Users\\user\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\Johan\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
@@ -312,34 +324,36 @@
           "net8.0"
         ],
         "sources": {
-          "C:\\NorthWind.Packages": {},
+          "C:\\MOVILES\\APLICACIONES_MOVILES\\JohanAngular\\NorthWind.Packages": {},
           "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {
           "net8.0": {
+            "framework": "net8.0",
             "targetAlias": "net8.0",
             "projectReferences": {
-              "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.DomainLogs.Entities\\NorthWind.DomainLogs.Entities.csproj": {
-                "projectPath": "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.DomainLogs.Entities\\NorthWind.DomainLogs.Entities.csproj"
+              "C:\\MOVILES\\APLICACIONES_MOVILES\\JohanAngular\\NorthWindAngular\\NorthWind.DomainLogs.Entities\\NorthWind.DomainLogs.Entities.csproj": {
+                "projectPath": "C:\\MOVILES\\APLICACIONES_MOVILES\\JohanAngular\\NorthWindAngular\\NorthWind.DomainLogs.Entities\\NorthWind.DomainLogs.Entities.csproj"
               },
-              "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Entities\\NorthWind.Entities.csproj": {
-                "projectPath": "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Entities\\NorthWind.Entities.csproj"
+              "C:\\MOVILES\\APLICACIONES_MOVILES\\JohanAngular\\NorthWindAngular\\NorthWind.Entities\\NorthWind.Entities.csproj": {
+                "projectPath": "C:\\MOVILES\\APLICACIONES_MOVILES\\JohanAngular\\NorthWindAngular\\NorthWind.Entities\\NorthWind.Entities.csproj"
               },
-              "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Events.Entities\\NorthWind.Events.Entities.csproj": {
-                "projectPath": "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Events.Entities\\NorthWind.Events.Entities.csproj"
+              "C:\\MOVILES\\APLICACIONES_MOVILES\\JohanAngular\\NorthWindAngular\\NorthWind.Events.Entities\\NorthWind.Events.Entities.csproj": {
+                "projectPath": "C:\\MOVILES\\APLICACIONES_MOVILES\\JohanAngular\\NorthWindAngular\\NorthWind.Events.Entities\\NorthWind.Events.Entities.csproj"
               },
-              "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Exceptions.Entities\\NorthWind.Exceptions.Entities.csproj": {
-                "projectPath": "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Exceptions.Entities\\NorthWind.Exceptions.Entities.csproj"
+              "C:\\MOVILES\\APLICACIONES_MOVILES\\JohanAngular\\NorthWindAngular\\NorthWind.Exceptions.Entities\\NorthWind.Exceptions.Entities.csproj": {
+                "projectPath": "C:\\MOVILES\\APLICACIONES_MOVILES\\JohanAngular\\NorthWindAngular\\NorthWind.Exceptions.Entities\\NorthWind.Exceptions.Entities.csproj"
               },
-              "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Sales.Entities\\NorthWind.Sales.Entities.csproj": {
-                "projectPath": "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Sales.Entities\\NorthWind.Sales.Entities.csproj"
+              "C:\\MOVILES\\APLICACIONES_MOVILES\\JohanAngular\\NorthWindAngular\\NorthWind.Sales.Entities\\NorthWind.Sales.Entities.csproj": {
+                "projectPath": "C:\\MOVILES\\APLICACIONES_MOVILES\\JohanAngular\\NorthWindAngular\\NorthWind.Sales.Entities\\NorthWind.Sales.Entities.csproj"
               },
-              "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Transactions.Entities\\NorthWind.Transactions.Entities.csproj": {
-                "projectPath": "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Transactions.Entities\\NorthWind.Transactions.Entities.csproj"
+              "C:\\MOVILES\\APLICACIONES_MOVILES\\JohanAngular\\NorthWindAngular\\NorthWind.Transactions.Entities\\NorthWind.Transactions.Entities.csproj": {
+                "projectPath": "C:\\MOVILES\\APLICACIONES_MOVILES\\JohanAngular\\NorthWindAngular\\NorthWind.Transactions.Entities\\NorthWind.Transactions.Entities.csproj"
               },
-              "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Validation.Entities\\NorthWind.Validation.Entities.csproj": {
-                "projectPath": "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Validation.Entities\\NorthWind.Validation.Entities.csproj"
+              "C:\\MOVILES\\APLICACIONES_MOVILES\\JohanAngular\\NorthWindAngular\\NorthWind.Validation.Entities\\NorthWind.Validation.Entities.csproj": {
+                "projectPath": "C:\\MOVILES\\APLICACIONES_MOVILES\\JohanAngular\\NorthWindAngular\\NorthWind.Validation.Entities\\NorthWind.Validation.Entities.csproj"
               }
             }
           }
@@ -354,10 +368,11 @@
           "auditLevel": "low",
           "auditMode": "direct"
         },
-        "SdkAnalysisLevel": "10.0.100"
+        "SdkAnalysisLevel": "10.0.200"
       },
       "frameworks": {
         "net8.0": {
+          "framework": "net8.0",
           "targetAlias": "net8.0",
           "imports": [
             "net461",
@@ -375,24 +390,24 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.101/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.202/PortableRuntimeIdentifierGraph.json"
         }
       }
     },
-    "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Sales.Backend.UseCases\\NorthWind.Sales.Backend.UseCases.csproj": {
+    "C:\\MOVILES\\APLICACIONES_MOVILES\\JohanAngular\\NorthWindAngular\\NorthWind.Sales.Backend.UseCases\\NorthWind.Sales.Backend.UseCases.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Sales.Backend.UseCases\\NorthWind.Sales.Backend.UseCases.csproj",
+        "projectUniqueName": "C:\\MOVILES\\APLICACIONES_MOVILES\\JohanAngular\\NorthWindAngular\\NorthWind.Sales.Backend.UseCases\\NorthWind.Sales.Backend.UseCases.csproj",
         "projectName": "NorthWind.Sales.Backend.UseCases",
-        "projectPath": "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Sales.Backend.UseCases\\NorthWind.Sales.Backend.UseCases.csproj",
-        "packagesPath": "C:\\Users\\user\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Sales.Backend.UseCases\\obj\\",
+        "projectPath": "C:\\MOVILES\\APLICACIONES_MOVILES\\JohanAngular\\NorthWindAngular\\NorthWind.Sales.Backend.UseCases\\NorthWind.Sales.Backend.UseCases.csproj",
+        "packagesPath": "C:\\Users\\Johan\\.nuget\\packages\\",
+        "outputPath": "C:\\MOVILES\\APLICACIONES_MOVILES\\JohanAngular\\NorthWindAngular\\NorthWind.Sales.Backend.UseCases\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
-          "C:\\Users\\user\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\Johan\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
@@ -400,16 +415,18 @@
           "net8.0"
         ],
         "sources": {
-          "C:\\NorthWind.Packages": {},
+          "C:\\MOVILES\\APLICACIONES_MOVILES\\JohanAngular\\NorthWind.Packages": {},
           "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {
           "net8.0": {
+            "framework": "net8.0",
             "targetAlias": "net8.0",
             "projectReferences": {
-              "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Sales.Backend.BusinessObjects\\NorthWind.Sales.Backend.BusinessObjects.csproj": {
-                "projectPath": "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Sales.Backend.BusinessObjects\\NorthWind.Sales.Backend.BusinessObjects.csproj"
+              "C:\\MOVILES\\APLICACIONES_MOVILES\\JohanAngular\\NorthWindAngular\\NorthWind.Sales.Backend.BusinessObjects\\NorthWind.Sales.Backend.BusinessObjects.csproj": {
+                "projectPath": "C:\\MOVILES\\APLICACIONES_MOVILES\\JohanAngular\\NorthWindAngular\\NorthWind.Sales.Backend.BusinessObjects\\NorthWind.Sales.Backend.BusinessObjects.csproj"
               }
             }
           }
@@ -424,10 +441,11 @@
           "auditLevel": "low",
           "auditMode": "direct"
         },
-        "SdkAnalysisLevel": "10.0.100"
+        "SdkAnalysisLevel": "10.0.200"
       },
       "frameworks": {
         "net8.0": {
+          "framework": "net8.0",
           "targetAlias": "net8.0",
           "dependencies": {
             "Microsoft.Extensions.DependencyInjection.Abstractions": {
@@ -451,24 +469,24 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.101/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.202/PortableRuntimeIdentifierGraph.json"
         }
       }
     },
-    "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Sales.Entities\\NorthWind.Sales.Entities.csproj": {
+    "C:\\MOVILES\\APLICACIONES_MOVILES\\JohanAngular\\NorthWindAngular\\NorthWind.Sales.Entities\\NorthWind.Sales.Entities.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Sales.Entities\\NorthWind.Sales.Entities.csproj",
+        "projectUniqueName": "C:\\MOVILES\\APLICACIONES_MOVILES\\JohanAngular\\NorthWindAngular\\NorthWind.Sales.Entities\\NorthWind.Sales.Entities.csproj",
         "projectName": "NorthWind.Sales.Entities",
-        "projectPath": "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Sales.Entities\\NorthWind.Sales.Entities.csproj",
-        "packagesPath": "C:\\Users\\user\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Sales.Entities\\obj\\",
+        "projectPath": "C:\\MOVILES\\APLICACIONES_MOVILES\\JohanAngular\\NorthWindAngular\\NorthWind.Sales.Entities\\NorthWind.Sales.Entities.csproj",
+        "packagesPath": "C:\\Users\\Johan\\.nuget\\packages\\",
+        "outputPath": "C:\\MOVILES\\APLICACIONES_MOVILES\\JohanAngular\\NorthWindAngular\\NorthWind.Sales.Entities\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
-          "C:\\Users\\user\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\Johan\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
@@ -476,12 +494,14 @@
           "net8.0"
         ],
         "sources": {
-          "C:\\NorthWind.Packages": {},
+          "C:\\MOVILES\\APLICACIONES_MOVILES\\JohanAngular\\NorthWind.Packages": {},
           "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {
           "net8.0": {
+            "framework": "net8.0",
             "targetAlias": "net8.0",
             "projectReferences": {}
           }
@@ -496,10 +516,11 @@
           "auditLevel": "low",
           "auditMode": "direct"
         },
-        "SdkAnalysisLevel": "10.0.100"
+        "SdkAnalysisLevel": "10.0.200"
       },
       "frameworks": {
         "net8.0": {
+          "framework": "net8.0",
           "targetAlias": "net8.0",
           "imports": [
             "net461",
@@ -517,24 +538,24 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.101/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.202/PortableRuntimeIdentifierGraph.json"
         }
       }
     },
-    "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Sales.Validators.Entities\\NorthWind.Sales.Validators.Entities.csproj": {
+    "C:\\MOVILES\\APLICACIONES_MOVILES\\JohanAngular\\NorthWindAngular\\NorthWind.Sales.Validators.Entities\\NorthWind.Sales.Validators.Entities.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Sales.Validators.Entities\\NorthWind.Sales.Validators.Entities.csproj",
+        "projectUniqueName": "C:\\MOVILES\\APLICACIONES_MOVILES\\JohanAngular\\NorthWindAngular\\NorthWind.Sales.Validators.Entities\\NorthWind.Sales.Validators.Entities.csproj",
         "projectName": "NorthWind.Sales.Validators.Entities",
-        "projectPath": "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Sales.Validators.Entities\\NorthWind.Sales.Validators.Entities.csproj",
-        "packagesPath": "C:\\Users\\user\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Sales.Validators.Entities\\obj\\",
+        "projectPath": "C:\\MOVILES\\APLICACIONES_MOVILES\\JohanAngular\\NorthWindAngular\\NorthWind.Sales.Validators.Entities\\NorthWind.Sales.Validators.Entities.csproj",
+        "packagesPath": "C:\\Users\\Johan\\.nuget\\packages\\",
+        "outputPath": "C:\\MOVILES\\APLICACIONES_MOVILES\\JohanAngular\\NorthWindAngular\\NorthWind.Sales.Validators.Entities\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
-          "C:\\Users\\user\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\Johan\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
@@ -542,19 +563,21 @@
           "net8.0"
         ],
         "sources": {
-          "C:\\NorthWind.Packages": {},
+          "C:\\MOVILES\\APLICACIONES_MOVILES\\JohanAngular\\NorthWind.Packages": {},
           "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {
           "net8.0": {
+            "framework": "net8.0",
             "targetAlias": "net8.0",
             "projectReferences": {
-              "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Sales.Entities\\NorthWind.Sales.Entities.csproj": {
-                "projectPath": "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Sales.Entities\\NorthWind.Sales.Entities.csproj"
+              "C:\\MOVILES\\APLICACIONES_MOVILES\\JohanAngular\\NorthWindAngular\\NorthWind.Sales.Entities\\NorthWind.Sales.Entities.csproj": {
+                "projectPath": "C:\\MOVILES\\APLICACIONES_MOVILES\\JohanAngular\\NorthWindAngular\\NorthWind.Sales.Entities\\NorthWind.Sales.Entities.csproj"
               },
-              "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Validation.Entities\\NorthWind.Validation.Entities.csproj": {
-                "projectPath": "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Validation.Entities\\NorthWind.Validation.Entities.csproj"
+              "C:\\MOVILES\\APLICACIONES_MOVILES\\JohanAngular\\NorthWindAngular\\NorthWind.Validation.Entities\\NorthWind.Validation.Entities.csproj": {
+                "projectPath": "C:\\MOVILES\\APLICACIONES_MOVILES\\JohanAngular\\NorthWindAngular\\NorthWind.Validation.Entities\\NorthWind.Validation.Entities.csproj"
               }
             }
           }
@@ -569,10 +592,11 @@
           "auditLevel": "low",
           "auditMode": "direct"
         },
-        "SdkAnalysisLevel": "10.0.100"
+        "SdkAnalysisLevel": "10.0.200"
       },
       "frameworks": {
         "net8.0": {
+          "framework": "net8.0",
           "targetAlias": "net8.0",
           "imports": [
             "net461",
@@ -590,24 +614,24 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.101/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.202/PortableRuntimeIdentifierGraph.json"
         }
       }
     },
-    "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Transactions.Entities\\NorthWind.Transactions.Entities.csproj": {
+    "C:\\MOVILES\\APLICACIONES_MOVILES\\JohanAngular\\NorthWindAngular\\NorthWind.Transactions.Entities\\NorthWind.Transactions.Entities.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Transactions.Entities\\NorthWind.Transactions.Entities.csproj",
+        "projectUniqueName": "C:\\MOVILES\\APLICACIONES_MOVILES\\JohanAngular\\NorthWindAngular\\NorthWind.Transactions.Entities\\NorthWind.Transactions.Entities.csproj",
         "projectName": "NorthWind.Transactions.Entities",
-        "projectPath": "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Transactions.Entities\\NorthWind.Transactions.Entities.csproj",
-        "packagesPath": "C:\\Users\\user\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Transactions.Entities\\obj\\",
+        "projectPath": "C:\\MOVILES\\APLICACIONES_MOVILES\\JohanAngular\\NorthWindAngular\\NorthWind.Transactions.Entities\\NorthWind.Transactions.Entities.csproj",
+        "packagesPath": "C:\\Users\\Johan\\.nuget\\packages\\",
+        "outputPath": "C:\\MOVILES\\APLICACIONES_MOVILES\\JohanAngular\\NorthWindAngular\\NorthWind.Transactions.Entities\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
-          "C:\\Users\\user\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\Johan\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
@@ -615,12 +639,14 @@
           "net8.0"
         ],
         "sources": {
-          "C:\\NorthWind.Packages": {},
+          "C:\\MOVILES\\APLICACIONES_MOVILES\\JohanAngular\\NorthWind.Packages": {},
           "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {
           "net8.0": {
+            "framework": "net8.0",
             "targetAlias": "net8.0",
             "projectReferences": {}
           }
@@ -635,10 +661,11 @@
           "auditLevel": "low",
           "auditMode": "direct"
         },
-        "SdkAnalysisLevel": "10.0.100"
+        "SdkAnalysisLevel": "10.0.200"
       },
       "frameworks": {
         "net8.0": {
+          "framework": "net8.0",
           "targetAlias": "net8.0",
           "dependencies": {
             "Microsoft.Extensions.DependencyInjection.Abstractions": {
@@ -662,24 +689,24 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.101/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.202/PortableRuntimeIdentifierGraph.json"
         }
       }
     },
-    "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Validation.Entities\\NorthWind.Validation.Entities.csproj": {
+    "C:\\MOVILES\\APLICACIONES_MOVILES\\JohanAngular\\NorthWindAngular\\NorthWind.Validation.Entities\\NorthWind.Validation.Entities.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Validation.Entities\\NorthWind.Validation.Entities.csproj",
+        "projectUniqueName": "C:\\MOVILES\\APLICACIONES_MOVILES\\JohanAngular\\NorthWindAngular\\NorthWind.Validation.Entities\\NorthWind.Validation.Entities.csproj",
         "projectName": "NorthWind.Validation.Entities",
-        "projectPath": "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Validation.Entities\\NorthWind.Validation.Entities.csproj",
-        "packagesPath": "C:\\Users\\user\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Validation.Entities\\obj\\",
+        "projectPath": "C:\\MOVILES\\APLICACIONES_MOVILES\\JohanAngular\\NorthWindAngular\\NorthWind.Validation.Entities\\NorthWind.Validation.Entities.csproj",
+        "packagesPath": "C:\\Users\\Johan\\.nuget\\packages\\",
+        "outputPath": "C:\\MOVILES\\APLICACIONES_MOVILES\\JohanAngular\\NorthWindAngular\\NorthWind.Validation.Entities\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
-          "C:\\Users\\user\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\Johan\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
@@ -687,12 +714,14 @@
           "net8.0"
         ],
         "sources": {
-          "C:\\NorthWind.Packages": {},
+          "C:\\MOVILES\\APLICACIONES_MOVILES\\JohanAngular\\NorthWind.Packages": {},
           "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {
           "net8.0": {
+            "framework": "net8.0",
             "targetAlias": "net8.0",
             "projectReferences": {}
           }
@@ -707,10 +736,11 @@
           "auditLevel": "low",
           "auditMode": "direct"
         },
-        "SdkAnalysisLevel": "10.0.100"
+        "SdkAnalysisLevel": "10.0.200"
       },
       "frameworks": {
         "net8.0": {
+          "framework": "net8.0",
           "targetAlias": "net8.0",
           "dependencies": {
             "Microsoft.Extensions.DependencyInjection.Abstractions": {
@@ -734,7 +764,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.101/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.202/PortableRuntimeIdentifierGraph.json"
         }
       }
     }

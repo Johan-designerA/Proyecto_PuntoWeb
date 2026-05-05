@@ -1,0 +1,17 @@
+<div class="pagination" *ngIf="totalPages > 1">
+  <span class="summary">{{ totalCount }} registros</span>
+
+  <div class="actions">
+    <button type="button" (click)="goToPage(pageNumber - 1)">Anterior</button>
+
+    <button
+      type="button"
+      *ngFor="let page of pages"
+      [class.active]="page === pageNumber"
+      (click)="goToPage(page)">
+      {{ page }}
+    </button>
+
+    <button type="button" (click)="goToPage(pageNumber + 1)">Siguiente</button>
+  </div>
+</div>

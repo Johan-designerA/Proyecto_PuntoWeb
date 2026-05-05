@@ -10,7 +10,7 @@ IDesignTimeDbContextFactory<NorthWindDomainLogsContext>
         Microsoft.Extensions.Options.Options.Create(
         new DBOptions
         {
-            DomainLogsConnectionString = "Server=localhost\\SQLEXPRESS;Database=NorthWindLogsDB;Trusted_Connection=True;TrustServerCertificate=True;"
+            DomainLogsConnectionString = "Server=(localdb)\\MSSQLLocalDB;Database=NorthWindLogsDB;Trusted_Connection=True;TrustServerCertificate=True;"
         });
         return new NorthWindDomainLogsContext(DbOptions);
     }

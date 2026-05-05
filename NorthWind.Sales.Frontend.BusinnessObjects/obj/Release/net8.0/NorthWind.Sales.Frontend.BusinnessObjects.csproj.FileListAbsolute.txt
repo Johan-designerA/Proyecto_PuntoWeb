@@ -1,0 +1,16 @@
+C:\MOVILES\APLICACIONES_MOVILES\JohanAngular\NorthWindAngular\NorthWind.Sales.Frontend.BusinnessObjects\bin\Release\net8.0\NorthWind.Sales.Frontend.BusinnessObjects.deps.json
+C:\MOVILES\APLICACIONES_MOVILES\JohanAngular\NorthWindAngular\NorthWind.Sales.Frontend.BusinnessObjects\bin\Release\net8.0\NorthWind.Sales.Frontend.BusinnessObjects.dll
+C:\MOVILES\APLICACIONES_MOVILES\JohanAngular\NorthWindAngular\NorthWind.Sales.Frontend.BusinnessObjects\bin\Release\net8.0\NorthWind.Sales.Frontend.BusinnessObjects.pdb
+C:\MOVILES\APLICACIONES_MOVILES\JohanAngular\NorthWindAngular\NorthWind.Sales.Frontend.BusinnessObjects\bin\Release\net8.0\NorthWind.Sales.Entities.dll
+C:\MOVILES\APLICACIONES_MOVILES\JohanAngular\NorthWindAngular\NorthWind.Sales.Frontend.BusinnessObjects\bin\Release\net8.0\NorthWind.Sales.Entities.pdb
+C:\MOVILES\APLICACIONES_MOVILES\JohanAngular\NorthWindAngular\NorthWind.Sales.Frontend.BusinnessObjects\obj\Release\net8.0\NorthWind.Sales.Frontend.BusinnessObjects.csproj.AssemblyReference.cache
+C:\MOVILES\APLICACIONES_MOVILES\JohanAngular\NorthWindAngular\NorthWind.Sales.Frontend.BusinnessObjects\obj\Release\net8.0\NorthWind.Sales.Frontend.BusinnessObjects.GeneratedMSBuildEditorConfig.editorconfig
+C:\MOVILES\APLICACIONES_MOVILES\JohanAngular\NorthWindAngular\NorthWind.Sales.Frontend.BusinnessObjects\obj\Release\net8.0\NorthWind.Sales.Frontend.BusinnessObjects.AssemblyInfoInputs.cache
+C:\MOVILES\APLICACIONES_MOVILES\JohanAngular\NorthWindAngular\NorthWind.Sales.Frontend.BusinnessObjects\obj\Release\net8.0\NorthWind.Sales.Frontend.BusinnessObjects.AssemblyInfo.cs
+C:\MOVILES\APLICACIONES_MOVILES\JohanAngular\NorthWindAngular\NorthWind.Sales.Frontend.BusinnessObjects\obj\Release\net8.0\NorthWind.Sales.Frontend.BusinnessObjects.csproj.CoreCompileInputs.cache
+C:\MOVILES\APLICACIONES_MOVILES\JohanAngular\NorthWindAngular\NorthWind.Sales.Frontend.BusinnessObjects\obj\Release\net8.0\NorthWind.Sales.Frontend.BusinnessObjects.sourcelink.json
+C:\MOVILES\APLICACIONES_MOVILES\JohanAngular\NorthWindAngular\NorthWind.Sales.Frontend.BusinnessObjects\obj\Release\net8.0\NorthWin.EFF45300.Up2Date
+C:\MOVILES\APLICACIONES_MOVILES\JohanAngular\NorthWindAngular\NorthWind.Sales.Frontend.BusinnessObjects\obj\Release\net8.0\NorthWind.Sales.Frontend.BusinnessObjects.dll
+C:\MOVILES\APLICACIONES_MOVILES\JohanAngular\NorthWindAngular\NorthWind.Sales.Frontend.BusinnessObjects\obj\Release\net8.0\refint\NorthWind.Sales.Frontend.BusinnessObjects.dll
+C:\MOVILES\APLICACIONES_MOVILES\JohanAngular\NorthWindAngular\NorthWind.Sales.Frontend.BusinnessObjects\obj\Release\net8.0\NorthWind.Sales.Frontend.BusinnessObjects.pdb
+C:\MOVILES\APLICACIONES_MOVILES\JohanAngular\NorthWindAngular\NorthWind.Sales.Frontend.BusinnessObjects\obj\Release\net8.0\ref\NorthWind.Sales.Frontend.BusinnessObjects.dll

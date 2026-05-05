@@ -28,6 +28,10 @@ public static class DependencyContainer
         //services.AddTransient
 
         services.AddScoped<ICreateOrderInputPort, CreateOrderInteractor>();
+        services.AddScoped<ICustomersService, CustomersService>();
+        services.AddScoped<IProductsService, ProductsService>();
+        services.AddScoped<ISalesService, SalesService>();
+        services.AddScoped<IUsersService, UsersService>();
         services.AddModelValidator<CreateOrderDto, CreateOrderCustomerValidator>();
         services.AddModelValidator < CreateOrderDto, CreateOrderProductValidator>();
         services.AddScoped<IDomainEventHandler<SpecialOrderCreatedEvent>,SendEMailWhenSpecialOrderCreatedEventHandler>();

@@ -1,0 +1,123 @@
+<section class="page-grid">
+  <article class="panel stretch">
+    <header class="section-header">
+      <div>
+        <span class="section-tag">Catalogo</span>
+        <h2>Productos</h2>
+      </div>
+
+      <form [formGroup]="searchForm" class="search-row">
+
+        <select formControlName="field">
+          <option *ngFor="let option of filterOptions" [value]="option.value">
+            {{ option.label }}
+          </option>
+        </select>
+
+        <input type="text" formControlName="value" placeholder="Escribe para buscar..." />
+
+      </form>
+    </header>
+
+    <div class="table-shell" *ngIf="!loading; else loadingTpl">
+      <table>
+        <thead>
+          <tr>
+            <th>ID</th>
+            <th>Producto</th>
+            <th>Stock</th>
+            <th>Precio</th>
+            <th></th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr *ngFor="let product of products">
+            <td>{{ product.id }}</td>
+            <td>{{ product.name }}</td>
+            <td>{{ product.unitsInStock }}</td>
+            <td>{{ product.unitPrice | currency: 'USD' }}</td>
+            <td class="actions">
+              <button type="button" class="link" (click)="startEdit(product)">Editar</button>
+              <button type="button" class="link danger" (click)="remove(product)">Eliminar</button>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <app-pagination [pageNumber]="pageNumber" [totalPages]="totalPages" [totalCount]="totalCount"
+      (pageChange)="loadProducts($event)" />
+  </article>
+
+  <article class="panel">
+    <header class="section-header compact">
+      <div>
+        <span class="section-tag">{{ editing ? 'Edicion' : 'Nuevo' }}</span>
+        <h2>{{ editing ? 'Editar producto' : 'Crear producto' }}</h2>
+      </div>
+
+
+    </header>
+
+    <form class="form-grid" [formGroup]="form" (ngSubmit)="submit()">
+      <label>
+        <span>Nombre</span>
+        <input type="text" formControlName="name" maxlength="25" (keydown)="blockNameInvalidKeys($event)"
+          (keydown)="blockSpace($event)" (input)="onlyLettersUppercase($event, 'name')" />
+
+
+        <small class="field-error" *ngFor="let error of fieldErrors('name')">{{ error }}</small>
+      </label>
+
+      <label>
+        <span>Stock</span>
+        <input type="text" inputmode="numeric" maxlength="5" class="text-right" formControlName="unitsInStock"
+          (keydown)="blockNegativeAndInvalid($event)" (keydown)="blockSpace($event)"
+          (input)="onlyNumbers($event, 'unitsInStock')" />
+
+
+        <small class="field-error" *ngFor="let error of fieldErrors('unitsInStock')">{{ error }}</small>
+      </label>
+
+      <label>
+        <span>Precio unitario</span>
+        <input type="text" inputmode="decimal" maxlength="6" class="text-right" formControlName="unitPrice"
+          (keydown)="blockSpace($event)" (focus)="formatUnitPriceOnFocus($event)" (blur)="formatUnitPriceOnBlur($event)"
+          (input)="onlyDecimal($event, 'unitPrice')" />
+
+
+
+        <small class="field-error" *ngFor="let error of fieldErrors('unitPrice')">{{ error }}</small>
+      </label>
+
+      <ul class="errors" *ngIf="errors.length > 0">
+        <li *ngFor="let error of errors">{{ error }}</li>
+      </ul>
+
+      <p class="info" *ngIf="infoMessage">{{ infoMessage }}</p>
+
+      <button type="submit" [disabled]="submitting">
+        {{ submitting ? 'Guardando...' : editing ? 'Actualizar' : 'Crear' }}
+      </button>
+    </form>
+  </article>
+</section>
+
+<ng-template #loadingTpl>
+  <p class="empty-state">Cargando products...</p>
+</ng-template>
+
+<!-- MODAL ERROR DELETE -->
+<div class="modal-backdrop" *ngIf="showDeleteModal" (click)="showDeleteModal = false">
+  <div class="modal-box" (click)="$event.stopPropagation()">
+
+    <h3>No se puede eliminar</h3>
+
+    <p>{{ deleteModalMessage }}</p>
+
+    <button type="button" (click)="showDeleteModal = false">
+      Cerrar
+    </button>
+
+  </div>
+</div>

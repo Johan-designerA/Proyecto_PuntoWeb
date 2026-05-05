@@ -1,0 +1,89 @@
+<section class="auth-page">
+  <div class="hero">
+    <span class="badge">Nueva cuenta</span>
+    <h1>Prepara el panel para tu equipo comercial</h1>
+    <p>Crea un usuario y luego administra ventas, clientes y productos desde la nueva UI.</p>
+  </div>
+
+  <form class="auth-card" [formGroup]="form" (ngSubmit)="submit()" autocomplete="off">
+
+    <div class="heading">
+      <h2>Crear cuenta</h2>
+    </div>
+
+    <div class="two-columns">
+
+      <!-- NOMBRES -->
+      <div>
+        <label>
+          <span>Nombre</span>
+         <input type="text"
+              formControlName="firstName"
+              placeholder="Nombre"
+              autocomplete="off"
+              style="text-transform: uppercase;"
+              (keypress)="onlyLetters($event)" />
+        </label>
+        <small class="field-error" *ngFor="let error of fieldErrors('firstName')">
+          {{ error }}
+        </small>
+      </div>
+
+      <!-- APELLIDOS -->
+      <div>
+        <label>
+          <span>Apellido</span>
+          <input type="text"
+                formControlName="lastName"
+                placeholder="Apellido"
+                autocomplete="off"
+                style="text-transform: uppercase;"
+                (keypress)="onlyLetters($event)" />
+        </label>
+        <small class="field-error" *ngFor="let error of fieldErrors('lastName')">
+          {{ error }}
+        </small>
+      </div>
+
+    </div>
+
+    <!-- CORREO -->
+    <div>
+      <label>
+        <span>Correo</span>
+        <input type="email" formControlName="email" placeholder="usuario@gmail.com" autocomplete="off" />
+        <small class="field-error" *ngIf="form.get('email')?.pending">
+          Verificando correo...
+        </small>
+      </label>
+      <small class="field-error" *ngFor="let error of fieldErrors('email')">
+        {{ error }}
+      </small>
+    </div>
+
+    <!-- PASSWORD -->
+    <div>
+      <label>
+        <span>Contrasena</span>
+        <input type="password" formControlName="password" placeholder="Minimo 6 caracteres"
+          autocomplete="new-password" />
+      </label>
+      <small class="field-error" *ngFor="let error of fieldErrors('password')">
+        {{ error }}
+      </small>
+    </div>
+
+    <ul class="errors" *ngIf="errors.length > 0">
+      <li *ngFor="let error of errors">{{ error }}</li>
+    </ul>
+
+    <button type="submit" [disabled]="loading">
+      {{ loading ? 'Creando...' : 'Crear cuenta' }}
+    </button>
+
+    <p class="link-text">
+      ¿Ya tienes cuenta?
+      <a routerLink="/login">Volver al login</a>
+    </p>
+  </form>
+</section>

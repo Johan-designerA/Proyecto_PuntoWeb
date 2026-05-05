@@ -229,7 +229,7 @@
       "Microsoft.Extensions.Caching.Memory/9.0.10": {
         "dependencies": {
           "Microsoft.Extensions.Caching.Abstractions": "9.0.10",
-          "Microsoft.Extensions.DependencyInjection.Abstractions": "9.0.10",
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "10.0.2",
           "Microsoft.Extensions.Logging.Abstractions": "9.0.10",
           "Microsoft.Extensions.Options": "9.0.10",
           "Microsoft.Extensions.Primitives": "9.0.10"
@@ -254,7 +254,7 @@
       },
       "Microsoft.Extensions.DependencyInjection/9.0.10": {
         "dependencies": {
-          "Microsoft.Extensions.DependencyInjection.Abstractions": "9.0.10"
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "10.0.2"
         },
         "runtime": {
           "lib/net8.0/Microsoft.Extensions.DependencyInjection.dll": {
@@ -263,11 +263,11 @@
           }
         }
       },
-      "Microsoft.Extensions.DependencyInjection.Abstractions/9.0.10": {
+      "Microsoft.Extensions.DependencyInjection.Abstractions/10.0.2": {
         "runtime": {
           "lib/net8.0/Microsoft.Extensions.DependencyInjection.Abstractions.dll": {
-            "assemblyVersion": "9.0.0.0",
-            "fileVersion": "9.0.1025.47515"
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.225.61305"
           }
         }
       },
@@ -312,7 +312,7 @@
       },
       "Microsoft.Extensions.Logging.Abstractions/9.0.10": {
         "dependencies": {
-          "Microsoft.Extensions.DependencyInjection.Abstractions": "9.0.10",
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "10.0.2",
           "System.Diagnostics.DiagnosticSource": "9.0.10"
         },
         "runtime": {
@@ -324,7 +324,7 @@
       },
       "Microsoft.Extensions.Options/9.0.10": {
         "dependencies": {
-          "Microsoft.Extensions.DependencyInjection.Abstractions": "9.0.10",
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "10.0.2",
           "Microsoft.Extensions.Primitives": "9.0.10"
         },
         "runtime": {
@@ -464,49 +464,36 @@
           }
         }
       },
-      "NorthWind.Membership.Backend.AspNetIdentity/1.0.1": {
-        "dependencies": {
-          "Microsoft.AspNetCore.Identity.EntityFrameworkCore": "8.0.23",
-          "Microsoft.EntityFrameworkCore.SqlServer": "9.0.10",
-          "NorthWind.Membership.Backend.Core": "1.0.1"
-        },
-        "runtime": {
-          "lib/net8.0/NorthWind.Membership.Backend.AspNetIdentity.dll": {
-            "assemblyVersion": "1.0.1.0",
-            "fileVersion": "1.0.1.0"
-          }
-        }
-      },
-      "NorthWind.Membership.Backend.Core/1.0.1": {
-        "dependencies": {
-          "Microsoft.IdentityModel.JsonWebTokens": "8.15.0",
-          "NorthWind.Membership.Entities": "1.0.2",
-          "NorthWind.Result.Entities": "1.0.0"
-        },
-        "runtime": {
-          "lib/net8.0/NorthWind.Membership.Backend.Core.dll": {
-            "assemblyVersion": "1.0.1.0",
-            "fileVersion": "1.0.1.0"
-          }
-        }
-      },
-      "NorthWind.Membership.Entities/1.0.2": {
-        "dependencies": {
-          "Microsoft.Extensions.DependencyInjection.Abstractions": "9.0.10",
-          "NorthWind.Validation.Entities": "1.0.0"
-        },
-        "runtime": {
-          "lib/net8.0/NorthWind.Membership.Entities.dll": {
-            "assemblyVersion": "1.0.2.0",
-            "fileVersion": "1.0.2.0"
-          }
-        }
-      },
       "NorthWind.Result.Entities/1.0.0": {
         "runtime": {
           "lib/net8.0/NorthWind.Result.Entities.dll": {
             "assemblyVersion": "1.0.0.0",
             "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "Npgsql/8.0.5": {
+        "dependencies": {
+          "Microsoft.Extensions.Logging.Abstractions": "9.0.10"
+        },
+        "runtime": {
+          "lib/net8.0/Npgsql.dll": {
+            "assemblyVersion": "8.0.5.0",
+            "fileVersion": "8.0.5.0"
+          }
+        }
+      },
+      "Npgsql.EntityFrameworkCore.PostgreSQL/8.0.10": {
+        "dependencies": {
+          "Microsoft.EntityFrameworkCore": "9.0.10",
+          "Microsoft.EntityFrameworkCore.Abstractions": "9.0.10",
+          "Microsoft.EntityFrameworkCore.Relational": "9.0.10",
+          "Npgsql": "8.0.5"
+        },
+        "runtime": {
+          "lib/net8.0/Npgsql.EntityFrameworkCore.PostgreSQL.dll": {
+            "assemblyVersion": "8.0.10.0",
+            "fileVersion": "8.0.10.0"
           }
         }
       },
@@ -739,7 +726,7 @@
       },
       "NorthWind.DomainLogs.Entities/1.0.0": {
         "dependencies": {
-          "Microsoft.Extensions.DependencyInjection.Abstractions": "9.0.10",
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "10.0.2",
           "NorthWind.Entities": "1.0.0"
         },
         "runtime": {
@@ -759,7 +746,7 @@
       },
       "NorthWind.Events.Entities/1.0.0": {
         "dependencies": {
-          "Microsoft.Extensions.DependencyInjection.Abstractions": "9.0.10"
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "10.0.2"
         },
         "runtime": {
           "NorthWind.Events.Entities.dll": {
@@ -776,6 +763,44 @@
           "NorthWind.Exceptions.Entities.dll": {
             "assemblyVersion": "1.0.0.0",
             "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "NorthWind.Membership.Backend.AspNetIdentity/1.0.1": {
+        "dependencies": {
+          "Microsoft.AspNetCore.Identity.EntityFrameworkCore": "8.0.23",
+          "Microsoft.EntityFrameworkCore.SqlServer": "9.0.10",
+          "NorthWind.Membership.Backend.Core": "1.0.1"
+        },
+        "runtime": {
+          "NorthWind.Membership.Backend.AspNetIdentity.dll": {
+            "assemblyVersion": "1.0.1.0",
+            "fileVersion": "1.0.1.0"
+          }
+        }
+      },
+      "NorthWind.Membership.Backend.Core/1.0.1": {
+        "dependencies": {
+          "Microsoft.IdentityModel.JsonWebTokens": "8.15.0",
+          "NorthWind.Membership.Entities": "1.0.2",
+          "NorthWind.Result.Entities": "1.0.0"
+        },
+        "runtime": {
+          "NorthWind.Membership.Backend.Core.dll": {
+            "assemblyVersion": "1.0.1.0",
+            "fileVersion": "1.0.1.0"
+          }
+        }
+      },
+      "NorthWind.Membership.Entities/1.0.2": {
+        "dependencies": {
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "10.0.2",
+          "NorthWind.Validation.Entities": "1.0.0"
+        },
+        "runtime": {
+          "NorthWind.Membership.Entities.dll": {
+            "assemblyVersion": "1.0.2.0",
+            "fileVersion": "1.0.2.0"
           }
         }
       },
@@ -810,8 +835,9 @@
       "NorthWind.Sales.Backend.DataContext.EFCore/1.0.0": {
         "dependencies": {
           "Microsoft.EntityFrameworkCore.SqlServer": "9.0.10",
-          "Microsoft.Extensions.DependencyInjection.Abstractions": "9.0.10",
-          "NorthWind.Sales.Backend.Repositories": "1.0.0"
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "10.0.2",
+          "NorthWind.Sales.Backend.Repositories": "1.0.0",
+          "Npgsql.EntityFrameworkCore.PostgreSQL": "8.0.10"
         },
         "runtime": {
           "NorthWind.Sales.Backend.DataContext.EFCore.dll": {
@@ -822,7 +848,7 @@
       },
       "NorthWind.Sales.Backend.Ioc/1.0.0": {
         "dependencies": {
-          "Microsoft.Extensions.DependencyInjection.Abstractions": "9.0.10",
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "10.0.2",
           "NorthWind.Membership.Backend.AspNetIdentity": "1.0.1",
           "NorthWind.Sales.Backend.Controllers": "1.0.0",
           "NorthWind.Sales.Backend.DataContext.EFCore": "1.0.0",
@@ -843,7 +869,7 @@
       },
       "NorthWind.Sales.Backend.Presenters/1.0.0": {
         "dependencies": {
-          "Microsoft.Extensions.DependencyInjection.Abstractions": "9.0.10",
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "10.0.2",
           "NorthWind.Sales.Backend.BusinessObjects": "1.0.0"
         },
         "runtime": {
@@ -855,7 +881,10 @@
       },
       "NorthWind.Sales.Backend.Repositories/1.0.0": {
         "dependencies": {
-          "Microsoft.Extensions.DependencyInjection.Abstractions": "9.0.10",
+          "Microsoft.AspNetCore.Identity.EntityFrameworkCore": "8.0.23",
+          "Microsoft.EntityFrameworkCore.SqlServer": "9.0.10",
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "10.0.2",
+          "NorthWind.Membership.Backend.AspNetIdentity": "1.0.1",
           "NorthWind.Sales.Backend.BusinessObjects": "1.0.0"
         },
         "runtime": {
@@ -878,7 +907,7 @@
       },
       "NorthWind.Sales.Backend.UseCases/1.0.0": {
         "dependencies": {
-          "Microsoft.Extensions.DependencyInjection.Abstractions": "9.0.10",
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "10.0.2",
           "NorthWind.Sales.Backend.BusinessObjects": "1.0.0"
         },
         "runtime": {
@@ -910,7 +939,7 @@
       },
       "NorthWind.Transactions.Entities/1.0.0": {
         "dependencies": {
-          "Microsoft.Extensions.DependencyInjection.Abstractions": "9.0.10"
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "10.0.2"
         },
         "runtime": {
           "NorthWind.Transactions.Entities.dll": {
@@ -932,7 +961,7 @@
       },
       "NorthWind.Validation.Entities/1.0.0": {
         "dependencies": {
-          "Microsoft.Extensions.DependencyInjection.Abstractions": "9.0.10"
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "10.0.2"
         },
         "runtime": {
           "NorthWind.Validation.Entities.dll": {
@@ -1087,12 +1116,12 @@
       "path": "microsoft.extensions.dependencyinjection/9.0.10",
       "hashPath": "microsoft.extensions.dependencyinjection.9.0.10.nupkg.sha512"
     },
-    "Microsoft.Extensions.DependencyInjection.Abstractions/9.0.10": {
+    "Microsoft.Extensions.DependencyInjection.Abstractions/10.0.2": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-r9waLiOPe9ZF1PvzUT+RDoHvpMmY8MW+lb4lqjYGObwKpnyPMLI3odVvlmshwuZcdoHynsGWOrCPA0hxZ63lIA==",
-      "path": "microsoft.extensions.dependencyinjection.abstractions/9.0.10",
-      "hashPath": "microsoft.extensions.dependencyinjection.abstractions.9.0.10.nupkg.sha512"
+      "sha512": "sha512-zOIurr59+kUf9vNcsUkCvKWZv+fPosUZXURZesYkJCvl0EzTc9F7maAO4Cd2WEV7ZJJ0AZrFQvuH6Npph9wdBw==",
+      "path": "microsoft.extensions.dependencyinjection.abstractions/10.0.2",
+      "hashPath": "microsoft.extensions.dependencyinjection.abstractions.10.0.2.nupkg.sha512"
     },
     "Microsoft.Extensions.Identity.Core/8.0.23": {
       "type": "package",
@@ -1213,33 +1242,26 @@
       "path": "microsoft.win32.systemevents/6.0.0",
       "hashPath": "microsoft.win32.systemevents.6.0.0.nupkg.sha512"
     },
-    "NorthWind.Membership.Backend.AspNetIdentity/1.0.1": {
-      "type": "package",
-      "serviceable": true,
-      "sha512": "sha512-n9cvhFwOG1zVeBJT9aqslBUd73iHGhO86118nBBnKhj54WJ47TPx9kUQ/Z1GjA3a0HhsNRwIim/uG4u2DkCm1g==",
-      "path": "northwind.membership.backend.aspnetidentity/1.0.1",
-      "hashPath": "northwind.membership.backend.aspnetidentity.1.0.1.nupkg.sha512"
-    },
-    "NorthWind.Membership.Backend.Core/1.0.1": {
-      "type": "package",
-      "serviceable": true,
-      "sha512": "sha512-MMICZz53QsxITzu8IV3aHB1pJ6ZuCl6olXH+IRrgQCIlGlze//VhoQOnrz64KO/DauCtPrX1QOhliS2l/1hedA==",
-      "path": "northwind.membership.backend.core/1.0.1",
-      "hashPath": "northwind.membership.backend.core.1.0.1.nupkg.sha512"
-    },
-    "NorthWind.Membership.Entities/1.0.2": {
-      "type": "package",
-      "serviceable": true,
-      "sha512": "sha512-bcqNZwVAynXxuuEfGwo/H42n1+8H9qnxcXvSWoKQJMgOo2pOHTbcLnzdCi2Zh1B2HJizK7qTazh1BWHIm2gZLQ==",
-      "path": "northwind.membership.entities/1.0.2",
-      "hashPath": "northwind.membership.entities.1.0.2.nupkg.sha512"
-    },
     "NorthWind.Result.Entities/1.0.0": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-s5+cOXv4kCD68l0aWndRm42QPld2rT1TxU8Tg/O3w5Sriy55ib4MuHprjdNJnKehACi/zdogvwmn4Cgc+fYmRA==",
+      "sha512": "sha512-TaY4FHrUCEcKkmGN1z003ilnNwmbmYSljYTAkgh8lnZ9dmdSRxc7q+Fz5RPlZNSZ+Hqt+KmopqAfSPFMvFVb0A==",
       "path": "northwind.result.entities/1.0.0",
       "hashPath": "northwind.result.entities.1.0.0.nupkg.sha512"
+    },
+    "Npgsql/8.0.5": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-zRG5V8cyeZLpzJlKzFKjEwkRMYIYnHWJvEor2lWXeccS2E1G2nIWYYhnukB51iz5XsWSVEtqg3AxTWM0QJ6vfg==",
+      "path": "npgsql/8.0.5",
+      "hashPath": "npgsql.8.0.5.nupkg.sha512"
+    },
+    "Npgsql.EntityFrameworkCore.PostgreSQL/8.0.10": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-gFPl9Dmxih7Yi4tZ3bITzZFzbxFMBx04gqTqcjoL2r5VEW+O2TA5UVw/wm/XW26NAJ7sg59Je0+9QrwiZt6MPQ==",
+      "path": "npgsql.entityframeworkcore.postgresql/8.0.10",
+      "hashPath": "npgsql.entityframeworkcore.postgresql.8.0.10.nupkg.sha512"
     },
     "Swashbuckle.AspNetCore/6.6.2": {
       "type": "package",
@@ -1383,6 +1405,21 @@
       "sha512": ""
     },
     "NorthWind.Exceptions.Entities/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "NorthWind.Membership.Backend.AspNetIdentity/1.0.1": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "NorthWind.Membership.Backend.Core/1.0.1": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "NorthWind.Membership.Entities/1.0.2": {
       "type": "project",
       "serviceable": false,
       "sha512": ""

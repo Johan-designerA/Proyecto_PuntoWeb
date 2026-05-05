@@ -1,0 +1,586 @@
+<section class="panel sale-form-panel">
+  <header class="section-header">
+    <div>
+      <span class="section-tag">Operacion</span>
+      <h2>Crear venta</h2>
+    </div>
+
+    <div class="sale-info">
+      <div class="sale-number">
+        Venta #: <strong>{{ nextOrderNumber }}</strong>
+      </div>
+
+      <div class="sale-date">
+        {{ currentDateTime }}
+      </div>
+    </div>
+  </header>
+
+  <form class="form-grid sale-form" [formGroup]="form" (ngSubmit)="submit()">
+    <!-- DATOS -->
+    <div class="form-layout">
+
+      <!-- 🔵 FILA 1 -->
+      <div class="row row-top">
+
+        <label>
+          <span>ID</span>
+          <input type="text" formControlName="customerId" maxlength="5" (keypress)="onlyLetters($event)"
+            (blur)="form.get('customerId')?.markAsTouched()" />
+
+          <div class="error">
+            <ng-container *ngIf="isInvalid(form.get('customerId'))">
+              <div *ngFor="let err of fieldErrors('customerId')">
+                {{ err }}
+              </div>
+            </ng-container>
+          </div>
+        </label>
+
+        <label>
+          <span>Nombre</span>
+          <input type="text" [value]="selectedCustomer?.name || ''" disabled />
+        </label>
+
+        <label>
+          <span>Apellido</span>
+          <input type="text" [value]="selectedCustomer?.lastName || ''" disabled />
+        </label>
+
+        <div class="field button-search">
+          <label>&nbsp;</label>
+          <button type="button" (click)="openCustomerModal()">
+            Buscar
+          </button>
+          <div></div>
+        </div>
+
+      </div>
+
+      <!-- 🔵 FILA 2 -->
+      <div class="row row-bottom">
+
+        <label>
+          <span>Ciudad</span>
+          <input type="text" formControlName="shipCity" maxlength="15" (input)="toUppercase($event, 'shipCity')"
+            (keypress)="onlyLetters($event)" />
+
+          <div class="error">
+            <ng-container *ngIf="isInvalid(form.get('shipCity'))">
+              <div *ngFor="let err of fieldErrors('shipCity')">
+                {{ err }}
+              </div>
+            </ng-container>
+          </div>
+        </label>
+
+        <label>
+          <span>País</span>
+          <input type="text" formControlName="shipCountry" maxlength="15" (input)="toUppercase($event, 'shipCountry')"
+            (keypress)="onlyLetters($event)" />
+
+          <div class="error">
+            <ng-container *ngIf="isInvalid(form.get('shipCountry'))">
+              <div *ngFor="let err of fieldErrors('shipCountry')">
+                {{ err }}
+              </div>
+            </ng-container>
+          </div>
+        </label>
+
+        <label>
+          <span>Dirección</span>
+          <input type="text" formControlName="shipAddress" maxlength="50" (input)="toUppercase($event, 'shipAddress')"
+            (keypress)="onlyAddress($event)" />
+
+          <div class="error">
+            <ng-container *ngIf="isInvalid(form.get('shipAddress'))">
+              <div *ngFor="let err of fieldErrors('shipAddress')">
+                {{ err }}
+              </div>
+            </ng-container>
+          </div>
+        </label>
+
+        <label>
+          <span>Código postal</span>
+          <input id="postalFix" type="text" formControlName="shipPostalCode" maxlength="5"
+            (keypress)="onlyNumbers($event)" (blur)="form.get('shipPostalCode')?.markAsTouched()" />
+
+          <div class="error">
+            <ng-container *ngIf="isInvalid(form.get('shipPostalCode'))">
+              <div *ngFor="let err of fieldErrors('shipPostalCode')">
+                {{ err }}
+              </div>
+            </ng-container>
+          </div>
+        </label>
+
+      </div>
+
+    </div>
+<!-- BOTONES -->
+<div class="inline-actions">
+
+  <button type="button" (click)="openProductModal()">
+    Buscar producto
+  </button>
+
+  <button type="submit" [disabled]="orderDetails.length === 0">
+    Crear venta
+  </button>
+
+  <!-- 🔥 GRUPO DERECHO (IVA + TOTAL juntos) -->
+  <div class="right-summary">
+
+    <div class="iva-box">
+      <label>IVA</label>
+      <select formControlName="taxRate">
+        <option [value]="0">0%</option>
+        <option [value]="0.12">12%</option>
+        <option [value]="0.15">15%</option>
+      </select>
+    </div>
+
+    <div class="total-box">
+      <div>Subtotal: {{ subtotal | number:'1.2-2' }}</div>
+
+      <div>
+        IVA ({{ (selectedIva * 100) | number:'1.0-0' }}%):
+        {{ iva | number:'1.2-2' }}
+      </div>
+
+      <strong>Total: {{ totalAmount | number:'1.2-2' }}</strong>
+    </div>
+
+  </div>
+
+</div>
+
+    <!-- PRODUCTO SELECCIONADO -->
+    <div class="selected-product">
+
+      <div class="field name-field">
+        <label>Producto</label>
+        <input type="text" [value]="selectedProduct?.name || ''" disabled />
+      </div>
+
+      <div class="field">
+        <label>Precio Unitario</label>
+        <input type="text" [value]="formatPrice(selectedProduct?.unitPrice)" disabled
+          style="text-align: right; font-variant-numeric: tabular-nums;" />
+      </div>
+
+      <div class="field">
+        <label>Stock</label>
+        <input type="number" [value]="selectedProduct?.unitsInStock || 0" disabled style="text-align: right;" />
+      </div>
+
+      <!-- 🔥 FIX: SIN ngModel -->
+      <div class="field" [class.has-error]="quantityError">
+        <label>Cantidad</label>
+
+        <input type="text" inputmode="numeric" maxlength="5" [formControl]="quantityControl"
+          (keypress)="onlyNumbers($event)" (input)="formatQuantity($event)" style="text-align: right;" />
+
+        <div class="error">
+          {{ quantityError || '' }}
+        </div>
+      </div>
+
+     
+
+      <div class="field button-field">
+        <label>&nbsp;</label>
+        <button type="button" (click)="confirmAddProduct()" [disabled]="!selectedProduct">
+          Agregar
+        </button>
+      </div>
+
+    </div>
+
+    <!-- DETALLE -->
+    <div class="details-container">
+
+      <!-- HEADER -->
+      <div class="detail-row header">
+        <span>ID</span>
+        <span>Producto</span>
+        <span>Precio</span>
+        <span>Cantidad</span>
+        <span></span>
+      </div>
+
+      <!-- 🔥 CONTENEDOR SCROLL -->
+      <div class="details-scroll" formArrayName="orderDetails">
+
+        <div class="detail-row selectable-row" *ngFor="let group of orderDetails.controls; let i = index"
+          (click)="editDetail(i)" [class.active]="editingIndex === i">
+
+          <span>{{ group.get('productId')?.value }}</span>
+
+          <span>{{ group.get('productName')?.value }}</span>
+
+          <span class="col-price">
+            ${{ group.get('unitPrice')?.value | number:'1.2-2' }}
+          </span>
+
+          <span class="col-qty">
+            {{ group.get('quantity')?.value | number:'1.0-0' }}
+          </span>
+
+          <button type="button" (click)="removeDetail(i); $event.stopPropagation()">
+            Quitar
+          </button>
+
+        </div>
+
+      </div>
+
+    </div>
+
+    <div class="bottom-actions">
+      <button type="button" class="btn danger" (click)="openCancelModal()">
+        Cancelar venta
+      </button>
+
+      <button type="button" class="btn secondary" (click)="openDraftsModal()">
+        Cargar borrador
+      </button>
+    </div>
+
+
+  </form>
+  <p class="success-message" *ngIf="successMessage">
+    {{ successMessage }}
+  </p>
+</section>
+
+
+
+
+<!-- MODAL PRODUCTOS-->
+<div *ngIf="showProductModal" class="modal-backdrop" (click)="closeProductModal()">
+  <div class="modal" (click)="$event.stopPropagation()">
+
+    <h3>Seleccionar productos</h3>
+
+    <!-- 🔍 BUSCADOR REACTIVO -->
+    <div class="search-row" [formGroup]="productSearchForm">
+
+      <select formControlName="field">
+
+
+        <option value="id">ID</option>
+        <option value="name">Nombre</option>
+        <option value="unitsInStock">Stock</option>
+        <option value="unitPrice">Precio</option>
+      </select>
+
+      <input type="text" formControlName="value" [attr.inputmode]="
+               productSearchForm.get('field')?.value === 'unitPrice' ||
+               productSearchForm.get('field')?.value === 'unitsInStock'
+                 ? 'decimal'
+                 : 'text'
+             " placeholder="Buscar..." />
+
+    </div>
+
+    <!-- TABLA -->
+    <div class="product-table">
+
+      <div class="product-row header">
+        <span>Id</span>
+        <span>Nombre</span>
+        <span style="text-align: right; padding-right: 10px;">Precio</span>
+        <span style="text-align: right; padding-right: 10px;">Stock</span>
+      </div>
+
+      <!-- LISTA -->
+      <div class="product-row selectable-row" *ngFor="let p of filteredProducts" (click)="selectProduct(p)"
+        [class.active]="selectedProduct?.id === p.id" [class.disabled]="p.unitsInStock === 0">
+
+        <span class="id">{{ p.id }}</span>
+        <span class="name">{{ p.name }}</span>
+        <span class="price" style="text-align: right; padding-right: 10px; font-variant-numeric: tabular-nums;">
+          ${{ p.unitPrice | number:'1.2-2' }}
+        </span>
+
+        <span class="stock" style="text-align: right; padding-right: 10px; font-variant-numeric: tabular-nums;">
+          {{ p.unitsInStock | number:'1.0-0' }}
+        </span>
+      </div>
+
+      <!-- EMPTY -->
+      <div *ngIf="filteredProducts.length === 0" class="empty-state">
+        No se encontraron productos
+      </div>
+
+
+
+    </div>
+
+    <!-- PAGINACIÓN PRODUCTOS -->
+    <div class="modal-pagination">
+
+      <button class="page-btn" [disabled]="productPageNumber === 1" (click)="loadProductsModal(productPageNumber - 1)">
+        ‹
+      </button>
+
+      <button class="page-btn" *ngFor="let p of [].constructor(productTotalPages); let i = index"
+        [class.active]="productPageNumber === (i + 1)" (click)="loadProductsModal(i + 1)">
+        {{ i + 1 }}
+      </button>
+
+      <button class="page-btn" [disabled]="productPageNumber === productTotalPages"
+        (click)="loadProductsModal(productPageNumber + 1)">
+        ›
+      </button>
+
+    </div>
+
+    <!-- ACCIONES -->
+    <div class="modal-actions">
+      <button type="button" (click)="closeProductModal()">Cerrar</button>
+    </div>
+
+  </div>
+</div>
+
+
+
+<!-- MODAL CUSTOMERS -->
+<div *ngIf="showCustomerModal" class="modal-backdrop" (click)="closeCustomerModal()">
+  <div class="modal" (click)="$event.stopPropagation()">
+
+    <h3>Seleccionar cliente</h3>
+
+    <!-- BUSCADOR -->
+    <div class="search-row">
+      <select [(ngModel)]="customerSearchField">
+        <option value="id">Código</option>
+        <option value="name">Nombre</option>
+        <option value="lastname">Apellido</option>
+        <option value="currentBalance">Saldo</option>
+      </select>
+
+      <input type="text" [(ngModel)]="customerSearchValue" (input)="searchCustomers()"
+        [attr.inputmode]="customerSearchField === 'currentBalance' ? 'decimal' : 'text'" placeholder="Buscar..." />
+    </div>
+
+    <!-- TABLA -->
+    <div class="customer-table">
+
+      <!-- HEADER -->
+      <div class="customer-row header">
+        <span>Código</span>
+        <span>Nombre</span>
+        <span>Apellido</span>
+        <span>Saldo</span>
+      </div>
+
+      <!-- FILAS -->
+      <div class="customer-row selectable-row" *ngFor="let c of customers" (click)="selectCustomer(c)"
+        [class.active]="selectedCustomer?.id === c.id">
+
+        <span>{{ c.id }}</span>
+        <span>{{ c.name }}</span>
+        <span>{{ c.lastName }}</span>
+        <span>{{ c.currentBalance | number:'1.2-2' }}</span>
+
+      </div>
+
+      <!-- EMPTY -->
+      <div *ngIf="customers.length === 0" class="empty-state">
+        No se encontraron clientes
+      </div>
+
+    </div>
+    <!-- PAGINACIÓN CLIENTES -->
+    <div class="modal-pagination">
+
+      <button class="page-btn" [disabled]="customerPageNumber === 1"
+        (click)="loadCustomersModal(customerPageNumber - 1)">
+        ‹
+      </button>
+
+      <button class="page-btn" *ngFor="let p of [].constructor(customerTotalPages); let i = index"
+        [class.active]="customerPageNumber === (i + 1)" (click)="loadCustomersModal(i + 1)">
+        {{ i + 1 }}
+      </button>
+
+      <button class="page-btn" [disabled]="customerPageNumber === customerTotalPages"
+        (click)="loadCustomersModal(customerPageNumber + 1)">
+        ›
+      </button>
+
+    </div>
+
+
+    <!-- ACCIONES -->
+    <div class="modal-actions">
+      <button type="button" (click)="closeCustomerModal()">Cerrar</button>
+    </div>
+
+  </div>
+</div>
+
+
+<div *ngIf="showErrorModal" class="modal-backdrop" (click)="closeErrorModal()">
+  <div class="modal-error" (click)="$event.stopPropagation()">
+
+    <h3>⚠️ Error </h3>
+
+    <p>{{ errorModalMessage }}</p>
+
+    <button (click)="closeErrorModal()">
+      Aceptar
+    </button>
+
+  </div>
+</div>
+
+
+<!-- MODAL OPCIONES DE GUARDA BORRADOR, SALIR SIN GUARDAR Y CONTINUAR -->
+<div *ngIf="showCancelModal" class="modal-backdrop">
+  <div class="modal">
+
+    <h3>¿Estas seguro de querer salir?</h3>
+
+    <div class="modal-actions horizontal">
+      <button class="btn secondary" (click)="handleSaveDraft()">Guardar y salir</button>
+
+      <button class="btn danger" (click)="openConfirmDiscardModal()">
+        Salir sin guardar
+      </button>
+      <button class="btn primary" (click)="closeCancelModal()">Continuar vendiendo</button>
+    </div>
+
+  </div>
+</div>
+
+
+<div *ngIf="showDraftsModal" class="modal-backdrop">
+  <div class="modal">
+
+    <h3>Borradores guardados</h3>
+
+    <div *ngIf="drafts.length === 0">
+      No hay borradores
+    </div>
+
+    <div class="draft-list">
+
+      <div class="draft-item" *ngFor="let d of drafts; let i = index" (click)="loadDraft(i)">
+
+        <span>
+          <strong>{{ d.customerId }}</strong>
+        </span>
+
+        <span>
+          {{ d.customer?.name || 'Sin nombre' }}
+        </span>
+
+        <span>
+          {{ d.customer?.lastName || 'Sin apellido' }}
+        </span>
+
+        <span>
+          Total: {{ d.total | number:'1.2-2' }}
+        </span>
+
+        <span>
+          {{ d.createdAt | date:'short' }}
+        </span>
+
+      </div>
+
+    </div>
+
+    <button (click)="closeDraftsModal()">Cerrar</button>
+
+  </div>
+</div>
+
+
+<!-- 🔥 MODAL CONFIRMAR SALIDA SIN GUARDAR -->
+<div *ngIf="showConfirmDiscardModal" class="modal-backdrop">
+  <div class="modal">
+
+    <h3>¿Estás seguro de salir sin guardar?</h3>
+
+    <div class="modal-actions horizontal">
+      <button class="btn danger" (click)="confirmDiscard()">
+        Sí, salir
+      </button>
+
+      <button class="btn secondary" (click)="closeConfirmDiscardModal()">
+        No, volver
+      </button>
+    </div>
+
+  </div>
+</div>
+
+<!-- 🧾 MODAL FACTURA -->
+<div *ngIf="showInvoiceModal" class="modal-backdrop">
+  <div class="modal invoice-modal">
+
+    <h2>Factura</h2>
+
+    <div id="invoice-content">
+
+      <p><strong>Venta #:</strong> {{ invoiceData?.orderId }}</p>
+      <p><strong>Fecha:</strong> {{ invoiceData?.date }}</p>
+
+      <hr>
+
+      <p><strong>Cliente:</strong>
+        {{ invoiceData?.customer?.name }}
+        {{ invoiceData?.customer?.lastName }}
+      </p>
+
+      <p><strong>Dirección:</strong>
+        {{ invoiceData?.address?.shipAddress }},
+        {{ invoiceData?.address?.shipCity }},
+        {{ invoiceData?.address?.shipCountry }}
+      </p>
+
+      <hr>
+
+      <table class="invoice-table">
+        <thead>
+          <tr>
+            <th>ID</th>
+            <th>Producto</th>
+            <th>Precio</th>
+            <th>Cantidad</th>
+            <th>Total</th>
+          </tr>
+        </thead>
+
+        <tbody>
+          <tr *ngFor="let d of invoiceData?.details">
+            <td>{{ d.productId }}</td>
+            <td>{{ d.productName }}</td>
+            <td class="right">${{ d.unitPrice | number:'1.2-2' }}</td>
+            <td class="right">{{ d.quantity | number:'1.0-0' }}</td>
+            <td class="right">
+              ${{ (d.unitPrice * d.quantity) | number:'1.2-2' }}
+            </td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h3>Total: {{ invoiceData?.total | number:'1.2-2' }}</h3>
+
+    </div>
+
+    <!-- BOTONES -->
+    <div class="modal-actions">
+      <button (click)="printInvoice(invoiceData)">Imprimir / PDF</button>
+      <button (click)="closeInvoice()">Cerrar</button>
+    </div>
+
+  </div>
+</div>

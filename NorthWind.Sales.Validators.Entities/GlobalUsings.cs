@@ -1,5 +1,11 @@
-﻿global using NorthWind.Sales.Entities.Dtos.CreateOrder;
+global using NorthWind.Sales.Entities.Dtos.CreateOrder;
+global using NorthWind.Sales.Entities.Dtos.Customers;
+global using NorthWind.Sales.Entities.Dtos.Products;
+global using NorthWind.Sales.Entities.Dtos.Users;
+global using NorthWind.Sales.Validators.Entities.CreateOrder;
+global using NorthWind.Sales.Validators.Entities.Customers;
+global using NorthWind.Sales.Validators.Entities.Products;
+global using NorthWind.Sales.Validators.Entities.Users;
 global using NorthWind.Sales.Validators.Entities.Resources;
 global using NorthWind.Validation.Entities.Abstractions;
 global using NorthWind.Validation.Entities.Interfaces;
-global using NorthWind.Sales.Validators.Entities.CreateOrder;

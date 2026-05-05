@@ -1,0 +1,15 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\src",
+    "\\src\\app",
+    "\\src\\app\\core",
+    "\\src\\app\\core\\models",
+    "\\src\\app\\core\\services",
+    "\\src\\app\\core\\utils",
+    "\\src\\app\\layout",
+    "\\src\\app\\pages"
+  ],
+  "SelectedNode": "\\src\\app\\pages\\users-page.component.ts",
+  "PreviewInSolutionExplorer": false
+}

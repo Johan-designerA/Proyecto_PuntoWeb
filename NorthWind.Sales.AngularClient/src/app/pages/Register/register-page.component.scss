@@ -1,0 +1,32 @@
+@use '../Login/login-page.component.scss';
+
+.two-columns {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+
+/* 🔥 CLAVE: evita que los inputs se desborden */
+.two-columns > label {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+/* 🔥 Hace que ambos inputs (nombre y apellido) sean iguales */
+.two-columns input {
+  width: 100%;
+  box-sizing: border-box;
+}
+
+@media (max-width: 700px) {
+  .two-columns {
+    grid-template-columns: 1fr;
+  }
+}
+
+.field-error {
+  color: #b4483f;
+  font-size: 0.86rem;
+  font-weight: 600;
+}

@@ -8,6 +8,14 @@ public static class DependencyContainer
         CreateOrderDtoValidator>();
         services.AddModelValidator<CreateOrderDetailDto,
         CreateOrderDetailDtoValidator>();
+        services.AddModelValidator<SaveCustomerDto,
+        SaveCustomerDtoValidator>();
+        services.AddModelValidator<SaveProductDto,
+        SaveProductDtoValidator>();
+        services.AddModelValidator<CreateUserDto,
+        CreateUserDtoValidator>();
+        services.AddModelValidator<UpdateUserDto,
+        UpdateUserDtoValidator>();
         return services;
     }
 }

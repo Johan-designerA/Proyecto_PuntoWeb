@@ -1,4 +1,7 @@
 ﻿//using Microsoft.AspNetCore.Builder;
+using NorthWind.Sales.Backend.BusinessObjects.Interfaces.CreateOrder.postgresql;
+using NorthWind.Sales.Entities.Dtos.CreateOrder.postgresql;
+
 namespace Microsoft.AspNetCore.Builder;
 
 // namespace Microsoft.AspNetCore.Builder: permite colocar a la clase  "CreateOrderController"
@@ -20,8 +23,9 @@ public static class CreateOrderController
     {
         // CreateOrder: helper
         // Minimal APIs
-        app.MapPost(EndPoints.CreateOrder, CreateOrder)
-            .RequireAuthorization();
+        app.MapPost(EndPoints.CreateOrder, CreateOrder);
+        //app.MapPost(EndPoints.CreateOrderPostgres, CreateOrderPostgresq);
+
         //app.MapPost("/CreateOrder", CreateOrder);
         return app;
     }
@@ -29,6 +33,13 @@ public static class CreateOrderController
     // Este método podra ser utilizado "consumido" por un cliente de escritorio o un backend
     // pero solo que tenga tecnologia ".NET" por ejemplo una aplicación "MVC".
     public static async Task<int> CreateOrder(CreateOrderDto orderDto, ICreateOrderInputPort inputPort, ICreateOrderOuputPort presenter)
+    {
+        await inputPort.Handle(orderDto);
+        return presenter.OrderId;
+    }
+
+
+    public static async Task<int> CreateOrderPostgresq(CreateOrderDtoPostgres orderDto, ICreateOrderInputPortPostgresql inputPort, ICreateOrderOuputPortPostgresql presenter)
     {
         await inputPort.Handle(orderDto);
         return presenter.OrderId;

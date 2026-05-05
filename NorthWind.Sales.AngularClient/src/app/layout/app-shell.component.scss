@@ -1,0 +1,116 @@
+.shell {
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: 320px minmax(0, 1fr);
+}
+
+.sidebar {
+  position: relative;
+  padding: 2.25rem 2rem;
+  background:
+    radial-gradient(circle at top left, rgba(255, 214, 141, 0.16), transparent 30%),
+    radial-gradient(circle at bottom right, rgba(116, 190, 166, 0.12), transparent 24%),
+    linear-gradient(180deg, #21463e 0%, #13352f 44%, #0b2823 100%);
+  color: #f4f2ea;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  border-right: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.brand h1 {
+  margin: 0.5rem 0 0.85rem;
+  font-size: 3.2rem;
+  line-height: 0.92;
+  letter-spacing: -0.04em;
+  text-wrap: balance;
+}
+
+.brand p,
+.profile span {
+  color: rgba(244, 242, 234, 0.78);
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+.eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
+  font-size: 0.72rem;
+  color: #ffca67;
+  font-weight: 700;
+}
+
+.nav {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+  margin-top: 0.5rem;
+}
+
+.nav a {
+  color: #f4f2ea;
+  text-decoration: none;
+  padding: 1rem 1.1rem;
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  transition:
+    transform 0.2s ease,
+    border-color 0.2s ease,
+    background 0.2s ease,
+    box-shadow 0.2s ease;
+  font-size: 1.03rem;
+}
+
+.nav a:hover,
+.nav a.active {
+  transform: translateX(4px);
+  border-color: rgba(255, 202, 103, 0.65);
+  background: linear-gradient(135deg, rgba(255, 202, 103, 0.18), rgba(255, 255, 255, 0.08));
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.08);
+}
+
+.profile {
+  margin-top: auto;
+  padding: 1.15rem;
+  border-radius: 22px;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.09), rgba(255, 255, 255, 0.05));
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.profile strong,
+.profile span {
+  display: block;
+}
+
+.ghost {
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  background: rgba(255, 255, 255, 0.04);
+  color: inherit;
+  border-radius: 12px;
+  padding: 0.8rem 1rem;
+  cursor: pointer;
+}
+
+.content {
+  padding: 2rem 2.2rem;
+  max-width: 1520px;
+}
+
+@media (max-width: 960px) {
+  .shell {
+    grid-template-columns: 1fr;
+  }
+
+  .sidebar {
+    padding: 1.5rem;
+  }
+
+  .brand h1 {
+    font-size: 2.4rem;
+  }
+}

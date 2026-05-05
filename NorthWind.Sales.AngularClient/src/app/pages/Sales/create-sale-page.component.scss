@@ -1,0 +1,775 @@
+@use '../shared-page';
+
+/* ================= CONTENEDOR ================= */
+
+.sale-form-panel {
+  max-width: 1100px;
+}
+
+.sale-form {
+  gap: 1.2rem;
+}
+
+.validation-summary {
+  margin-bottom: 0.25rem;
+}
+
+/* ================= GRID PRINCIPAL ================= */
+
+.three-columns {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+}
+
+/* ================= VALIDACIONES ================= */
+
+label {
+  display: flex;
+  flex-direction: column;
+}
+
+.error {
+  height: 16px;
+  font-size: 11px;
+  font-weight: 500;
+  color: #e53935;
+  display: flex;
+  align-items: center;
+}
+
+/* INPUT ERROR */
+input.ng-invalid.ng-touched,
+input.ng-invalid.ng-dirty {
+  border: 1px solid #e53935;
+  background: #fff5f5;
+}
+
+/* ================= DETALLE ================= */
+
+.details {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.col-price {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+  justify-self: end;   /* 👈 CLAVE */
+}
+
+.col-qty {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+  justify-self: end;   /* 👈 CLAVE */
+}
+
+.detail-row.header {
+  font-weight: 700;
+  font-size: 0.9rem;
+}
+
+
+/* ================= BOTONES ================= */
+
+.inline-actions {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+/* ================= PRODUCTO SELECCIONADO ================= */
+
+.selected-product {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1fr auto;
+  gap: 10px;
+  margin: 15px 0;
+  align-items: end;
+}
+
+.field {
+  display: grid;
+  grid-template-rows: 18px 36px 16px; /* 🔥 alturas FIJAS */
+}
+
+.field label {
+  font-size: 0.8rem;
+  color: #555;
+  font-weight: 600;
+}
+
+.field input {
+  height: 36px;
+  padding: 8px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+.field.has-error input {
+  border: 1px solid #e53935;
+  background: #fff5f5;
+}
+
+/* BOTÓN AGREGAR */
+.button-field {
+  display: grid;
+  grid-template-rows: 18px 36px 16px; /* igual que inputs */
+}
+
+.button-field button {
+  height: 36px;
+  width: 100%;
+  border-radius: 8px;
+  background: #1f5e4e;
+  color: white;
+  border: none;
+  cursor: pointer;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  align-self: start; /* 🔥 ESTA ES LA CLAVE */
+}
+
+.button-field button:hover {
+  background: #174a3d;
+}
+
+/* ================= TOTAL ================= */
+
+.total-box {
+  margin-left: auto;
+  font-weight: bold;
+  padding: 0.5rem 1rem;
+  background: #f5f7fa;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+}
+
+.total-box span {
+  margin-right: 0.5rem;
+  font-size: 1.1rem;
+  color: #555;
+}
+
+.total-box strong {
+  font-size: 1.8rem;
+  color: #2c3e50;
+}
+
+/* ================= MODAL ================= */
+
+.modal-backdrop {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.6);
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  z-index: 9999;
+}
+
+.modal {
+  background: #fff;
+  border-radius: 12px;
+  padding: 20px;
+
+  width: 850px;
+  max-width: 95%;
+  max-height: 85vh;
+
+  overflow-y: auto;
+
+  box-shadow: 0 20px 60px rgba(0,0,0,0.4);
+}
+
+/* ================= TABLA (GENÉRICA) ================= */
+
+.product-table {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+/* 🔥 BASE ROW */
+.product-row {
+  display: grid;
+  align-items: center;
+  padding: 12px 15px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+  background: #f9f9f9;
+  transition: 0.2s;
+  gap: 10px;
+}
+
+/* HEADER */
+.product-row.header {
+  grid-template-columns: 80px 1fr 120px 100px;
+  background: transparent;
+  border: none;
+  font-weight: 700;
+}
+
+.product-row.selectable-row {
+  grid-template-columns: 80px 1fr 120px 100px;
+}
+
+/* ================= VARIANTES ================= */
+
+
+.product-row.disabled {
+  opacity: 0.5;
+  pointer-events: none;
+}
+
+/* 👉 CUSTOMERS (4 columnas sin botón) */
+.product-row.customer {
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+}
+
+/* ================= INTERACCIÓN ================= */
+
+.selectable-row {
+  cursor: pointer;
+}
+
+.selectable-row:hover {
+  background: #eeeeee;
+}
+
+/* 🔥 seleccionado */
+.selectable-row.active {
+  background-color: #dff3ea;
+  border-left: 4px solid #2e7d5b;
+}
+
+/* ================= TEXTO ================= */
+
+.name {
+  font-weight: 500;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.price {
+  color: #444;
+}
+
+.stock {
+  font-size: 0.9rem;
+  color: #666;
+}
+
+/* ================= BOTÓN SELECT ================= */
+
+.btn-select {
+  padding: 6px 14px;
+  font-size: 0.85rem;
+  border-radius: 8px;
+  background: #1f5e4e;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.btn-select:hover {
+  background: #174a3d;
+}
+
+.btn-select:disabled {
+  background: #aaa;
+  cursor: not-allowed;
+}
+
+/* ================= MODAL ERROR ================= */
+
+.modal-error {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  width: 350px;
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+
+.modal-error h3 {
+  color: #d32f2f;
+}
+
+.modal-error button {
+  margin-top: 15px;
+  padding: 8px 16px;
+  border: none;
+  background: #d32f2f;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 900px) {
+  .three-columns,
+  .detail-row,
+  .selected-product {
+    grid-template-columns: 1fr;
+  }
+
+  .product-row.product,
+  .product-row.customer {
+    grid-template-columns: 1fr;
+    gap: 5px;
+  }
+
+
+
+
+
+
+/* HOVER */
+.selectable-row {
+  cursor: pointer;
+}
+
+.selectable-row:hover {
+  background: #eee;
+}
+
+/* SELECCIONADO */
+.selectable-row.active {
+  background-color: #dff3ea;
+  border-left: 4px solid #2e7d5b;
+}
+
+
+
+}
+
+/* ================= CUSTOMER TABLE ================= */
+
+
+.customer-row span {
+  display: block;
+}
+
+.customer-table {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.customer-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  align-items: center;
+
+  padding: 12px 15px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+
+  background: #f9f9f9;
+  transition: 0.2s;
+}
+
+.customer-row.header {
+  background: transparent;
+  border: none;
+  font-weight: 700;
+  color: #333;
+}
+
+/* HEADER */
+.customer-row.header {
+  background: transparent;
+  border: none;
+  font-weight: 700;
+  color: #333;
+}
+
+.customer-row-top {
+  display: grid;
+  grid-template-columns: 1fr 2fr auto;
+  gap: 12px;
+  align-items: end;
+}
+
+.customer-row-top label {
+  display: flex;
+  flex-direction: column;
+}
+
+.button-search {
+  display: grid;
+  grid-template-rows: 18px 36px 16px;
+  align-self: start; /* 🔥 SUBE TODO EL BLOQUE */
+}
+.button-search button {
+    align-self: start;   
+ margin-top: 8px;
+  height: 36px;
+  width: 140px;;
+  border-radius: 8px;
+  background: #1f5e4e;
+  color: white;
+  border: none;
+  cursor: pointer;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  align-self: start; /* 🔥 CLAVE para subirlo */
+}
+
+.btn-search:hover {
+  background: #174a3d;
+}
+
+
+
+
+
+.form-layout {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* FILAS */
+.row {
+  display: grid;
+  gap: 12px;
+  align-items: end;
+}
+
+/* 🔥 FILA 1 */
+.row-top {
+  grid-template-columns: 1.5fr 2.5fr 2.5fr auto;
+  align-items: end; /* 🔥 ESTO ES CLAVE */
+}
+
+.row-bottom {
+  grid-template-columns: 1.5fr 1.5fr 3fr 1.2fr;
+}
+
+/* LABELS */
+.row label {
+  display: grid;
+  grid-template-rows: auto 36px 16px;
+}
+
+
+
+
+
+#postalFix {
+  text-align: right;
+  direction: ltr;
+}
+
+.detail-row {
+  display: grid;
+ grid-template-columns: 60px 1fr 90px 110px 100px;// 🔥 ajustado
+  align-items: center;
+
+  padding: 6px 8px;   // 🔥 menos alto
+  font-size: 13px;    // 🔥 más compacto
+  gap: 6px;
+
+  border-bottom: 1px solid #eee;
+}
+
+.selectable-row {
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.selectable-row:hover {
+  background: #f5f5f5;
+}
+
+.selectable-row.active {
+  background: #dbeafe;
+}
+
+.details-container {
+  margin-top: 10px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+/* 🔥 altura aprox de 3 filas */
+.details-scroll {
+  height: 180px;     
+  overflow-y: auto;
+}
+
+
+/* 🔥 CONTENEDOR DE BOTONES EN FILA */
+.modal-actions.horizontal {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+/* 🔥 BOTONES BASE */
+.modal-actions .btn {
+  flex: 1;
+  padding: 8px 10px;
+  font-size: 13px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+/* 🎨 ESTILOS */
+.btn.primary {
+  background: #2e6f57;
+  color: white;
+}
+
+.btn.primary:hover {
+  background: #245a47;
+}
+
+.btn.secondary {
+  background: #b0b0b0; 
+  color: #222;
+}
+
+.btn.secondary:hover {
+  background: #cfcfcf;
+}
+
+.btn.danger {
+  background: #d9534f;
+  color: white;
+}
+
+.btn.danger:hover {
+  background: #c9302c;
+}
+
+.modal-backdrop {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.4);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 999;
+}
+
+/* ================= DRAFTS MODAL ================= */
+
+.draft-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+/* 🔥 cada borrador como fila tipo tabla */
+.draft-item {
+  display: grid;
+  grid-template-columns: 120px 1fr 1fr 120px 180px; /* 👈 controla ancho */
+  align-items: center;
+
+  padding: 12px 15px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+
+  background: #f9f9f9;
+  transition: 0.2s;
+  cursor: pointer;
+
+  white-space: nowrap; /* 🔥 evita salto de línea */
+}
+
+/* hover igual a los otros modales */
+.draft-item:hover {
+  background: #eeeeee;
+}
+
+/* activo (cuando haces click opcional) */
+.draft-item:active {
+  background: #dff3ea;
+  border-left: 4px solid #2e7d5b;
+}
+
+/* texto */
+.draft-item span {
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* botón cerrar estilo consistente */
+.modal button {
+  margin-top: 15px;
+  padding: 8px 16px;
+  border-radius: 8px;
+  border: none;
+  background: #1f5e4e;
+  color: white;
+  cursor: pointer;
+}
+
+.modal button:hover {
+  background: #174a3d;
+}
+
+/* 🔥 BOTONES INFERIOR DERECHA */
+.bottom-actions {
+  display: flex;
+  justify-content: flex-end; /* 👉 los manda a la derecha */
+  gap: 10px;                 /* 👉 espacio entre botones */
+  margin-top: 20px;
+}
+
+/* opcional: tamaños consistentes */
+.bottom-actions .btn {
+  padding: 8px 14px;
+  font-size: 13px;
+  border-radius: 8px;
+}
+
+.section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.sale-info {
+  text-align: right;
+}
+
+.sale-number {
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.sale-date {
+  font-size: 16px;
+  color: #666;
+}
+
+.modal-pagination {
+  display: flex;
+  justify-content: center;
+  gap: 6px;
+  margin-top: 15px;
+}
+
+.page-btn {
+  min-width: 34px;
+  height: 34px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  background: #f9f9f9;
+  cursor: pointer;
+  transition: 0.2s;
+  font-size: 13px;
+}
+
+.page-btn:hover {
+  background: #eee;
+}
+
+.page-btn.active {
+  background: #2e7d5b;
+  color: white;
+  border-color: #2e7d5b;
+}
+
+.page-btn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.col-qty {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+  justify-self: stretch;   /* 👈 ya no lo empuja al extremo */
+  padding-right: 12px;     /* 👈 lo separa bonito */
+}
+
+.detail-row.header span:nth-child(4) {
+  text-align: right;
+  padding-right: 6px; /* ajusta (6px–10px) */
+}
+
+.detail-row.header span:nth-child(3) {
+  text-align: right;
+  padding-right: 6px; /* ajústalo a tu gusto */
+}
+
+.inline-actions {
+  display: flex;
+  align-items: flex-end;
+  gap: 12px;
+}
+
+/* BOTONES: no crecen */
+.inline-actions button {
+  width: auto;
+  white-space: nowrap;
+}
+
+/* IVA compacto */
+.iva-field {
+  display: flex;
+  flex-direction: column;
+  justify-content: end;
+  min-width: 90px;
+}
+.right-summary {
+  margin-left: auto; /* 👈 empuja TODO a la derecha */
+  display: flex;
+  align-items: flex-end;
+  gap: 10px; /* 👈 espacio entre IVA y TOTAL */
+}
+
+.iva-box {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  min-width: 80px;
+}
+
+/* 🔥 CLAVE: quita el grid rígido SOLO para este campo */
+.inline-actions .field {
+  grid-template-rows: auto;
+}
+
+/* TOTAL: aislado completamente */
+.total-box {
+  justify-self: end;   /* 🔥 lo manda a la derecha */
+  min-width: 180px;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  background: #f9f9f9;
+}
+
+/* Evita que empuje a otros */
+.total-box div,
+.total-box strong {
+  white-space: nowrap;
+}

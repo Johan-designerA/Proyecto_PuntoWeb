@@ -11,3 +11,16 @@ C:\Users\user\OneDrive\Documentos\Deberes de Diseño Web\NorthWind\NorthWind.Val
 C:\Users\user\OneDrive\Documentos\Deberes de Diseño Web\NorthWind\NorthWind.Validation.Entities\obj\Release\net8.0\refint\NorthWind.Validation.Entities.dll
 C:\Users\user\OneDrive\Documentos\Deberes de Diseño Web\NorthWind\NorthWind.Validation.Entities\obj\Release\net8.0\NorthWind.Validation.Entities.pdb
 C:\Users\user\OneDrive\Documentos\Deberes de Diseño Web\NorthWind\NorthWind.Validation.Entities\obj\Release\net8.0\ref\NorthWind.Validation.Entities.dll
+C:\MOVILES\APLICACIONES_MOVILES\JohanAngular\NorthWindAngular\NorthWind.Validation.Entities\bin\Release\net8.0\NorthWind.Validation.Entities.deps.json
+C:\MOVILES\APLICACIONES_MOVILES\JohanAngular\NorthWindAngular\NorthWind.Validation.Entities\bin\Release\net8.0\NorthWind.Validation.Entities.dll
+C:\MOVILES\APLICACIONES_MOVILES\JohanAngular\NorthWindAngular\NorthWind.Validation.Entities\bin\Release\net8.0\NorthWind.Validation.Entities.pdb
+C:\MOVILES\APLICACIONES_MOVILES\JohanAngular\NorthWindAngular\NorthWind.Validation.Entities\obj\Release\net8.0\NorthWind.Validation.Entities.csproj.AssemblyReference.cache
+C:\MOVILES\APLICACIONES_MOVILES\JohanAngular\NorthWindAngular\NorthWind.Validation.Entities\obj\Release\net8.0\NorthWind.Validation.Entities.GeneratedMSBuildEditorConfig.editorconfig
+C:\MOVILES\APLICACIONES_MOVILES\JohanAngular\NorthWindAngular\NorthWind.Validation.Entities\obj\Release\net8.0\NorthWind.Validation.Entities.AssemblyInfoInputs.cache
+C:\MOVILES\APLICACIONES_MOVILES\JohanAngular\NorthWindAngular\NorthWind.Validation.Entities\obj\Release\net8.0\NorthWind.Validation.Entities.AssemblyInfo.cs
+C:\MOVILES\APLICACIONES_MOVILES\JohanAngular\NorthWindAngular\NorthWind.Validation.Entities\obj\Release\net8.0\NorthWind.Validation.Entities.csproj.CoreCompileInputs.cache
+C:\MOVILES\APLICACIONES_MOVILES\JohanAngular\NorthWindAngular\NorthWind.Validation.Entities\obj\Release\net8.0\NorthWind.Validation.Entities.sourcelink.json
+C:\MOVILES\APLICACIONES_MOVILES\JohanAngular\NorthWindAngular\NorthWind.Validation.Entities\obj\Release\net8.0\NorthWind.Validation.Entities.dll
+C:\MOVILES\APLICACIONES_MOVILES\JohanAngular\NorthWindAngular\NorthWind.Validation.Entities\obj\Release\net8.0\refint\NorthWind.Validation.Entities.dll
+C:\MOVILES\APLICACIONES_MOVILES\JohanAngular\NorthWindAngular\NorthWind.Validation.Entities\obj\Release\net8.0\NorthWind.Validation.Entities.pdb
+C:\MOVILES\APLICACIONES_MOVILES\JohanAngular\NorthWindAngular\NorthWind.Validation.Entities\obj\Release\net8.0\ref\NorthWind.Validation.Entities.dll

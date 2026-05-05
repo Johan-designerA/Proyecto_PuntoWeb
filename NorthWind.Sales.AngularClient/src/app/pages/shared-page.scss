@@ -1,0 +1,232 @@
+.page-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.45fr) minmax(360px, 440px);
+  gap: 1.7rem;
+}
+
+.panel {
+  background:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.97), rgba(252, 250, 245, 0.94));
+  border: 1px solid rgba(23, 52, 46, 0.08);
+  border-radius: 30px;
+  padding: 1.6rem;
+  box-shadow: var(--shadow-md);
+  backdrop-filter: blur(14px);
+}
+
+.stretch {
+  min-height: 620px;
+}
+
+.section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: start;
+  gap: 1.1rem;
+  margin-bottom: 1.4rem;
+}
+
+.section-header.compact {
+  align-items: center;
+}
+
+.section-header h2 {
+  margin: 0.25rem 0 0;
+  font-size: 2rem;
+  letter-spacing: -0.04em;
+}
+
+.section-tag {
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
+  font-size: 0.72rem;
+  color: var(--accent);
+  font-weight: 700;
+}
+
+.search-row {
+  display: flex;
+  gap: 0.85rem;
+  align-items: center;
+  width: 100%;
+}
+
+.search-row input {
+  min-width: 0;
+  flex: 1 1 auto;
+}
+
+.table-shell {
+  overflow: auto;
+  margin-bottom: 1rem;
+  border: 1px solid rgba(23, 52, 46, 0.06);
+  border-radius: 22px;
+  background: rgba(255, 255, 255, 0.65);
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th,
+td {
+  padding: 1rem 0.85rem;
+  border-bottom: 1px solid rgba(23, 52, 46, 0.08);
+  text-align: left;
+}
+
+th {
+  color: #5c6d68;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  background: rgba(25, 73, 62, 0.03);
+}
+
+.actions {
+  text-align: right;
+  white-space: nowrap;
+}
+
+.link {
+  border: none;
+  background: transparent;
+  color: var(--primary);
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.link.danger {
+  color: var(--danger);
+}
+
+.form-grid {
+  display: grid;
+  gap: 1.1rem;
+}
+
+.field-stack {
+  display: grid;
+  gap: 0.35rem;
+}
+
+label {
+  display: grid;
+  gap: 0.5rem;
+  font-weight: 600;
+  color: var(--text);
+}
+
+input,
+select {
+  border: 1px solid rgba(23, 52, 46, 0.14);
+  border-radius: 18px;
+  padding: 0.95rem 1rem;
+  background: rgba(255, 255, 255, 0.92);
+  color: var(--text);
+  transition: border-color 0.2s ease, box-shadow 0.2s ease, transform 0.2s ease;
+}
+
+input.invalid,
+select.invalid {
+  border-color: #dc2626;
+  box-shadow: 0 0 0 3px rgba(220, 38, 38, 0.12);
+}
+
+button {
+  border: none;
+  border-radius: 18px;
+  padding: 0.95rem 1.2rem;
+  background: linear-gradient(135deg, var(--primary), #2a6856);
+  color: #f4f2ea;
+  cursor: pointer;
+  font-weight: 700;
+  box-shadow: 0 14px 30px rgba(25, 73, 62, 0.16);
+  transition: transform 0.2s ease, box-shadow 0.2s ease, filter 0.2s ease;
+}
+
+.ghost {
+  background: linear-gradient(180deg, #eef4ef, #e4ece5);
+  color: var(--primary);
+  box-shadow: none;
+}
+
+.errors {
+  margin: 0;
+  padding: 0.95rem 1rem 0.95rem 2rem;
+  color: var(--danger);
+  background: rgba(180, 72, 63, 0.08);
+  border: 1px solid rgba(180, 72, 63, 0.12);
+  border-radius: 18px;
+}
+
+.validation-summary {
+  margin-bottom: 0.35rem;
+}
+
+.field-error {
+  display: block;
+  color: var(--danger);
+  font-size: 0.84rem;
+  font-weight: 600;
+  line-height: 1.35;
+  margin-top: 0.15rem;
+}
+
+.info,
+.empty-state {
+  color: #466459;
+  background: rgba(42, 104, 86, 0.08);
+  border: 1px solid rgba(42, 104, 86, 0.09);
+  border-radius: 18px;
+  padding: 0.95rem 1rem;
+}
+
+input:focus,
+select:focus,
+button:hover {
+  outline: none;
+}
+
+input:focus,
+select:focus {
+  border-color: rgba(216, 138, 43, 0.7);
+  box-shadow: 0 0 0 4px rgba(216, 138, 43, 0.12);
+  transform: translateY(-1px);
+}
+
+button:hover {
+  transform: translateY(-1px);
+  filter: saturate(1.02);
+}
+
+tbody tr {
+  transition: background 0.18s ease;
+}
+
+tbody tr:hover {
+  background: rgba(25, 73, 62, 0.03);
+}
+
+@media (max-width: 1180px) {
+  .page-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 680px) {
+  .search-row {
+    width: 100%;
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .search-row input {
+    min-width: 0;
+  }
+
+  .section-header h2 {
+    font-size: 1.65rem;
+  }
+}

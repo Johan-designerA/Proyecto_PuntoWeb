@@ -11,6 +11,12 @@ public interface INorthWindSalesCommandDataContext
     Task AddOrderAsync(Order order);
     // Insertar el detalle de la orden
     Task AddOrderDetailsAsync(IEnumerable<Entities.OrderDetail> orderDetails);
+    Task AddCustomerAsync(Customer customer);
+    Task<Customer?> GetCustomerByIdAsync(string customerId);
+    void RemoveCustomer(Customer customer);
+    Task AddProductAsync(Product product);
+    Task<Product?> GetProductByIdAsync(int productId);
+    void RemoveProduct(Product product);
     // Guardar los cambios en la fuente de datos
     Task SaveChangesAsync();
 }

@@ -1,0 +1,109 @@
+.auth-page {
+  min-height: 100vh;
+  padding: 2rem;
+  display: grid;
+  grid-template-columns: 1.2fr minmax(320px, 430px);
+  gap: 2rem;
+  align-items: center;
+}
+
+.hero {
+  padding: 3rem;
+}
+
+.hero h1 {
+  font-size: clamp(2.4rem, 4vw, 4.6rem);
+  line-height: 0.95;
+  margin: 1rem 0;
+}
+
+.hero p {
+  max-width: 32rem;
+  color: #4b5f59;
+  font-size: 1.05rem;
+}
+
+.badge {
+  display: inline-block;
+  padding: 0.5rem 0.8rem;
+  border-radius: 999px;
+  background: #f8cf71;
+  color: #16322b;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  font-size: 0.75rem;
+}
+
+.auth-card {
+  background: rgba(255, 255, 255, 0.9);
+  border: 1px solid rgba(22, 50, 43, 0.08);
+  box-shadow: 0 24px 70px rgba(11, 33, 29, 0.15);
+  backdrop-filter: blur(18px);
+  border-radius: 28px;
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.heading h2 {
+  margin: 0;
+}
+
+.heading p,
+.link-text {
+  color: #647670;
+}
+
+label {
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+  font-weight: 600;
+}
+
+.field-error {
+  color: #b4483f;
+  font-size: 0.86rem;
+  font-weight: 600;
+}
+
+input {
+  border: 1px solid #c7d3ce;
+  border-radius: 14px;
+  padding: 0.95rem 1rem;
+  font: inherit;
+}
+
+button {
+  border: none;
+  border-radius: 16px;
+  padding: 1rem 1.2rem;
+  background: linear-gradient(135deg, #16322b, #2d6f5e);
+  color: #f4f2ea;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.errors {
+  margin: 0;
+  padding-left: 1rem;
+  color: #a33f31;
+}
+
+.link-text a {
+  color: #16322b;
+  font-weight: 700;
+}
+
+@media (max-width: 960px) {
+  .auth-page {
+    grid-template-columns: 1fr;
+  }
+
+  .hero {
+    padding: 1rem 0;
+  }
+}

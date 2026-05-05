@@ -1,0 +1,202 @@
+@use '../shared-page';
+
+.sales-layout {
+  display: grid;
+  grid-template-columns: 440px minmax(0, 1fr);
+  gap: 1.7rem;
+}
+
+.sales-header {
+  margin-bottom: 0.9rem;
+}
+
+.sales-heading h2 {
+  color: #111111;
+}
+
+.sales-search-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 0.85rem;
+  align-items: center;
+  margin-bottom: 1.3rem;
+}
+
+.sales-search-row input {
+  width: 100%;
+}
+
+.sales-list {
+  display: grid;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.sale-card {
+  text-align: left;
+  border: 1px solid rgba(25, 73, 62, 0.12);
+  border-radius: 24px;
+  padding: 1.15rem 1.15rem 1.05rem;
+  background: linear-gradient(180deg, #ffffff, #fbfaf6);
+  cursor: pointer;
+  box-shadow: 0 12px 24px rgba(20, 31, 28, 0.05);
+  transition:
+    transform 0.2s ease,
+    border-color 0.2s ease,
+    box-shadow 0.2s ease,
+    background 0.2s ease;
+  color: #111111;
+}
+
+.sale-card.active {
+  border-color: rgba(216, 138, 43, 0.8);
+  background:
+    radial-gradient(circle at top right, rgba(245, 198, 111, 0.18), transparent 28%),
+    linear-gradient(180deg, #fffdf7, #f7fbf8);
+  box-shadow: 0 24px 40px rgba(29, 58, 49, 0.11);
+}
+
+.sale-card h3 {
+  margin: 0.7rem 0 0.45rem;
+  font-size: 1.6rem;
+  letter-spacing: -0.04em;
+  color: #111111;
+  font-weight: 800;
+}
+
+.sale-card p {
+  margin: 0;
+  color: #111111;
+  font-size: 1.05rem;
+  font-weight: 700;
+}
+
+.sale-card__top,
+.sale-card__bottom,
+.detail-summary {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.sale-card__top {
+  color: #111111;
+  font-weight: 800;
+}
+
+.sale-card__top span {
+  color: #111111;
+}
+
+.sale-card__bottom {
+  margin-top: 1rem;
+  align-items: center;
+  color: #111111;
+  font-weight: 700;
+}
+
+.sale-card__bottom strong {
+  color: #111111;
+  font-size: 1.35rem;
+}
+
+.sale-card:hover {
+  transform: translateY(-2px);
+  border-color: rgba(25, 73, 62, 0.24);
+  box-shadow: 0 18px 36px rgba(29, 58, 49, 0.1);
+}
+
+.detail-panel {
+  min-height: 640px;
+}
+
+.detail-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1.4rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid rgba(23, 52, 46, 0.08);
+}
+
+.detail-header h2 {
+  margin: 0.35rem 0 0;
+  font-size: 2.45rem;
+  letter-spacing: -0.05em;
+  color: #111111;
+}
+
+.detail-header strong {
+  font-size: 2rem;
+  color: #111111;
+}
+
+.detail-summary {
+  flex-wrap: wrap;
+  margin-bottom: 1.35rem;
+  gap: 1.2rem;
+}
+
+.detail-summary div {
+  min-width: 190px;
+  display: grid;
+  gap: 0.35rem;
+  padding: 0.9rem 1rem;
+  border-radius: 20px;
+  background: rgba(25, 73, 62, 0.04);
+  border: 1px solid rgba(25, 73, 62, 0.05);
+}
+
+.detail-summary span {
+  color: #4b4b4b;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+}
+
+.detail-summary strong {
+  font-size: 1.05rem;
+  color: #111111;
+}
+
+:host ::ng-deep .detail-panel .table-shell {
+  border-radius: 24px;
+}
+
+:host ::ng-deep .detail-panel th,
+:host ::ng-deep .detail-panel td {
+  color: #111111;
+}
+
+:host ::ng-deep .detail-panel th {
+  background: transparent;
+}
+
+@media (max-width: 1080px) {
+  .sales-layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .sales-search-row {
+    grid-template-columns: 1fr;
+  }
+}
+
+.detail-total-box {
+  display: flex;
+  flex-direction: column; /* 🔥 esto hace que sea vertical */
+  align-items: flex-end;  /* lo alinea a la derecha */
+  gap: 8px;
+}
+
+.print-btn {
+  width: 140px; /* opcional, para que se vea más bonito */
+}
+
+.text-right {
+  text-align: right;
+  font-variant-numeric: tabular-nums; /* 🔥 opcional pero PRO */
+}

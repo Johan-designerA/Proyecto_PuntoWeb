@@ -7,9 +7,10 @@ internal class NorthWindContext: DbContext
     protected override void OnConfiguring(DbContextOptionsBuilder optionsBuilder)
     {
         //optionsBuilder.UseSqlServer("Server=pc07; DataBase=NorthWindDB; User=sa; Password=sa;");
-        optionsBuilder.UseSqlServer("Server=localhost\\SQLEXPRESS;Database=NorthWindDB;Trusted_Connection=True;TrustServerCertificate=True;");
+        optionsBuilder.UseSqlServer("Server=(localdb)\\MSSQLLocalDB;Database=NorthWindDB;Trusted_Connection=True;TrustServerCertificate=True;");
         //base.OnConfiguring(optionsBuilder);
     }
+
 
     public DbSet<Order> Orders { get; set; }
     public DbSet<Repositories.Entities.OrderDetail> OrderDetails { get; set; }

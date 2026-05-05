@@ -1,0 +1,42 @@
+<section class="auth-page">
+  <div class="hero">
+    <span class="badge">Angular + NorthWind</span>
+    <h1>Ventas claras, rapidas y listas para crecer</h1>
+    <p>Inicia sesion para administrar clientes, productos y ventas desde una sola interfaz.</p>
+  </div>
+
+  <form class="auth-card" [formGroup]="form" (ngSubmit)="submit()">
+    <div class="heading">
+      <h2>Iniciar sesion</h2>
+      <p>Usa tu cuenta existente para entrar al panel.</p>
+    </div>
+
+    <label>
+      <span>Correo</span>
+      <input type="email" formControlName="email" maxlength="30" placeholder="usuario@empresa.com"
+        (keydown)="blockSpace($event)" (input)="removeSpaces('email', $event)" />
+        
+      <small class="field-error" *ngFor="let error of fieldErrors('email')">{{ error }}</small>
+    </label>
+
+    <label>
+      <span>Contraseña</span>
+      <input type="password" formControlName="password" maxlength="20"placeholder="Tu contrasena" />
+      <small class="field-error" *ngFor="let error of fieldErrors('password')">{{ error }}</small>
+    </label>
+
+    <ul class="errors" *ngIf="errors.length > 0">
+      <li *ngFor="let error of errors">{{ error }}</li>
+    </ul>
+
+    <button type="submit" [disabled]="loading">
+      {{ loading ? 'Ingresando...' : 'Entrar' }}
+    </button>
+
+    <!-- <p class="link-text">
+      ¿No tienes cuenta?
+      <a routerLink="/register">Crear cuenta</a>
+    </p> -->
+
+  </form>
+</section>

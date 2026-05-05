@@ -1,0 +1,141 @@
+<section class="page-grid">
+  <article class="panel stretch">
+    <header class="section-header">
+      <div>
+        <span class="section-tag">Catalogo</span>
+        <h2>Clientes</h2>
+      </div>
+
+      <form [formGroup]="searchForm" class="search-row">
+
+        <select formControlName="field">
+          <option *ngFor="let option of filterOptions" [value]="option.value">
+            {{ option.label }}
+          </option>
+        </select>
+
+        <input type="text" formControlName="value" placeholder="Buscar..." />
+
+      </form>
+    </header>
+
+    <div class="table-shell" *ngIf="!loading; else loadingTpl">
+      <table>
+        <thead>
+          <tr>
+            <th>Código</th>
+            <th>Nombre</th>
+            <th>Apellido</th>
+            <th>Saldo</th>
+            <th></th>
+          </tr>
+        </thead>
+
+        <tbody>
+          <tr *ngFor="let customer of customers">
+            <td>{{ customer.id }}</td>
+            <td>{{ customer.name }}</td>
+            <td>{{ customer.lastName }}</td>
+            <td>{{ customer.currentBalance | currency:'USD' }}</td>
+
+            <td class="actions">
+              <button type="button" class="link" (click)="startEdit(customer)">Editar</button>
+              <button type="button" class="link danger" (click)="remove(customer)">Eliminar</button>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <app-pagination [pageNumber]="pageNumber" [totalPages]="totalPages" [totalCount]="totalCount"
+      (pageChange)="loadCustomers($event)" />
+  </article>
+
+  <article class="panel">
+    <header class="section-header compact">
+      <div>
+        <span class="section-tag">{{ editing ? 'Edicion' : 'Nuevo' }}</span>
+        <h2>{{ editing ? 'Editar cliente' : 'Crear cliente' }}</h2>
+      </div>
+
+    </header>
+
+    <form class="form-grid" [formGroup]="form" (ngSubmit)="submit()">
+
+      <label>
+        <span>Codigo</span>
+        <input type="text" formControlName="id" maxlength="5" (keydown)="blockSpace($event)"
+          (input)="onlyLettersUppercase($event, 'id')" (input)="removeSpaces('id', $event)" />
+
+
+        <small class="field-error" *ngFor="let error of fieldErrors('id')">
+          {{ error }}
+        </small>
+      </label>
+
+      <label>
+        <span>Nombre</span>
+        <input type="text" formControlName="name" maxlength="40" (keydown)="blockNameInvalidKeys($event)"
+          (keydown)="blockSpace($event)" (input)="onlyLettersUppercase($event, 'name')"
+          (input)="removeSpaces('name', $event)" />
+
+
+        <small class="field-error" *ngFor="let error of fieldErrors('name')">
+          {{ error }}
+        </small>
+      </label>
+      <label>
+        <span>Apellido</span>
+        <input type="text" formControlName="lastName" maxlength="40" (keydown)="blockNameInvalidKeys($event)"
+          (keydown)="blockSpace($event)" (input)="onlyLettersUppercase($event, 'lastName')"
+          (input)="removeSpaces('lastName', $event)" />
+
+        <small class="field-error" *ngFor="let error of fieldErrors('lastName')">
+          {{ error }}
+        </small>
+      </label>
+
+      <label>
+        <span>Saldo actual</span>
+
+        <input type="text" inputmode="decimal" formControlName="currentBalance"
+        style="text-align: right; font-variant-numeric: tabular-nums;"
+          (keydown)="blockNegativeAndInvalid($event)" (keydown)="blockSpace($event)"
+          (input)="onlyDecimal($event, 'currentBalance')" />
+
+        <small class="field-error" *ngFor="let error of fieldErrors('currentBalance')">
+          {{ error }}
+        </small>
+      </label>
+
+      <ul class="errors" *ngIf="errors.length > 0">
+        <li *ngFor="let error of errors">{{ error }}</li>
+      </ul>
+
+      <p class="info" *ngIf="infoMessage">{{ infoMessage }}</p>
+
+      <button type="submit" [disabled]="submitting">
+        {{ submitting ? 'Guardando...' : editing ? 'Actualizar' : 'Crear' }}
+      </button>
+    </form>
+  </article>
+</section>
+
+<ng-template #loadingTpl>
+  <p class="empty-state">Cargando customers...</p>
+</ng-template>
+
+<!-- 🔥 MODAL ERROR DELETE -->
+<div *ngIf="showDeleteErrorModal" class="modal-backdrop" (click)="closeDeleteErrorModal()">
+  <div class="modal-error" (click)="$event.stopPropagation()">
+
+    <h3>⚠️ No se puede eliminar</h3>
+
+    <p>{{ deleteErrorMessage }}</p>
+
+    <button (click)="closeDeleteErrorModal()">
+      Aceptar
+    </button>
+
+  </div>
+</div>

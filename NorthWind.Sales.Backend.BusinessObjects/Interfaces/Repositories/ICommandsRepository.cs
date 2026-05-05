@@ -17,6 +17,13 @@ namespace NorthWind.Sales.Backend.BusinessObjects.Interfaces.Repositories;
 public interface ICommandsRepository : IUnitOfWork
 {
     Task CreateOrder(OrderAggregate order);
+
+    Task<CustomerDto> CreateCustomer(SaveCustomerDto customer);
+    Task<bool> UpdateCustomer(string customerId, SaveCustomerDto customer);
+    Task<bool> DeleteCustomer(string customerId);
+    Task<ProductDto> CreateProduct(SaveProductDto product);
+    Task<bool> UpdateProduct(int productId, SaveProductDto product);
+    Task<bool> DeleteProduct(int productId);
     //Task InsertOrder(OrderAggregate order);
     //Task DeleteOrder(int idOrder);
     //Task UpdateOrder(OrderAggregate order);

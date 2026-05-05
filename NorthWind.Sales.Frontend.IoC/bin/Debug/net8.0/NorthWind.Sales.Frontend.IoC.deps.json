@@ -132,7 +132,7 @@
       },
       "Microsoft.Extensions.DependencyInjection/9.0.10": {
         "dependencies": {
-          "Microsoft.Extensions.DependencyInjection.Abstractions": "9.0.10"
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "10.0.2"
         },
         "runtime": {
           "lib/net8.0/Microsoft.Extensions.DependencyInjection.dll": {
@@ -141,11 +141,11 @@
           }
         }
       },
-      "Microsoft.Extensions.DependencyInjection.Abstractions/9.0.10": {
+      "Microsoft.Extensions.DependencyInjection.Abstractions/10.0.2": {
         "runtime": {
           "lib/net8.0/Microsoft.Extensions.DependencyInjection.Abstractions.dll": {
-            "assemblyVersion": "9.0.0.0",
-            "fileVersion": "9.0.1025.47515"
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.225.61305"
           }
         }
       },
@@ -164,7 +164,7 @@
       },
       "Microsoft.Extensions.Diagnostics.Abstractions/9.0.10": {
         "dependencies": {
-          "Microsoft.Extensions.DependencyInjection.Abstractions": "9.0.10",
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "10.0.2",
           "Microsoft.Extensions.Options": "9.0.10",
           "System.Diagnostics.DiagnosticSource": "9.0.10"
         },
@@ -178,7 +178,7 @@
       "Microsoft.Extensions.Http/9.0.10": {
         "dependencies": {
           "Microsoft.Extensions.Configuration.Abstractions": "9.0.10",
-          "Microsoft.Extensions.DependencyInjection.Abstractions": "9.0.10",
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "10.0.2",
           "Microsoft.Extensions.Diagnostics": "9.0.10",
           "Microsoft.Extensions.Logging": "9.0.10",
           "Microsoft.Extensions.Logging.Abstractions": "9.0.10",
@@ -206,7 +206,7 @@
       },
       "Microsoft.Extensions.Logging.Abstractions/9.0.10": {
         "dependencies": {
-          "Microsoft.Extensions.DependencyInjection.Abstractions": "9.0.10",
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "10.0.2",
           "System.Diagnostics.DiagnosticSource": "9.0.10"
         },
         "runtime": {
@@ -218,7 +218,7 @@
       },
       "Microsoft.Extensions.Options/9.0.10": {
         "dependencies": {
-          "Microsoft.Extensions.DependencyInjection.Abstractions": "9.0.10",
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "10.0.2",
           "Microsoft.Extensions.Primitives": "9.0.10"
         },
         "runtime": {
@@ -232,7 +232,7 @@
         "dependencies": {
           "Microsoft.Extensions.Configuration.Abstractions": "9.0.10",
           "Microsoft.Extensions.Configuration.Binder": "9.0.10",
-          "Microsoft.Extensions.DependencyInjection.Abstractions": "9.0.10",
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "10.0.2",
           "Microsoft.Extensions.Options": "9.0.10",
           "Microsoft.Extensions.Primitives": "9.0.10"
         },
@@ -301,32 +301,25 @@
           }
         }
       },
-      "NorthWind.Membership.Entities/1.0.2": {
+      "NorthWind.HttpDelegatingHandlers/1.0.0": {
         "dependencies": {
-          "Microsoft.Extensions.DependencyInjection.Abstractions": "9.0.10",
           "NorthWind.Validation.Entities": "1.0.0"
         },
         "runtime": {
-          "lib/net8.0/NorthWind.Membership.Entities.dll": {
-            "assemblyVersion": "1.0.2.0",
-            "fileVersion": "1.0.2.0"
+          "lib/net8.0/NorthWind.HttpDelegatingHandlers.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
           }
         }
       },
-      "NorthWind.Membership.Frontend.RazorViews/1.0.3": {
+      "NorthWind.Validation.Entities/1.0.0": {
         "dependencies": {
-          "Microsoft.AspNetCore.Components.Authorization": "8.0.23",
-          "Microsoft.AspNetCore.Components.Web": "8.0.22",
-          "Microsoft.Extensions.Http": "9.0.10",
-          "Microsoft.IdentityModel.JsonWebTokens": "8.15.0",
-          "NorthWind.HttpDelegatingHandlers": "1.0.0",
-          "NorthWind.Membership.Entities": "1.0.2",
-          "NorthWind.RazorComponents": "1.0.0"
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "10.0.2"
         },
         "runtime": {
-          "lib/net8.0/NorthWind.Membership.Frontend.RazorViews.dll": {
-            "assemblyVersion": "1.0.3.0",
-            "fileVersion": "1.0.3.0"
+          "lib/net8.0/NorthWind.Validation.Entities.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
           }
         }
       },
@@ -346,14 +339,32 @@
           }
         }
       },
-      "NorthWind.HttpDelegatingHandlers/1.0.0": {
+      "NorthWind.Membership.Entities/1.0.2": {
         "dependencies": {
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "10.0.2",
           "NorthWind.Validation.Entities": "1.0.0"
         },
         "runtime": {
-          "NorthWind.HttpDelegatingHandlers.dll": {
-            "assemblyVersion": "1.0.0.0",
-            "fileVersion": "1.0.0.0"
+          "NorthWind.Membership.Entities.dll": {
+            "assemblyVersion": "1.0.2.0",
+            "fileVersion": "1.0.2.0"
+          }
+        }
+      },
+      "NorthWind.Membership.Frontend.RazorViews/1.0.3": {
+        "dependencies": {
+          "Microsoft.AspNetCore.Components.Authorization": "8.0.23",
+          "Microsoft.AspNetCore.Components.Web": "8.0.22",
+          "Microsoft.Extensions.Http": "9.0.10",
+          "Microsoft.IdentityModel.JsonWebTokens": "8.15.0",
+          "NorthWind.HttpDelegatingHandlers": "1.0.0",
+          "NorthWind.Membership.Entities": "1.0.2",
+          "NorthWind.RazorComponents": "1.0.0"
+        },
+        "runtime": {
+          "NorthWind.Membership.Frontend.RazorViews.dll": {
+            "assemblyVersion": "1.0.3.0",
+            "fileVersion": "1.0.3.0"
           }
         }
       },
@@ -404,7 +415,7 @@
       },
       "NorthWind.Sales.Frontend.WebApiGateways/1.0.0": {
         "dependencies": {
-          "Microsoft.Extensions.DependencyInjection.Abstractions": "9.0.10",
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "10.0.2",
           "Microsoft.Extensions.Http": "9.0.10",
           "NorthWind.HttpDelegatingHandlers": "1.0.0",
           "NorthWind.Sales.Frontend.BusinnessObjects": "1.0.0"
@@ -423,17 +434,6 @@
         },
         "runtime": {
           "NorthWind.Sales.Validators.Entities.dll": {
-            "assemblyVersion": "1.0.0.0",
-            "fileVersion": "1.0.0.0"
-          }
-        }
-      },
-      "NorthWind.Validation.Entities/1.0.0": {
-        "dependencies": {
-          "Microsoft.Extensions.DependencyInjection.Abstractions": "9.0.10"
-        },
-        "runtime": {
-          "NorthWind.Validation.Entities.dll": {
             "assemblyVersion": "1.0.0.0",
             "fileVersion": "1.0.0.0"
           }
@@ -536,12 +536,12 @@
       "path": "microsoft.extensions.dependencyinjection/9.0.10",
       "hashPath": "microsoft.extensions.dependencyinjection.9.0.10.nupkg.sha512"
     },
-    "Microsoft.Extensions.DependencyInjection.Abstractions/9.0.10": {
+    "Microsoft.Extensions.DependencyInjection.Abstractions/10.0.2": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-r9waLiOPe9ZF1PvzUT+RDoHvpMmY8MW+lb4lqjYGObwKpnyPMLI3odVvlmshwuZcdoHynsGWOrCPA0hxZ63lIA==",
-      "path": "microsoft.extensions.dependencyinjection.abstractions/9.0.10",
-      "hashPath": "microsoft.extensions.dependencyinjection.abstractions.9.0.10.nupkg.sha512"
+      "sha512": "sha512-zOIurr59+kUf9vNcsUkCvKWZv+fPosUZXURZesYkJCvl0EzTc9F7maAO4Cd2WEV7ZJJ0AZrFQvuH6Npph9wdBw==",
+      "path": "microsoft.extensions.dependencyinjection.abstractions/10.0.2",
+      "hashPath": "microsoft.extensions.dependencyinjection.abstractions.10.0.2.nupkg.sha512"
     },
     "Microsoft.Extensions.Diagnostics/9.0.10": {
       "type": "package",
@@ -634,19 +634,19 @@
       "path": "microsoft.jsinterop/8.0.22",
       "hashPath": "microsoft.jsinterop.8.0.22.nupkg.sha512"
     },
-    "NorthWind.Membership.Entities/1.0.2": {
+    "NorthWind.HttpDelegatingHandlers/1.0.0": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-bcqNZwVAynXxuuEfGwo/H42n1+8H9qnxcXvSWoKQJMgOo2pOHTbcLnzdCi2Zh1B2HJizK7qTazh1BWHIm2gZLQ==",
-      "path": "northwind.membership.entities/1.0.2",
-      "hashPath": "northwind.membership.entities.1.0.2.nupkg.sha512"
+      "sha512": "sha512-ajOSI1LMYLWpR5Jaap7aKryD0a6P8Kpyj5rtmh+cjPKHW7k10tqek//yhvL58p4cNKucbb9W4aaIIrfJce29dg==",
+      "path": "northwind.httpdelegatinghandlers/1.0.0",
+      "hashPath": "northwind.httpdelegatinghandlers.1.0.0.nupkg.sha512"
     },
-    "NorthWind.Membership.Frontend.RazorViews/1.0.3": {
+    "NorthWind.Validation.Entities/1.0.0": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-AbDoSk+xXXgBLfY6w9BpcF4YGwRblPZBCE6NUGQ0fhFNF+83kmrVimrMpHNMHQQZygK9fCUd7ediFFPIi+kZ6A==",
-      "path": "northwind.membership.frontend.razorviews/1.0.3",
-      "hashPath": "northwind.membership.frontend.razorviews.1.0.3.nupkg.sha512"
+      "sha512": "sha512-xNQUOLkoOTln7zismbSJ61VArdu0xN63htazY68nzt6rGXn65KfYochP7pgPQUu0hK/y7j+Id/eoibgerXD3gQ==",
+      "path": "northwind.validation.entities/1.0.0",
+      "hashPath": "northwind.validation.entities.1.0.0.nupkg.sha512"
     },
     "System.Diagnostics.DiagnosticSource/9.0.10": {
       "type": "package",
@@ -662,7 +662,12 @@
       "path": "system.io.pipelines/8.0.0",
       "hashPath": "system.io.pipelines.8.0.0.nupkg.sha512"
     },
-    "NorthWind.HttpDelegatingHandlers/1.0.0": {
+    "NorthWind.Membership.Entities/1.0.2": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "NorthWind.Membership.Frontend.RazorViews/1.0.3": {
       "type": "project",
       "serviceable": false,
       "sha512": ""
@@ -693,11 +698,6 @@
       "sha512": ""
     },
     "NorthWind.Sales.Validators.Entities/1.0.0": {
-      "type": "project",
-      "serviceable": false,
-      "sha512": ""
-    },
-    "NorthWind.Validation.Entities/1.0.0": {
       "type": "project",
       "serviceable": false,
       "sha512": ""

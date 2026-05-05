@@ -1,0 +1,124 @@
+<section class="sales-layout">
+  <article class="panel">
+    <header class="section-header sales-header">
+      <div class="sales-heading">
+        <span class="section-tag">Ventas</span>
+        <h2>Ver ventas</h2>
+      </div>
+    </header>
+
+    <form [formGroup]="searchForm" (ngSubmit)="loadSales(1)" class="search-row sales-search-row">
+
+      <select formControlName="field">
+        <option *ngFor="let option of filterOptions" [value]="option.value">
+          {{ option.label }}
+        </option>
+      </select>
+
+      <input [type]="isDateField ? 'date' : 'text'" formControlName="value"
+        [placeholder]="isDateField ? 'Selecciona una fecha' : 'Buscar...'" />
+
+    </form>
+
+    <div class="sales-list" *ngIf="!loadingSales; else salesLoadingTpl">
+      <button type="button" class="sale-card" *ngFor="let sale of sales" [class.active]="sale.id === selectedSaleId"
+        (click)="selectSale(sale.id)">
+        <div class="sale-card__top">
+          <strong>#{{ sale.id }}</strong>
+          <span>{{ sale.orderDate | date: 'mediumDate' }}</span>
+        </div>
+        <h3>{{ sale.customerName }} {{ sale.customerLastName }}</h3>
+        <p>{{ sale.shipCity }} · {{ sale.shipCountry }}</p>
+        <div class="sale-card__bottom">
+          <span>{{ sale.totalItems }} items</span>
+          <strong>{{ sale.totalAmount | currency: 'USD' }}</strong>
+        </div>
+      </button>
+    </div>
+
+    <app-pagination [pageNumber]="salesPageNumber" [totalPages]="salesTotalPages" [totalCount]="salesTotalCount"
+      (pageChange)="loadSales($event)" />
+  </article>
+
+  <article class="panel detail-panel">
+    <ng-container *ngIf="selectedSale && !loadingDetail; else detailTpl">
+
+      <header class="detail-header">
+        <div>
+          <span class="section-tag">Detalle</span>
+          <h2>Venta #{{ selectedSale.id }}</h2>
+        </div>
+
+        <!-- 🔥 TOTAL + BOTÓN -->
+        <div class="detail-total-box">
+          <strong>{{ selectedSale.totalAmount | currency: 'USD' }}</strong>
+
+          <button type="button" class="btn primary print-btn" (click)="printInvoiceFromSale()"
+            [disabled]="!selectedSale">
+            Imprimir / PDF
+          </button>
+        </div>
+
+      </header>
+
+      <section class="detail-summary">
+        <div>
+          <span>Cliente</span>
+          <strong>{{ selectedSale.customerName }} {{ selectedSale.customerLastName }}</strong>
+        </div>
+        <div>
+          <span>Codigo</span>
+          <strong>{{ selectedSale.customerId }}</strong>
+        </div>
+        <div>
+          <span>Fecha</span>
+          <strong>{{ selectedSale.orderDate | date: 'medium' }}</strong>
+        </div>
+        <div>
+          <span>Destino</span>
+          <strong>{{ selectedSale.shipCity }}, {{ selectedSale.shipCountry }}</strong>
+        </div>
+      </section>
+
+      <div class="table-shell">
+        <table>
+          <thead>
+            <tr>
+              <th>ID</th>
+              <th>Producto</th>
+              <th class="text-right">Precio</th>
+              <th class="text-right">Cantidad</th>
+              <th class="text-right">Total</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr *ngFor="let detail of selectedSale.details.items">
+              <td>{{ detail.productId }}</td>
+              <td>{{ detail.productName }}</td>
+              <td class="text-right">{{ detail.unitPrice | currency: 'USD' }}</td>
+              <td class="text-right">{{ detail.quantity }}</td>
+              <td class="text-right">{{ detail.lineTotal | currency: 'USD' }}</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <app-pagination [pageNumber]="selectedSale.details.pageNumber" [totalPages]="selectedSale.details.totalPages"
+        [totalCount]="selectedSale.details.totalCount" (pageChange)="loadDetailPage($event)" />
+
+    </ng-container>
+  </article>
+</section>
+
+<ng-template #salesLoadingTpl>
+  <p class="empty-state">Cargando ventas...</p>
+</ng-template>
+
+<ng-template #detailTpl>
+  <p class="empty-state" *ngIf="!selectedSaleId && !loadingDetail">
+    Selecciona una venta para ver el detalle.
+  </p>
+  <p class="empty-state" *ngIf="loadingDetail">
+    Cargando detalle...
+  </p>
+</ng-template>

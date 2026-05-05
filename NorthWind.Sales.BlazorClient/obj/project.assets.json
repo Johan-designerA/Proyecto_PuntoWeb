@@ -274,7 +274,7 @@
           "buildTransitive/net8.0/_._": {}
         }
       },
-      "Microsoft.Extensions.DependencyInjection.Abstractions/9.0.10": {
+      "Microsoft.Extensions.DependencyInjection.Abstractions/10.0.2": {
         "type": "package",
         "compile": {
           "lib/net8.0/Microsoft.Extensions.DependencyInjection.Abstractions.dll": {
@@ -603,48 +603,41 @@
           }
         }
       },
-      "Microsoft.NET.ILLink.Tasks/8.0.22": {
+      "Microsoft.NET.ILLink.Tasks/8.0.26": {
         "type": "package",
         "build": {
           "build/Microsoft.NET.ILLink.Tasks.props": {}
         }
       },
-      "Microsoft.NET.Sdk.WebAssembly.Pack/10.0.1": {
+      "Microsoft.NET.Sdk.WebAssembly.Pack/10.0.6": {
         "type": "package",
         "build": {
           "build/Microsoft.NET.Sdk.WebAssembly.Pack.props": {},
           "build/Microsoft.NET.Sdk.WebAssembly.Pack.targets": {}
         }
       },
-      "NorthWind.Membership.Entities/1.0.2": {
+      "NorthWind.HttpDelegatingHandlers/1.0.0": {
         "type": "package",
         "dependencies": {
-          "Microsoft.Extensions.DependencyInjection.Abstractions": "9.0.9",
           "NorthWind.Validation.Entities": "1.0.0"
         },
         "compile": {
-          "lib/net8.0/NorthWind.Membership.Entities.dll": {}
+          "lib/net8.0/NorthWind.HttpDelegatingHandlers.dll": {}
         },
         "runtime": {
-          "lib/net8.0/NorthWind.Membership.Entities.dll": {}
+          "lib/net8.0/NorthWind.HttpDelegatingHandlers.dll": {}
         }
       },
-      "NorthWind.Membership.Frontend.RazorViews/1.0.3": {
+      "NorthWind.Validation.Entities/1.0.0": {
         "type": "package",
         "dependencies": {
-          "Microsoft.AspNetCore.Components.Authorization": "8.0.23",
-          "Microsoft.AspNetCore.Components.Web": "8.0.22",
-          "Microsoft.Extensions.Http": "9.0.9",
-          "Microsoft.IdentityModel.JsonWebTokens": "8.15.0",
-          "NorthWind.HttpDelegatingHandlers": "1.0.0",
-          "NorthWind.Membership.Entities": "1.0.2",
-          "NorthWind.RazorComponents": "1.0.0"
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "10.0.2"
         },
         "compile": {
-          "lib/net8.0/NorthWind.Membership.Frontend.RazorViews.dll": {}
+          "lib/net8.0/NorthWind.Validation.Entities.dll": {}
         },
         "runtime": {
-          "lib/net8.0/NorthWind.Membership.Frontend.RazorViews.dll": {}
+          "lib/net8.0/NorthWind.Validation.Entities.dll": {}
         }
       },
       "System.Diagnostics.DiagnosticSource/9.0.10": {
@@ -679,17 +672,37 @@
           "buildTransitive/net6.0/_._": {}
         }
       },
-      "NorthWind.HttpDelegatingHandlers/1.0.0": {
+      "NorthWind.Membership.Entities/1.0.2": {
         "type": "project",
         "framework": ".NETCoreApp,Version=v8.0",
         "dependencies": {
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "10.0.2",
           "NorthWind.Validation.Entities": "1.0.0"
         },
         "compile": {
-          "bin/placeholder/NorthWind.HttpDelegatingHandlers.dll": {}
+          "bin/placeholder/NorthWind.Membership.Entities.dll": {}
         },
         "runtime": {
-          "bin/placeholder/NorthWind.HttpDelegatingHandlers.dll": {}
+          "bin/placeholder/NorthWind.Membership.Entities.dll": {}
+        }
+      },
+      "NorthWind.Membership.Frontend.RazorViews/1.0.3": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v8.0",
+        "dependencies": {
+          "Microsoft.AspNetCore.Components.Authorization": "8.0.23",
+          "Microsoft.AspNetCore.Components.Web": "8.0.22",
+          "Microsoft.Extensions.Http": "9.0.9",
+          "Microsoft.IdentityModel.JsonWebTokens": "8.15.0",
+          "NorthWind.HttpDelegatingHandlers": "1.0.0",
+          "NorthWind.Membership.Entities": "1.0.2",
+          "NorthWind.RazorComponents": "1.0.0"
+        },
+        "compile": {
+          "bin/placeholder/NorthWind.Membership.Frontend.RazorViews.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/NorthWind.Membership.Frontend.RazorViews.dll": {}
         }
       },
       "NorthWind.RazorComponents/1.0.0": {
@@ -789,19 +802,6 @@
         },
         "runtime": {
           "bin/placeholder/NorthWind.Sales.Validators.Entities.dll": {}
-        }
-      },
-      "NorthWind.Validation.Entities/1.0.0": {
-        "type": "project",
-        "framework": ".NETCoreApp,Version=v8.0",
-        "dependencies": {
-          "Microsoft.Extensions.DependencyInjection.Abstractions": "9.0.9"
-        },
-        "compile": {
-          "bin/placeholder/NorthWind.Validation.Entities.dll": {}
-        },
-        "runtime": {
-          "bin/placeholder/NorthWind.Validation.Entities.dll": {}
         }
       },
       "NorthWind.ValidationService.FluentValidation/1.0.0": {
@@ -1092,7 +1092,7 @@
           "buildTransitive/net8.0/_._": {}
         }
       },
-      "Microsoft.Extensions.DependencyInjection.Abstractions/9.0.10": {
+      "Microsoft.Extensions.DependencyInjection.Abstractions/10.0.2": {
         "type": "package",
         "compile": {
           "lib/net8.0/Microsoft.Extensions.DependencyInjection.Abstractions.dll": {
@@ -1421,48 +1421,41 @@
           }
         }
       },
-      "Microsoft.NET.ILLink.Tasks/8.0.22": {
+      "Microsoft.NET.ILLink.Tasks/8.0.26": {
         "type": "package",
         "build": {
           "build/Microsoft.NET.ILLink.Tasks.props": {}
         }
       },
-      "Microsoft.NET.Sdk.WebAssembly.Pack/10.0.1": {
+      "Microsoft.NET.Sdk.WebAssembly.Pack/10.0.6": {
         "type": "package",
         "build": {
           "build/Microsoft.NET.Sdk.WebAssembly.Pack.props": {},
           "build/Microsoft.NET.Sdk.WebAssembly.Pack.targets": {}
         }
       },
-      "NorthWind.Membership.Entities/1.0.2": {
+      "NorthWind.HttpDelegatingHandlers/1.0.0": {
         "type": "package",
         "dependencies": {
-          "Microsoft.Extensions.DependencyInjection.Abstractions": "9.0.9",
           "NorthWind.Validation.Entities": "1.0.0"
         },
         "compile": {
-          "lib/net8.0/NorthWind.Membership.Entities.dll": {}
+          "lib/net8.0/NorthWind.HttpDelegatingHandlers.dll": {}
         },
         "runtime": {
-          "lib/net8.0/NorthWind.Membership.Entities.dll": {}
+          "lib/net8.0/NorthWind.HttpDelegatingHandlers.dll": {}
         }
       },
-      "NorthWind.Membership.Frontend.RazorViews/1.0.3": {
+      "NorthWind.Validation.Entities/1.0.0": {
         "type": "package",
         "dependencies": {
-          "Microsoft.AspNetCore.Components.Authorization": "8.0.23",
-          "Microsoft.AspNetCore.Components.Web": "8.0.22",
-          "Microsoft.Extensions.Http": "9.0.9",
-          "Microsoft.IdentityModel.JsonWebTokens": "8.15.0",
-          "NorthWind.HttpDelegatingHandlers": "1.0.0",
-          "NorthWind.Membership.Entities": "1.0.2",
-          "NorthWind.RazorComponents": "1.0.0"
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "10.0.2"
         },
         "compile": {
-          "lib/net8.0/NorthWind.Membership.Frontend.RazorViews.dll": {}
+          "lib/net8.0/NorthWind.Validation.Entities.dll": {}
         },
         "runtime": {
-          "lib/net8.0/NorthWind.Membership.Frontend.RazorViews.dll": {}
+          "lib/net8.0/NorthWind.Validation.Entities.dll": {}
         }
       },
       "System.Diagnostics.DiagnosticSource/9.0.10": {
@@ -1497,17 +1490,37 @@
           "buildTransitive/net6.0/_._": {}
         }
       },
-      "NorthWind.HttpDelegatingHandlers/1.0.0": {
+      "NorthWind.Membership.Entities/1.0.2": {
         "type": "project",
         "framework": ".NETCoreApp,Version=v8.0",
         "dependencies": {
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "10.0.2",
           "NorthWind.Validation.Entities": "1.0.0"
         },
         "compile": {
-          "bin/placeholder/NorthWind.HttpDelegatingHandlers.dll": {}
+          "bin/placeholder/NorthWind.Membership.Entities.dll": {}
         },
         "runtime": {
-          "bin/placeholder/NorthWind.HttpDelegatingHandlers.dll": {}
+          "bin/placeholder/NorthWind.Membership.Entities.dll": {}
+        }
+      },
+      "NorthWind.Membership.Frontend.RazorViews/1.0.3": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v8.0",
+        "dependencies": {
+          "Microsoft.AspNetCore.Components.Authorization": "8.0.23",
+          "Microsoft.AspNetCore.Components.Web": "8.0.22",
+          "Microsoft.Extensions.Http": "9.0.9",
+          "Microsoft.IdentityModel.JsonWebTokens": "8.15.0",
+          "NorthWind.HttpDelegatingHandlers": "1.0.0",
+          "NorthWind.Membership.Entities": "1.0.2",
+          "NorthWind.RazorComponents": "1.0.0"
+        },
+        "compile": {
+          "bin/placeholder/NorthWind.Membership.Frontend.RazorViews.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/NorthWind.Membership.Frontend.RazorViews.dll": {}
         }
       },
       "NorthWind.RazorComponents/1.0.0": {
@@ -1607,19 +1620,6 @@
         },
         "runtime": {
           "bin/placeholder/NorthWind.Sales.Validators.Entities.dll": {}
-        }
-      },
-      "NorthWind.Validation.Entities/1.0.0": {
-        "type": "project",
-        "framework": ".NETCoreApp,Version=v8.0",
-        "dependencies": {
-          "Microsoft.Extensions.DependencyInjection.Abstractions": "9.0.9"
-        },
-        "compile": {
-          "bin/placeholder/NorthWind.Validation.Entities.dll": {}
-        },
-        "runtime": {
-          "bin/placeholder/NorthWind.Validation.Entities.dll": {}
         }
       },
       "NorthWind.ValidationService.FluentValidation/1.0.0": {
@@ -2149,21 +2149,22 @@
         "useSharedDesignerContext.txt"
       ]
     },
-    "Microsoft.Extensions.DependencyInjection.Abstractions/9.0.10": {
-      "sha512": "r9waLiOPe9ZF1PvzUT+RDoHvpMmY8MW+lb4lqjYGObwKpnyPMLI3odVvlmshwuZcdoHynsGWOrCPA0hxZ63lIA==",
+    "Microsoft.Extensions.DependencyInjection.Abstractions/10.0.2": {
+      "sha512": "zOIurr59+kUf9vNcsUkCvKWZv+fPosUZXURZesYkJCvl0EzTc9F7maAO4Cd2WEV7ZJJ0AZrFQvuH6Npph9wdBw==",
       "type": "package",
-      "path": "microsoft.extensions.dependencyinjection.abstractions/9.0.10",
+      "path": "microsoft.extensions.dependencyinjection.abstractions/10.0.2",
       "files": [
         ".nupkg.metadata",
         ".signature.p7s",
         "Icon.png",
-        "LICENSE.TXT",
         "PACKAGE.md",
         "THIRD-PARTY-NOTICES.TXT",
         "buildTransitive/net461/Microsoft.Extensions.DependencyInjection.Abstractions.targets",
         "buildTransitive/net462/_._",
         "buildTransitive/net8.0/_._",
         "buildTransitive/netcoreapp2.0/Microsoft.Extensions.DependencyInjection.Abstractions.targets",
+        "lib/net10.0/Microsoft.Extensions.DependencyInjection.Abstractions.dll",
+        "lib/net10.0/Microsoft.Extensions.DependencyInjection.Abstractions.xml",
         "lib/net462/Microsoft.Extensions.DependencyInjection.Abstractions.dll",
         "lib/net462/Microsoft.Extensions.DependencyInjection.Abstractions.xml",
         "lib/net8.0/Microsoft.Extensions.DependencyInjection.Abstractions.dll",
@@ -2174,7 +2175,7 @@
         "lib/netstandard2.0/Microsoft.Extensions.DependencyInjection.Abstractions.xml",
         "lib/netstandard2.1/Microsoft.Extensions.DependencyInjection.Abstractions.dll",
         "lib/netstandard2.1/Microsoft.Extensions.DependencyInjection.Abstractions.xml",
-        "microsoft.extensions.dependencyinjection.abstractions.9.0.10.nupkg.sha512",
+        "microsoft.extensions.dependencyinjection.abstractions.10.0.2.nupkg.sha512",
         "microsoft.extensions.dependencyinjection.abstractions.nuspec",
         "useSharedDesignerContext.txt"
       ]
@@ -2685,10 +2686,10 @@
         "microsoft.jsinterop.webassembly.nuspec"
       ]
     },
-    "Microsoft.NET.ILLink.Tasks/8.0.22": {
-      "sha512": "MhcMithKEiyyNkD2ZfbDZPmcOdi0GheGfg8saEIIEfD/fol3iHmcV8TsZkD4ZYz5gdUuoX4YtlVySUU7Sxl9SQ==",
+    "Microsoft.NET.ILLink.Tasks/8.0.26": {
+      "sha512": "o7/yVssM2r9Wyln2s9edBd5ANZXqdSdBI+g7JqXkyJmXrhs2WsJp25K5yPnYrTgdKBCjKB8bg+O2oew4sgzFaA==",
       "type": "package",
-      "path": "microsoft.net.illink.tasks/8.0.22",
+      "path": "microsoft.net.illink.tasks/8.0.26",
       "hasTools": true,
       "files": [
         ".nupkg.metadata",
@@ -2702,7 +2703,7 @@
         "build/Microsoft.NET.ILLink.Analyzers.props",
         "build/Microsoft.NET.ILLink.Tasks.props",
         "build/Microsoft.NET.ILLink.targets",
-        "microsoft.net.illink.tasks.8.0.22.nupkg.sha512",
+        "microsoft.net.illink.tasks.8.0.26.nupkg.sha512",
         "microsoft.net.illink.tasks.nuspec",
         "tools/net472/ILLink.Tasks.dll",
         "tools/net472/ILLink.Tasks.dll.config",
@@ -2736,10 +2737,10 @@
         "useSharedDesignerContext.txt"
       ]
     },
-    "Microsoft.NET.Sdk.WebAssembly.Pack/10.0.1": {
-      "sha512": "8XSP0Wu0xpj3xr88WwW43GiklXXiM27n6V8CXk35wT1MjxCfmudQJYmLbirWiPiqU1vCIWTIczPpI40ivC3ruQ==",
+    "Microsoft.NET.Sdk.WebAssembly.Pack/10.0.6": {
+      "sha512": "oFYqOGIx/6iD4IapqC6nk1MhjhdVMjLcMNoUbbwEt9zIGsUnJWQsUhSOoN+mY6HSIE35J3QVsxiCzkCMpLKM7A==",
       "type": "package",
-      "path": "microsoft.net.sdk.webassembly.pack/10.0.1",
+      "path": "microsoft.net.sdk.webassembly.pack/10.0.6",
       "hasTools": true,
       "files": [
         ".nupkg.metadata",
@@ -2769,7 +2770,7 @@
         "build/Microsoft.NET.Sdk.WebAssembly.Pack.targets",
         "build/Wasm.web.config",
         "build/browser.runtimeconfig.template.json",
-        "microsoft.net.sdk.webassembly.pack.10.0.1.nupkg.sha512",
+        "microsoft.net.sdk.webassembly.pack.10.0.6.nupkg.sha512",
         "microsoft.net.sdk.webassembly.pack.nuspec",
         "tools/net10.0/Microsoft.NET.Sdk.WebAssembly.Pack.Tasks.dll",
         "tools/net10.0/Microsoft.NET.WebAssembly.Webcil.dll",
@@ -2777,26 +2778,26 @@
         "tools/net472/Microsoft.NET.WebAssembly.Webcil.dll"
       ]
     },
-    "NorthWind.Membership.Entities/1.0.2": {
-      "sha512": "bcqNZwVAynXxuuEfGwo/H42n1+8H9qnxcXvSWoKQJMgOo2pOHTbcLnzdCi2Zh1B2HJizK7qTazh1BWHIm2gZLQ==",
+    "NorthWind.HttpDelegatingHandlers/1.0.0": {
+      "sha512": "ajOSI1LMYLWpR5Jaap7aKryD0a6P8Kpyj5rtmh+cjPKHW7k10tqek//yhvL58p4cNKucbb9W4aaIIrfJce29dg==",
       "type": "package",
-      "path": "northwind.membership.entities/1.0.2",
+      "path": "northwind.httpdelegatinghandlers/1.0.0",
       "files": [
         ".nupkg.metadata",
-        "lib/net8.0/NorthWind.Membership.Entities.dll",
-        "northwind.membership.entities.1.0.2.nupkg.sha512",
-        "northwind.membership.entities.nuspec"
+        "lib/net8.0/NorthWind.HttpDelegatingHandlers.dll",
+        "northwind.httpdelegatinghandlers.1.0.0.nupkg.sha512",
+        "northwind.httpdelegatinghandlers.nuspec"
       ]
     },
-    "NorthWind.Membership.Frontend.RazorViews/1.0.3": {
-      "sha512": "AbDoSk+xXXgBLfY6w9BpcF4YGwRblPZBCE6NUGQ0fhFNF+83kmrVimrMpHNMHQQZygK9fCUd7ediFFPIi+kZ6A==",
+    "NorthWind.Validation.Entities/1.0.0": {
+      "sha512": "xNQUOLkoOTln7zismbSJ61VArdu0xN63htazY68nzt6rGXn65KfYochP7pgPQUu0hK/y7j+Id/eoibgerXD3gQ==",
       "type": "package",
-      "path": "northwind.membership.frontend.razorviews/1.0.3",
+      "path": "northwind.validation.entities/1.0.0",
       "files": [
         ".nupkg.metadata",
-        "lib/net8.0/NorthWind.Membership.Frontend.RazorViews.dll",
-        "northwind.membership.frontend.razorviews.1.0.3.nupkg.sha512",
-        "northwind.membership.frontend.razorviews.nuspec"
+        "lib/net8.0/NorthWind.Validation.Entities.dll",
+        "northwind.validation.entities.1.0.0.nupkg.sha512",
+        "northwind.validation.entities.nuspec"
       ]
     },
     "System.Diagnostics.DiagnosticSource/9.0.10": {
@@ -2855,10 +2856,15 @@
         "useSharedDesignerContext.txt"
       ]
     },
-    "NorthWind.HttpDelegatingHandlers/1.0.0": {
+    "NorthWind.Membership.Entities/1.0.2": {
       "type": "project",
-      "path": "../NorthWind.HttpDelegatingHandlers/NorthWind.HttpDelegatingHandlers.csproj",
-      "msbuildProject": "../NorthWind.HttpDelegatingHandlers/NorthWind.HttpDelegatingHandlers.csproj"
+      "path": "../NorthWind.Membership/NorthWind.Membership.Entities/NorthWind.Membership.Entities.csproj",
+      "msbuildProject": "../NorthWind.Membership/NorthWind.Membership.Entities/NorthWind.Membership.Entities.csproj"
+    },
+    "NorthWind.Membership.Frontend.RazorViews/1.0.3": {
+      "type": "project",
+      "path": "../NorthWind.Membership/NorthWind.Membership.Frontend.RazorViews/NorthWind.Membership.Frontend.RazorViews.csproj",
+      "msbuildProject": "../NorthWind.Membership/NorthWind.Membership.Frontend.RazorViews/NorthWind.Membership.Frontend.RazorViews.csproj"
     },
     "NorthWind.RazorComponents/1.0.0": {
       "type": "project",
@@ -2895,11 +2901,6 @@
       "path": "../NorthWind.Sales.Validators.Entities/NorthWind.Sales.Validators.Entities.csproj",
       "msbuildProject": "../NorthWind.Sales.Validators.Entities/NorthWind.Sales.Validators.Entities.csproj"
     },
-    "NorthWind.Validation.Entities/1.0.0": {
-      "type": "project",
-      "path": "../NorthWind.Validation.Entities/NorthWind.Validation.Entities.csproj",
-      "msbuildProject": "../NorthWind.Validation.Entities/NorthWind.Validation.Entities.csproj"
-    },
     "NorthWind.ValidationService.FluentValidation/1.0.0": {
       "type": "project",
       "path": "../NorthWind.ValidationService.FluentValidation/NorthWind.ValidationService.FluentValidation.csproj",
@@ -2910,29 +2911,29 @@
     "net8.0": [
       "Microsoft.AspNetCore.Components.WebAssembly >= 8.0.22",
       "Microsoft.AspNetCore.Components.WebAssembly.DevServer >= 8.0.22",
-      "Microsoft.NET.ILLink.Tasks >= 8.0.22",
-      "Microsoft.NET.Sdk.WebAssembly.Pack >= 10.0.1",
+      "Microsoft.NET.ILLink.Tasks >= 8.0.26",
+      "Microsoft.NET.Sdk.WebAssembly.Pack >= 10.0.6",
       "NorthWind.Sales.Frontend.IoC >= 1.0.0"
     ]
   },
   "packageFolders": {
-    "C:\\Users\\user\\.nuget\\packages\\": {},
+    "C:\\Users\\Johan\\.nuget\\packages\\": {},
     "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Sales.BlazorClient\\NorthWind.Sales.BlazorClient.csproj",
+      "projectUniqueName": "C:\\MOVILES\\APLICACIONES_MOVILES\\JohanAngular\\NorthWindAngular\\NorthWind.Sales.BlazorClient\\NorthWind.Sales.BlazorClient.csproj",
       "projectName": "NorthWind.Sales.BlazorClient",
-      "projectPath": "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Sales.BlazorClient\\NorthWind.Sales.BlazorClient.csproj",
-      "packagesPath": "C:\\Users\\user\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Sales.BlazorClient\\obj\\",
+      "projectPath": "C:\\MOVILES\\APLICACIONES_MOVILES\\JohanAngular\\NorthWindAngular\\NorthWind.Sales.BlazorClient\\NorthWind.Sales.BlazorClient.csproj",
+      "packagesPath": "C:\\Users\\Johan\\.nuget\\packages\\",
+      "outputPath": "C:\\MOVILES\\APLICACIONES_MOVILES\\JohanAngular\\NorthWindAngular\\NorthWind.Sales.BlazorClient\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
       ],
       "configFilePaths": [
-        "C:\\Users\\user\\AppData\\Roaming\\NuGet\\NuGet.Config",
+        "C:\\Users\\Johan\\AppData\\Roaming\\NuGet\\NuGet.Config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
       ],
@@ -2940,16 +2941,17 @@
         "net8.0"
       ],
       "sources": {
-        "C:\\NorthWind.Packages": {},
+        "C:\\MOVILES\\APLICACIONES_MOVILES\\JohanAngular\\NorthWind.Packages": {},
         "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+        "C:\\Program Files\\dotnet\\library-packs": {},
         "https://api.nuget.org/v3/index.json": {}
       },
       "frameworks": {
         "net8.0": {
           "targetAlias": "net8.0",
           "projectReferences": {
-            "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Sales.Frontend.IoC\\NorthWind.Sales.Frontend.IoC.csproj": {
-              "projectPath": "C:\\Users\\user\\Documents\\DeberesDeWeb\\NorthWind\\NorthWind.Sales.Frontend.IoC\\NorthWind.Sales.Frontend.IoC.csproj"
+            "C:\\MOVILES\\APLICACIONES_MOVILES\\JohanAngular\\NorthWindAngular\\NorthWind.Sales.Frontend.IoC\\NorthWind.Sales.Frontend.IoC.csproj": {
+              "projectPath": "C:\\MOVILES\\APLICACIONES_MOVILES\\JohanAngular\\NorthWindAngular\\NorthWind.Sales.Frontend.IoC\\NorthWind.Sales.Frontend.IoC.csproj"
             }
           }
         }
@@ -2964,7 +2966,7 @@
         "auditLevel": "low",
         "auditMode": "direct"
       },
-      "SdkAnalysisLevel": "10.0.100"
+      "SdkAnalysisLevel": "10.0.200"
     },
     "frameworks": {
       "net8.0": {
@@ -2982,13 +2984,13 @@
           "Microsoft.NET.ILLink.Tasks": {
             "suppressParent": "All",
             "target": "Package",
-            "version": "[8.0.22, )",
+            "version": "[8.0.26, )",
             "autoReferenced": true
           },
           "Microsoft.NET.Sdk.WebAssembly.Pack": {
             "suppressParent": "All",
             "target": "Package",
-            "version": "[10.0.1, )",
+            "version": "[10.0.6, )",
             "autoReferenced": true
           }
         },
@@ -3006,7 +3008,7 @@
         "downloadDependencies": [
           {
             "name": "Microsoft.NETCore.App.Runtime.Mono.browser-wasm",
-            "version": "[8.0.22, 8.0.22]"
+            "version": "[8.0.26, 8.0.26]"
           }
         ],
         "frameworkReferences": {
@@ -3014,7 +3016,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.101/PortableRuntimeIdentifierGraph.json"
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.202/PortableRuntimeIdentifierGraph.json"
       }
     },
     "runtimes": {

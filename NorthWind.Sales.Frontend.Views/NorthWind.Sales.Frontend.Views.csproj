@@ -13,7 +13,6 @@
 
   <ItemGroup>
     <PackageReference Include="Microsoft.AspNetCore.Components.Web" Version="8.0.22" />
-    <PackageReference Include="NorthWind.Membership.Frontend.RazorViews" Version="1.0.3" />
   </ItemGroup>
 
   <ItemGroup>
@@ -21,6 +20,7 @@
   </ItemGroup>
 
   <ItemGroup>
+    <ProjectReference Include="..\NorthWind.Membership\NorthWind.Membership.Frontend.RazorViews\NorthWind.Membership.Frontend.RazorViews.csproj" />
     <ProjectReference Include="..\NorthWind.RazorComponents\NorthWind.RazorComponents.csproj" />
     <ProjectReference Include="..\NorthWind.Sales.Frontend.BusinnessObjects\NorthWind.Sales.Frontend.BusinnessObjects.csproj" />
   </ItemGroup>

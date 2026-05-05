@@ -1,3 +1,12 @@
-﻿global using NorthWind.Sales.Backend.BusinessObjects.Interfaces.CreateOrder;
+global using Microsoft.AspNetCore.Http;
+global using NorthWind.Sales.Backend.BusinessObjects.Interfaces.CreateOrder;
+global using NorthWind.Sales.Backend.BusinessObjects.Interfaces.Customers;
+global using NorthWind.Sales.Backend.BusinessObjects.Interfaces.Products;
+global using NorthWind.Sales.Backend.BusinessObjects.Interfaces.Sales;
+global using NorthWind.Sales.Backend.BusinessObjects.Interfaces.Users;
+global using NorthWind.Sales.Entities.Dtos.Common;
 global using NorthWind.Sales.Entities.Dtos.CreateOrder;
+global using NorthWind.Sales.Entities.Dtos.Customers;
+global using NorthWind.Sales.Entities.Dtos.Products;
+global using NorthWind.Sales.Entities.Dtos.Users;
 global using NorthWind.Sales.Entities.ValueObjects;

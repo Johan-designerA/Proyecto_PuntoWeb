@@ -10,3 +10,15 @@ C:\Users\user\OneDrive\Documentos\Deberes de Diseño Web\NorthWind\NorthWind.Res
 C:\Users\user\OneDrive\Documentos\Deberes de Diseño Web\NorthWind\NorthWind.Result.Entities\obj\Release\net8.0\refint\NorthWind.Result.Entities.dll
 C:\Users\user\OneDrive\Documentos\Deberes de Diseño Web\NorthWind\NorthWind.Result.Entities\obj\Release\net8.0\NorthWind.Result.Entities.pdb
 C:\Users\user\OneDrive\Documentos\Deberes de Diseño Web\NorthWind\NorthWind.Result.Entities\obj\Release\net8.0\ref\NorthWind.Result.Entities.dll
+C:\MOVILES\APLICACIONES_MOVILES\JohanAngular\NorthWindAngular\NorthWind.Result.Entities\bin\Release\net8.0\NorthWind.Result.Entities.deps.json
+C:\MOVILES\APLICACIONES_MOVILES\JohanAngular\NorthWindAngular\NorthWind.Result.Entities\bin\Release\net8.0\NorthWind.Result.Entities.dll
+C:\MOVILES\APLICACIONES_MOVILES\JohanAngular\NorthWindAngular\NorthWind.Result.Entities\bin\Release\net8.0\NorthWind.Result.Entities.pdb
+C:\MOVILES\APLICACIONES_MOVILES\JohanAngular\NorthWindAngular\NorthWind.Result.Entities\obj\Release\net8.0\NorthWind.Result.Entities.GeneratedMSBuildEditorConfig.editorconfig
+C:\MOVILES\APLICACIONES_MOVILES\JohanAngular\NorthWindAngular\NorthWind.Result.Entities\obj\Release\net8.0\NorthWind.Result.Entities.AssemblyInfoInputs.cache
+C:\MOVILES\APLICACIONES_MOVILES\JohanAngular\NorthWindAngular\NorthWind.Result.Entities\obj\Release\net8.0\NorthWind.Result.Entities.AssemblyInfo.cs
+C:\MOVILES\APLICACIONES_MOVILES\JohanAngular\NorthWindAngular\NorthWind.Result.Entities\obj\Release\net8.0\NorthWind.Result.Entities.csproj.CoreCompileInputs.cache
+C:\MOVILES\APLICACIONES_MOVILES\JohanAngular\NorthWindAngular\NorthWind.Result.Entities\obj\Release\net8.0\NorthWind.Result.Entities.sourcelink.json
+C:\MOVILES\APLICACIONES_MOVILES\JohanAngular\NorthWindAngular\NorthWind.Result.Entities\obj\Release\net8.0\NorthWind.Result.Entities.dll
+C:\MOVILES\APLICACIONES_MOVILES\JohanAngular\NorthWindAngular\NorthWind.Result.Entities\obj\Release\net8.0\refint\NorthWind.Result.Entities.dll
+C:\MOVILES\APLICACIONES_MOVILES\JohanAngular\NorthWindAngular\NorthWind.Result.Entities\obj\Release\net8.0\NorthWind.Result.Entities.pdb
+C:\MOVILES\APLICACIONES_MOVILES\JohanAngular\NorthWindAngular\NorthWind.Result.Entities\obj\Release\net8.0\ref\NorthWind.Result.Entities.dll

@@ -24,7 +24,7 @@
 
   <ItemGroup>
     <EmbeddedResource Update="Resources\CreateOrderMessages.resx">
-      <Generator>ResXFileCodeGenerator</Generator>
+      <Generator>PublicResXFileCodeGenerator</Generator>
       <LastGenOutput>CreateOrderMessages.Designer.cs</LastGenOutput>
     </EmbeddedResource>
   </ItemGroup>

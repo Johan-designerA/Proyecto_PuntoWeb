@@ -12,6 +12,10 @@ public static class EndpointsContainer
         // y se pueda consumir por una cliente.
         // GET, POST, PUT, DELETE, 
         app.UseCreateOrderController();
+        app.UseCustomersController();
+        app.UseProductsController();
+        app.UseSalesController();
+        app.UseUsersController();
         app.UseMembershipEndpoints();
         return app;
     }

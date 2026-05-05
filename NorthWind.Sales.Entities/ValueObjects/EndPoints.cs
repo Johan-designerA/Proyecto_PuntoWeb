@@ -3,6 +3,10 @@
 public class EndPoints
 {
     public const string CreateOrder = $"/{nameof(CreateOrder)}";
-    //public const string DeteteOrder = $"/{nameof(DeteteOrder)}";
-    //public const string UpdateOrder = $"/{nameof(UpdateOrder)}";
+    public const string Customers = "/customers";
+    public const string Products = "/products";
+    public const string Sales = "/sales";
+    public const string Users = "/users";
+    public const string CreateOrderPostgres = $"/{nameof(CreateOrderPostgres)}";
+
 }

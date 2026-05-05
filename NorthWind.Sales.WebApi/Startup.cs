@@ -1,38 +1,30 @@
-﻿
+using System.Text;
+using Microsoft.AspNetCore.Authentication.JwtBearer;
+using Microsoft.Extensions.FileProviders;
+using Microsoft.IdentityModel.Tokens;
+
 namespace NorthWind.Sales.WebApi;
-// Clase auxiliar para configurar los servicios del proyecto.
+
 internal static class Startup
 {
     public static WebApplication CreateWebApplication(this WebApplicationBuilder builder)
     {
-        // Configurar el componente que permite explorar Web API en el navegador usando Swagger 
-        builder.Services.AddEndpointsApiExplorer();
-
-
-        // Agregar el componente que construye los objetos para documentar los endpoints de Swagger
-        // con la funcionalidad de ApiExplorer
-        // Genera la documentación de Swagger/OpenAPI. Permite probar la API desde el navegador.
-        builder.Services.AddSwaggerGenBearer();
-
-        // Registrar los servicios de la aplicación
         builder.Services.AddNorthWindSalesServices(
             dbObtions =>
                 builder.Configuration.GetSection(DBOptions.SectionKey)
-                .Bind(dbObtions),
+                    .Bind(dbObtions),
             smtpOptions =>
                 builder.Configuration.GetSection(SmtpOptions.SectionKey)
-                .Bind(smtpOptions),
+                    .Bind(smtpOptions),
             membershipDBOptions =>
                 builder.Configuration.GetSection(MembershipDBOptions.SectionKey)
-                .Bind(membershipDBOptions),
+                    .Bind(membershipDBOptions),
             jwtOptions =>
                 builder.Configuration
-                .GetSection(JwtOptions.SectionKey)
-                .Bind(jwtOptions));
-        // Agregar el soport para CORS para que clientes que se ejecutan en el navegador Web
-        // (como por ejemplo: React, Vue, Angular, Svelte, Solid, Next, Blazor, etc) puedan
-        // utilizar la Web API
-        builder.Services.AddCors(options => 
+                    .GetSection(JwtOptions.SectionKey)
+                    .Bind(jwtOptions));
+
+        builder.Services.AddCors(options =>
         {
             options.AddDefaultPolicy(config =>
             {
@@ -45,17 +37,27 @@ internal static class Startup
         builder.Services.AddAuthentication(JwtBearerDefaults.AuthenticationScheme)
             .AddJwtBearer(options =>
             {
-                // Establecer la configuración del Token.
-                builder.Configuration.GetSection(JwtOptions.SectionKey)
-                    .Bind(options.TokenValidationParameters);
-                // Establecer la llave para validación de la firma.
-                string SecurityKey = builder.Configuration
-                     .GetSection(JwtOptions.SectionKey)[nameof(JwtOptions.SecurityKey)];
-                byte[] SecurityKeyBytes = Encoding.UTF8.GetBytes(SecurityKey);
-               
-                options.TokenValidationParameters.IssuerSigningKey =
-                    new SymmetricSecurityKey(SecurityKeyBytes);
+                var jwtSection = builder.Configuration.GetSection(JwtOptions.SectionKey);
+
+                string securityKey = jwtSection[nameof(JwtOptions.SecurityKey)];
+                string issuer = jwtSection[nameof(JwtOptions.ValidIssuer)];
+                string audience = jwtSection[nameof(JwtOptions.ValidAudience)];
+
+                byte[] securityKeyBytes = Encoding.UTF8.GetBytes(securityKey);
+
+                options.TokenValidationParameters = new TokenValidationParameters
+                {
+                    ValidateIssuerSigningKey = true,
+                    IssuerSigningKey = new SymmetricSecurityKey(securityKeyBytes),
+                    ValidateIssuer = true,
+                    ValidIssuer = issuer,
+                    ValidateAudience = true,
+                    ValidAudience = audience,
+                    ValidateLifetime = true,
+                    ClockSkew = TimeSpan.Zero
+                };
             });
+
         builder.Services.AddAuthorization();
 
         return builder.Build();
@@ -63,26 +65,47 @@ internal static class Startup
 
     public static WebApplication ConfigureWebApplication(this WebApplication app)
     {
-        app.UseExceptionHandler(builder => { });
-        // Habilitar el middeware para exponer el documento JSON
-        // generado y la interfaz UI de Swagger si se esta en modo de desarrollo
+        string webRootPath = app.Environment.WebRootPath ??
+            Path.Combine(app.Environment.ContentRootPath, "wwwroot");
+        string angularBrowserOutputPath = Path.Combine(webRootPath, "browser");
 
-        // Solo si está en modo Desarrollo se habilita Swagger.
-        if (app.Environment.IsDevelopment())
+        app.UseExceptionHandler(builder => { });
+
+        //app.UseHttpsRedirection();
+
+        if (Directory.Exists(angularBrowserOutputPath))
         {
-            // expone el JSON de la especificación OpenAPI. 
-            app.UseSwagger();
-            /// proporciona la interfaz visual en / swagger. "Muestra la página de Swagger"
-            app.UseSwaggerUI();
+            var browserFileProvider = new PhysicalFileProvider(angularBrowserOutputPath);
+            app.UseDefaultFiles(new DefaultFilesOptions
+            {
+                FileProvider = browserFileProvider
+            });
+            app.UseStaticFiles(new StaticFileOptions
+            {
+                FileProvider = browserFileProvider
+            });
+        }
+        else
+        {
+            app.UseDefaultFiles();
+            app.UseStaticFiles();
         }
 
-        // Registrar los endpoints del proyecto
-        app.MapNorthWindSalesEndPoints();
-
-        // Agregar el Middleware CORS
         app.UseCors();
         app.UseAuthentication();
         app.UseAuthorization();
+
+        app.MapNorthWindSalesEndPoints();
+
+        app.MapFallback(async context =>
+        {
+            string indexPath = Directory.Exists(angularBrowserOutputPath)
+                ? Path.Combine(angularBrowserOutputPath, "index.html")
+                : Path.Combine(webRootPath, "index.html");
+
+            context.Response.ContentType = "text/html; charset=utf-8";
+            await context.Response.SendFileAsync(indexPath);
+        });
 
         return app;
     }

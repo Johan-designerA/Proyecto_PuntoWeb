@@ -22,7 +22,7 @@ namespace NorthWind.Sales.Backend.UseCases.Resources {
     [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Resources.Tools.StronglyTypedResourceBuilder", "18.0.0.0")]
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
     [global::System.Runtime.CompilerServices.CompilerGeneratedAttribute()]
-    internal class CreateOrderMessages {
+    public class CreateOrderMessages {
         
         private static global::System.Resources.ResourceManager resourceMan;
         
@@ -36,7 +36,7 @@ namespace NorthWind.Sales.Backend.UseCases.Resources {
         ///   Devuelve la instancia de ResourceManager almacenada en caché utilizada por esta clase.
         /// </summary>
         [global::System.ComponentModel.EditorBrowsableAttribute(global::System.ComponentModel.EditorBrowsableState.Advanced)]
-        internal static global::System.Resources.ResourceManager ResourceManager {
+        public static global::System.Resources.ResourceManager ResourceManager {
             get {
                 if (object.ReferenceEquals(resourceMan, null)) {
                     global::System.Resources.ResourceManager temp = new global::System.Resources.ResourceManager("NorthWind.Sales.Backend.UseCases.Resources.CreateOrderMessages", typeof(CreateOrderMessages).Assembly);
@@ -51,7 +51,7 @@ namespace NorthWind.Sales.Backend.UseCases.Resources {
         ///   búsquedas de recursos mediante esta clase de recurso fuertemente tipado.
         /// </summary>
         [global::System.ComponentModel.EditorBrowsableAttribute(global::System.ComponentModel.EditorBrowsableState.Advanced)]
-        internal static global::System.Globalization.CultureInfo Culture {
+        public static global::System.Globalization.CultureInfo Culture {
             get {
                 return resourceCulture;
             }
@@ -63,7 +63,7 @@ namespace NorthWind.Sales.Backend.UseCases.Resources {
         /// <summary>
         ///   Busca una cadena traducida similar a El identificador de cliente proporcionado no existe..
         /// </summary>
-        internal static string CustomerIdNotFoundError {
+        public static string CustomerIdNotFoundError {
             get {
                 return ResourceManager.GetString("CustomerIdNotFoundError", resourceCulture);
             }
@@ -72,7 +72,7 @@ namespace NorthWind.Sales.Backend.UseCases.Resources {
         /// <summary>
         ///   Busca una cadena traducida similar a El cliente {0} tiene un adeudo pendiente de {1}..
         /// </summary>
-        internal static string CustomerWithBalanceErrorTemplate {
+        public static string CustomerWithBalanceErrorTemplate {
             get {
                 return ResourceManager.GetString("CustomerWithBalanceErrorTemplate", resourceCulture);
             }
@@ -81,7 +81,7 @@ namespace NorthWind.Sales.Backend.UseCases.Resources {
         /// <summary>
         ///   Busca una cadena traducida similar a Creación de orden {0} cancelada..
         /// </summary>
-        internal static string OrderCreationCancelledTemplate {
+        public static string OrderCreationCancelledTemplate {
             get {
                 return ResourceManager.GetString("OrderCreationCancelledTemplate", resourceCulture);
             }
@@ -90,7 +90,7 @@ namespace NorthWind.Sales.Backend.UseCases.Resources {
         /// <summary>
         ///   Busca una cadena traducida similar a El producto {0} no existe..
         /// </summary>
-        internal static string ProductIdNotFoundErrorTemplate {
+        public static string ProductIdNotFoundErrorTemplate {
             get {
                 return ResourceManager.GetString("ProductIdNotFoundErrorTemplate", resourceCulture);
             }
@@ -99,7 +99,7 @@ namespace NorthWind.Sales.Backend.UseCases.Resources {
         /// <summary>
         ///   Busca una cadena traducida similar a Orden de compra {0} creada..
         /// </summary>
-        internal static string PurchaseOrderCreatedTemplate {
+        public static string PurchaseOrderCreatedTemplate {
             get {
                 return ResourceManager.GetString("PurchaseOrderCreatedTemplate", resourceCulture);
             }
@@ -108,7 +108,7 @@ namespace NorthWind.Sales.Backend.UseCases.Resources {
         /// <summary>
         ///   Busca una cadena traducida similar a Se ha creado la orden {0} con {1} productos..
         /// </summary>
-        internal static string SendEmailBodyTemplate {
+        public static string SendEmailBodyTemplate {
             get {
                 return ResourceManager.GetString("SendEmailBodyTemplate", resourceCulture);
             }
@@ -117,7 +117,7 @@ namespace NorthWind.Sales.Backend.UseCases.Resources {
         /// <summary>
         ///   Busca una cadena traducida similar a Orden especial creada.
         /// </summary>
-        internal static string SendEmailSubject {
+        public static string SendEmailSubject {
             get {
                 return ResourceManager.GetString("SendEmailSubject", resourceCulture);
             }
@@ -126,7 +126,7 @@ namespace NorthWind.Sales.Backend.UseCases.Resources {
         /// <summary>
         ///   Busca una cadena traducida similar a Inicio de creación de orden de compra.
         /// </summary>
-        internal static string StartingPurchaseOrderCreation {
+        public static string StartingPurchaseOrderCreation {
             get {
                 return ResourceManager.GetString("StartingPurchaseOrderCreation", resourceCulture);
             }
@@ -135,7 +135,7 @@ namespace NorthWind.Sales.Backend.UseCases.Resources {
         /// <summary>
         ///   Busca una cadena traducida similar a Cantidad {0} de {1} no suficiente para producto {2}..
         /// </summary>
-        internal static string UnitsInStockLessThanQuantityErrorTemplate {
+        public static string UnitsInStockLessThanQuantityErrorTemplate {
             get {
                 return ResourceManager.GetString("UnitsInStockLessThanQuantityErrorTemplate", resourceCulture);
             }
