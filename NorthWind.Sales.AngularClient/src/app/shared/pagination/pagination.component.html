@@ -2,7 +2,8 @@
   <span class="summary">{{ totalCount }} registros</span>
 
   <div class="actions">
-    <button type="button" (click)="goToPage(pageNumber - 1)">Anterior</button>
+    <button type="button" (click)="goToPage(pageNumber - 1)"
+    [disabled]="pageNumber === 1">Anterior</button>
 
     <button
       type="button"
@@ -12,6 +13,7 @@
       {{ page }}
     </button>
 
-    <button type="button" (click)="goToPage(pageNumber + 1)">Siguiente</button>
+    <button type="button" (click)="goToPage(pageNumber + 1)"
+    [disabled]="pageNumber === totalPages">Siguiente</button>
   </div>
 </div>

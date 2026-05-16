@@ -1,11 +1,11 @@
 {
   "version": 2,
-  "dgSpecHash": "yTThShx7B8U=",
+  "dgSpecHash": "fNPMXJ1jr/c=",
   "success": true,
-  "projectFilePath": "C:\\MOVILES\\APLICACIONES_MOVILES\\JohanAngular\\NorthWindAngular\\NorthWind.Sales.Backend.Presenters\\NorthWind.Sales.Backend.Presenters.csproj",
+  "projectFilePath": "C:\\ProyectoMoviles\\NorthWind.Sales.Backend.Presenters\\NorthWind.Sales.Backend.Presenters.csproj",
   "expectedPackageFiles": [
-    "C:\\Users\\Johan\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\9.0.10\\microsoft.extensions.dependencyinjection.abstractions.9.0.10.nupkg.sha512",
-    "C:\\Users\\Johan\\.nuget\\packages\\northwind.validation.entities\\1.0.0\\northwind.validation.entities.1.0.0.nupkg.sha512"
+    "C:\\Users\\kdami\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\9.0.10\\microsoft.extensions.dependencyinjection.abstractions.9.0.10.nupkg.sha512",
+    "C:\\Users\\kdami\\.nuget\\packages\\northwind.validation.entities\\1.0.0\\northwind.validation.entities.1.0.0.nupkg.sha512"
   ],
   "logs": []
 }

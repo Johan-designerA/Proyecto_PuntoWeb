@@ -321,23 +321,12 @@
     </div>
 
     <!-- PAGINACIÓN PRODUCTOS -->
-    <div class="modal-pagination">
-
-      <button class="page-btn" [disabled]="productPageNumber === 1" (click)="loadProductsModal(productPageNumber - 1)">
-        ‹
-      </button>
-
-      <button class="page-btn" *ngFor="let p of [].constructor(productTotalPages); let i = index"
-        [class.active]="productPageNumber === (i + 1)" (click)="loadProductsModal(i + 1)">
-        {{ i + 1 }}
-      </button>
-
-      <button class="page-btn" [disabled]="productPageNumber === productTotalPages"
-        (click)="loadProductsModal(productPageNumber + 1)">
-        ›
-      </button>
-
-    </div>
+    <app-pagination 
+      [pageNumber]="productPageNumber" 
+      [totalPages]="productTotalPages" 
+      [totalCount]="productTotalCount"
+      (pageChange)="loadProductsModal($event)">
+    </app-pagination>
 
     <!-- ACCIONES -->
     <div class="modal-actions">
@@ -357,7 +346,7 @@
 
     <!-- BUSCADOR -->
     <div class="search-row">
-      <select [(ngModel)]="customerSearchField">
+      <select [(ngModel)]="customerSearchField" (change)="searchCustomers()"> <!-- 🔥 Cambio aquí -->
         <option value="id">Código</option>
         <option value="name">Nombre</option>
         <option value="lastname">Apellido</option>
@@ -365,7 +354,8 @@
       </select>
 
       <input type="text" [(ngModel)]="customerSearchValue" (input)="searchCustomers()"
-        [attr.inputmode]="customerSearchField === 'currentBalance' ? 'decimal' : 'text'" placeholder="Buscar..." />
+        [attr.inputmode]="customerSearchField === 'currentBalance' ? 'decimal' : 'text'" 
+        placeholder="Buscar..." />
     </div>
 
     <!-- TABLA -->
@@ -397,24 +387,12 @@
 
     </div>
     <!-- PAGINACIÓN CLIENTES -->
-    <div class="modal-pagination">
-
-      <button class="page-btn" [disabled]="customerPageNumber === 1"
-        (click)="loadCustomersModal(customerPageNumber - 1)">
-        ‹
-      </button>
-
-      <button class="page-btn" *ngFor="let p of [].constructor(customerTotalPages); let i = index"
-        [class.active]="customerPageNumber === (i + 1)" (click)="loadCustomersModal(i + 1)">
-        {{ i + 1 }}
-      </button>
-
-      <button class="page-btn" [disabled]="customerPageNumber === customerTotalPages"
-        (click)="loadCustomersModal(customerPageNumber + 1)">
-        ›
-      </button>
-
-    </div>
+    <app-pagination 
+      [pageNumber]="customerPageNumber" 
+      [totalPages]="customerTotalPages" 
+      [totalCount]="customersTotalCount"
+      (pageChange)="loadCustomersModal($event)">
+    </app-pagination>
 
 
     <!-- ACCIONES -->

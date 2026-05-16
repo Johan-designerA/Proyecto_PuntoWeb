@@ -20,4 +20,8 @@
     <ProjectReference Include="..\NorthWind.Sales.Backend.Repositories\NorthWind.Sales.Backend.Repositories.csproj" />
   </ItemGroup>
 
+  <ItemGroup>
+    <Folder Include="Migrations\NorthWindSales\" />
+  </ItemGroup>
+
 </Project>

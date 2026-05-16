@@ -53,7 +53,10 @@
       </table>
     </div>
 
-    <app-pagination [pageNumber]="pageNumber" [totalPages]="totalPages" [totalCount]="totalCount"
+    <app-pagination 
+    [pageNumber]="pageNumber" 
+    [totalPages]="totalPages" 
+    [totalCount]="totalCount"
       (pageChange)="loadCustomers($event)" />
   </article>
 

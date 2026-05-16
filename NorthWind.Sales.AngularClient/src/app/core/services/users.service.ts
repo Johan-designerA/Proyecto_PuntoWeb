@@ -2,7 +2,7 @@ import { inject, Injectable } from '@angular/core';
 import { HttpClient, HttpParams } from '@angular/common/http';
 import { Observable } from 'rxjs';
 
-import { AppUser, CreateUserRequest, PagedResult, UpdateUserRequest } from '../models/api.models';
+import { AppUser, CreateUserRequest, PagedResult, UpdateProfilePhotoRequest, UpdateUserRequest } from '../models/api.models';
 
 @Injectable({ providedIn: 'root' })
 export class UsersService {
@@ -45,6 +45,10 @@ export class UsersService {
 
   updateUser(userId: string, request: UpdateUserRequest): Observable<AppUser> {
     return this.http.put<AppUser>(`${this.baseUrl}/${userId}`, request);
+  }
+
+  updateCurrentUserProfilePhoto(request: UpdateProfilePhotoRequest): Observable<AppUser> {
+    return this.http.put<AppUser>(`${this.baseUrl}/me/foto-perfil`, request);
   }
 
   deleteUser(userId: string): Observable<void> {

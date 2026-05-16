@@ -7,5 +7,6 @@ public interface IUsersService
     Task<UserDto?> GetByIdAsync(string userId);
     Task<UserDto> CreateAsync(CreateUserDto user);
     Task<UserDto> UpdateAsync(string userId, UpdateUserDto user);
+    Task<UserDto> UpdateCurrentProfilePhotoAsync(UpdateProfilePhotoDto profilePhoto);
     Task DeleteAsync(string userId);
 }

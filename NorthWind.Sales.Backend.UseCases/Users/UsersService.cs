@@ -85,6 +85,18 @@ internal class UsersService(
         return await usersRepository.UpdateUser(normalizedId, user);
     }
 
+    public async Task<UserDto> UpdateCurrentProfilePhotoAsync(UpdateProfilePhotoDto profilePhoto)
+    {
+        GuardUser.AgainstUnauthenticated(userService);
+
+        var currentUser = await usersRepository.GetUserByEmail(userService.UserName)
+            ?? throw new ValidationException([
+                new ValidationError(nameof(userService.UserName), "El usuario no existe.")
+            ]);
+
+        return await usersRepository.UpdateProfilePhoto(currentUser.Id, profilePhoto.FotoPerfil);
+    }
+
     public async Task DeleteAsync(string userId)
     {
         GuardUser.AgainstUnauthenticated(userService);

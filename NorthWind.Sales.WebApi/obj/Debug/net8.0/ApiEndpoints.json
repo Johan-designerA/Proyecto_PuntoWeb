@@ -431,6 +431,28 @@
     ]
   },
   {
+    "ContainingType": "Microsoft.AspNetCore.Builder.UserProfileController\u002B\u003C\u003Ec",
+    "Method": "\u003CUseUserProfileController\u003Eb__0_0",
+    "RelativePath": "user/Profile",
+    "HttpMethod": "PUT",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "userData",
+        "Type": "NorthWind.Membership.Entities.Dtos.UserProfile.UpdateUserProfileDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
     "ContainingType": "Microsoft.AspNetCore.Builder.UserRegistrationController\u002B\u003C\u003Ec",
     "Method": "\u003CUseUserRegistrationController\u003Eb__0_0",
     "RelativePath": "user/Register",
@@ -454,7 +476,7 @@
   },
   {
     "ContainingType": "Microsoft.AspNetCore.Builder.UsersController\u002B\u003C\u003Ec",
-    "Method": "\u003CUseUsersController\u003Eb__0_1",
+    "Method": "\u003CUseUsersController\u003Eb__0_2",
     "RelativePath": "users/",
     "HttpMethod": "GET",
     "IsController": false,
@@ -493,7 +515,7 @@
   },
   {
     "ContainingType": "Microsoft.AspNetCore.Builder.UsersController\u002B\u003C\u003Ec",
-    "Method": "\u003CUseUsersController\u003Eb__0_3",
+    "Method": "\u003CUseUsersController\u003Eb__0_4",
     "RelativePath": "users/",
     "HttpMethod": "POST",
     "IsController": false,
@@ -515,7 +537,7 @@
   },
   {
     "ContainingType": "Microsoft.AspNetCore.Builder.UsersController\u002B\u003C\u003Ec",
-    "Method": "\u003CUseUsersController\u003Eb__0_2",
+    "Method": "\u003CUseUsersController\u003Eb__0_3",
     "RelativePath": "users/{userId}",
     "HttpMethod": "GET",
     "IsController": false,
@@ -537,7 +559,7 @@
   },
   {
     "ContainingType": "Microsoft.AspNetCore.Builder.UsersController\u002B\u003C\u003Ec",
-    "Method": "\u003CUseUsersController\u003Eb__0_4",
+    "Method": "\u003CUseUsersController\u003Eb__0_5",
     "RelativePath": "users/{userId}",
     "HttpMethod": "PUT",
     "IsController": false,
@@ -564,7 +586,7 @@
   },
   {
     "ContainingType": "Microsoft.AspNetCore.Builder.UsersController\u002B\u003C\u003Ec",
-    "Method": "\u003CUseUsersController\u003Eb__0_5",
+    "Method": "\u003CUseUsersController\u003Eb__0_6",
     "RelativePath": "users/{userId}",
     "HttpMethod": "DELETE",
     "IsController": false,
@@ -592,6 +614,28 @@
     "IsController": false,
     "Order": 0,
     "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Microsoft.AspNetCore.Builder.UsersController\u002B\u003C\u003Ec",
+    "Method": "\u003CUseUsersController\u003Eb__0_1",
+    "RelativePath": "users/me/foto-perfil",
+    "HttpMethod": "PUT",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "profilePhoto",
+        "Type": "NorthWind.Sales.Entities.Dtos.Users.UpdateProfilePhotoDto",
+        "IsRequired": true
+      }
+    ],
     "ReturnTypes": [
       {
         "Type": "System.Void",

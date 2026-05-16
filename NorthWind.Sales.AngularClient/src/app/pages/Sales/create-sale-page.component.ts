@@ -24,6 +24,8 @@ import { extractApiErrors } from '../../core/utils/api-error';
 import { getFieldErrors } from '../../shared/validation/validation.helpers';
 import { SalesService } from '../../core/services/sales.service';
 
+import { PaginationComponent } from '../../shared/pagination/pagination.component';
+
 
 type DraftOrder = {
   customerId: string;
@@ -41,7 +43,7 @@ type DraftOrder = {
 @Component({
   selector: 'app-create-sale-page',
   standalone: true,
-  imports: [CommonModule, ReactiveFormsModule, FormsModule],
+  imports: [CommonModule, ReactiveFormsModule, FormsModule, PaginationComponent],
   templateUrl: './create-sale-page.component.html',
   styleUrl: './create-sale-page.component.scss',
 })
@@ -80,6 +82,7 @@ get selectedTaxRate(): number {
 protected productPageNumber = 1;
 protected productPageSize = 5;
 protected productTotalPages = 0;
+protected productTotalCount =0; // variable para ver cantidad (registros) de productos
 
 
   protected submitting = false;
@@ -196,45 +199,35 @@ protected productTotalPages = 0;
     document.body.style.overflow = 'auto';
   }
 
-
   searchCustomers(): void {
     let value = this.customerSearchValue.trim();
+    const field = this.customerSearchField;
 
-    let searchParam = '';
-
+    // 1. Validaciones de entrada
     if (value !== '') {
-
-      if (this.customerSearchField === 'currentBalance') {
-        const numeric = Number(value);
-
-        if (!isNaN(numeric)) {
-          searchParam = `currentBalance:${numeric}`;
-        } else {
+      if (field === 'currentBalance') {
+        if (isNaN(Number(value))) {
           this.customers = [];
+          this.customersTotalCount = 0;
+          this.customerTotalPages = 0;
           return;
         }
-
-      } else {
-
-        if (this.customerSearchField === 'id') {
-          value = value.toUpperCase(); // 🔥 igual que Customers
-        }
-
-        searchParam = `${this.customerSearchField}:${value}`;
+      } else if (field === 'id') {
+        value = value.toUpperCase();
       }
     }
 
-    this.customersService.getCustomers(1, 20, searchParam)
-      .subscribe({
-        next: (res) => {
-          this.customers = res.items;
-        },
-        error: () => {
-          this.customers = [];
-        }
-      });
-  }
+    // 2. Sincronizamos el Formulario Reactivo con lo que el usuario escribió
+    // Esto es vital para que loadCustomersModal sepa qué buscar al cambiar de página
+    this.customerSearchForm.patchValue({
+      field: field,
+      value: value
+    });
 
+    // 3. Reiniciamos a la página 1
+    this.loadCustomersModal(1);
+  }
+  
   selectCustomer(customer: Customer): void {
 
     this.form.patchValue({
@@ -258,32 +251,25 @@ protected productTotalPages = 0;
   protected customerPageNumber = 1;
   protected customerPageSize = 5;
   protected customerTotalPages = 0;
+  protected customersTotalCount =0; // variable para ver cantidad (registros) de clientes
 
   loadCustomersModal(page = this.customerPageNumber): void {
-
     this.customerPageNumber = page;
 
     const { field, value } = this.customerSearchForm.getRawValue();
     let cleanValue = (value ?? '').toString().trim();
-
+    
     let searchParam = '';
 
     if (cleanValue !== '') {
-
+      // Validaciones de formato para la API
       if (field === 'currentBalance') {
         const numeric = Number(cleanValue);
-
         if (!isNaN(numeric)) {
           searchParam = `${field}:${numeric}`;
         }
-
       } else {
-
-        // 🔥 CLAVE: IGUAL QUE CUSTOMERS PAGE
-        if (field === 'id') {
-          cleanValue = cleanValue.toUpperCase();
-        }
-
+        if (field === 'id') cleanValue = cleanValue.toUpperCase();
         searchParam = `${field}:${cleanValue}`;
       }
     }
@@ -294,11 +280,25 @@ protected productTotalPages = 0;
       searchParam
     ).subscribe({
       next: (response) => {
-        this.customers = response.items;
-        this.customerTotalPages = response.totalPages;
+        // 1. Filtrar solo los activos (Saldo <= 0)
+        const activeCustomers = response.items.filter(c => Number(c.currentBalance) <= 0);
+        this.customers = activeCustomers;
+        // 2. Lógica de Paginación Inteligente
+        if (activeCustomers.length > 0) {
+          // Si el filtrado redujo la cantidad de items de la página, "bloqueamos" a 1 página 
+          // para que no naveguen a páginas con datos que no coinciden con el filtro activo.
+          this.customerTotalPages = activeCustomers.length < response.items.length ? 1 : response.totalPages;
+          // this.customersTotalCount = activeCustomers.length;
+          this.customersTotalCount = response.totalCount;
+        } else {
+          this.customerTotalPages = 0;
+          this.customersTotalCount = 0;
+        }
       },
       error: () => {
         this.customers = [];
+        this.customerTotalPages = 0;
+        this.customersTotalCount = 0;
       }
     });
   }
@@ -808,6 +808,7 @@ loadProductsModal(page = 1): void {
     next: (res) => {
       this.filteredProducts = (res.items ?? []).filter(p => p.unitsInStock > 0 && p.estado);
       this.productTotalPages = res.totalPages;
+      this.productTotalCount = res.totalCount;
     },
     error: () => {
       this.filteredProducts = [];

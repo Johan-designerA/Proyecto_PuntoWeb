@@ -60,11 +60,22 @@ internal static class Startup
 
         builder.Services.AddAuthorization();
 
+        // --- AGREGAR ESTO  PARA HABILITAR SWAGGER CON AUTENTICACIÓN JWT ---
+        builder.Services.AddEndpointsApiExplorer();
+        builder.Services.AddSwaggerGenBearer();
+
         return builder.Build();
     }
 
     public static WebApplication ConfigureWebApplication(this WebApplication app)
     {
+        // --- AGREGAR ESTO  PARA HABILITAR SWAGGER CON AUTENTICACIÓN JWT ---
+        if (app.Environment.IsDevelopment())
+        {
+            app.UseSwagger();
+            app.UseSwaggerUI();
+        }
+
         string webRootPath = app.Environment.WebRootPath ??
             Path.Combine(app.Environment.ContentRootPath, "wwwroot");
         string angularBrowserOutputPath = Path.Combine(webRootPath, "browser");

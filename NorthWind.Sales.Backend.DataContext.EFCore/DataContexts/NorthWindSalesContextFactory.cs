@@ -11,6 +11,7 @@ IDesignTimeDbContextFactory<NorthWindSalesContext>
         {
             ConnectionString = "Server=(localdb)\\MSSQLLocalDB;Database=NorthWindDB;Trusted_Connection=True;TrustServerCertificate=True;",
             DomainLogsConnectionString = "Server=(localdb)\\MSSQLLocalDB;Database=NorthWindLogsDB;Trusted_Connection=True;TrustServerCertificate=True;"
+
         });
         return new NorthWindSalesContext(dbOptions);
     }

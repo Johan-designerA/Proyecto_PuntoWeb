@@ -1,0 +1,44 @@
+{
+  "/user": {
+    "target": "https://localhost:7069",
+    "secure": false,
+    "changeOrigin": true,
+    "logLevel": "debug"
+  },
+  "/users": {
+    "target": "https://localhost:7069",
+    "secure": false,
+    "changeOrigin": true,
+    "logLevel": "debug"
+  },
+  "/customers": {
+    "target": "https://localhost:7069",
+    "secure": false,
+    "changeOrigin": true,
+    "logLevel": "debug"
+  },
+  "/products": {
+    "target": "https://localhost:7069",
+    "secure": false,
+    "changeOrigin": true,
+    "logLevel": "debug"
+  },
+  "/locations": {
+    "target": "https://localhost:7069",
+    "secure": false,
+    "changeOrigin": true,
+    "logLevel": "debug"
+  },
+  "/sales": {
+    "target": "https://localhost:7069",
+    "secure": false,
+    "changeOrigin": true,
+    "logLevel": "debug"
+  },
+  "/CreateOrder": {
+    "target": "https://localhost:7069",
+    "secure": false,
+    "changeOrigin": true,
+    "logLevel": "debug"
+  }
+}

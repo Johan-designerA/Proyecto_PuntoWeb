@@ -14,6 +14,10 @@ public static class UsersController
                 return user is null ? Results.NotFound() : Results.Ok(user);
             });
 
+        group.MapPut("/me/foto-perfil",
+            async (UpdateProfilePhotoDto profilePhoto, IUsersService service) =>
+                Results.Ok(await service.UpdateCurrentProfilePhotoAsync(profilePhoto)));
+
 
         group.MapGet(string.Empty,
     async (int pageNumber, int pageSize, string? field, string? value, IUsersService service) =>

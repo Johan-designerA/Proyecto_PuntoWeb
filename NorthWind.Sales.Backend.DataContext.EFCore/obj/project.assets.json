@@ -1,5 +1,5 @@
 {
-  "version": 3,
+  "version": 4,
   "targets": {
     "net8.0": {
       "Azure.Core/1.38.0": {
@@ -1037,6 +1037,54 @@
           "buildTransitive/Mono.TextTemplating.targets": {}
         }
       },
+      "NorthWind.Membership.Backend.AspNetIdentity/1.0.9": {
+        "type": "package",
+        "dependencies": {
+          "Microsoft.AspNetCore.Identity.EntityFrameworkCore": "8.0.23",
+          "Microsoft.EntityFrameworkCore.SqlServer": "9.0.9",
+          "NorthWind.Membership.Backend.Core": "1.0.9"
+        },
+        "compile": {
+          "lib/net8.0/NorthWind.Membership.Backend.AspNetIdentity.dll": {
+            "related": ".runtimeconfig.json"
+          }
+        },
+        "runtime": {
+          "lib/net8.0/NorthWind.Membership.Backend.AspNetIdentity.dll": {
+            "related": ".runtimeconfig.json"
+          }
+        }
+      },
+      "NorthWind.Membership.Backend.Core/1.0.9": {
+        "type": "package",
+        "dependencies": {
+          "Microsoft.IdentityModel.JsonWebTokens": "8.15.0",
+          "NorthWind.Membership.Entities": "1.0.9",
+          "NorthWind.Result.Entities": "1.0.0"
+        },
+        "compile": {
+          "lib/net8.0/NorthWind.Membership.Backend.Core.dll": {}
+        },
+        "runtime": {
+          "lib/net8.0/NorthWind.Membership.Backend.Core.dll": {}
+        },
+        "frameworkReferences": [
+          "Microsoft.AspNetCore.App"
+        ]
+      },
+      "NorthWind.Membership.Entities/1.0.9": {
+        "type": "package",
+        "dependencies": {
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "10.0.2",
+          "NorthWind.Validation.Entities": "1.0.0"
+        },
+        "compile": {
+          "lib/net8.0/NorthWind.Membership.Entities.dll": {}
+        },
+        "runtime": {
+          "lib/net8.0/NorthWind.Membership.Entities.dll": {}
+        }
+      },
       "NorthWind.Result.Entities/1.0.0": {
         "type": "package",
         "compile": {
@@ -1725,53 +1773,6 @@
           "Microsoft.AspNetCore.App"
         ]
       },
-      "NorthWind.Membership.Backend.AspNetIdentity/1.0.1": {
-        "type": "project",
-        "framework": ".NETCoreApp,Version=v8.0",
-        "dependencies": {
-          "Microsoft.AspNetCore.Identity.EntityFrameworkCore": "8.0.23",
-          "Microsoft.EntityFrameworkCore.SqlServer": "9.0.9",
-          "NorthWind.Membership.Backend.Core": "1.0.1"
-        },
-        "compile": {
-          "bin/placeholder/NorthWind.Membership.Backend.AspNetIdentity.dll": {}
-        },
-        "runtime": {
-          "bin/placeholder/NorthWind.Membership.Backend.AspNetIdentity.dll": {}
-        }
-      },
-      "NorthWind.Membership.Backend.Core/1.0.1": {
-        "type": "project",
-        "framework": ".NETCoreApp,Version=v8.0",
-        "dependencies": {
-          "Microsoft.IdentityModel.JsonWebTokens": "8.15.0",
-          "NorthWind.Membership.Entities": "1.0.2",
-          "NorthWind.Result.Entities": "1.0.0"
-        },
-        "compile": {
-          "bin/placeholder/NorthWind.Membership.Backend.Core.dll": {}
-        },
-        "runtime": {
-          "bin/placeholder/NorthWind.Membership.Backend.Core.dll": {}
-        },
-        "frameworkReferences": [
-          "Microsoft.AspNetCore.App"
-        ]
-      },
-      "NorthWind.Membership.Entities/1.0.2": {
-        "type": "project",
-        "framework": ".NETCoreApp,Version=v8.0",
-        "dependencies": {
-          "Microsoft.Extensions.DependencyInjection.Abstractions": "10.0.2",
-          "NorthWind.Validation.Entities": "1.0.0"
-        },
-        "compile": {
-          "bin/placeholder/NorthWind.Membership.Entities.dll": {}
-        },
-        "runtime": {
-          "bin/placeholder/NorthWind.Membership.Entities.dll": {}
-        }
-      },
       "NorthWind.Sales.Backend.BusinessObjects/1.0.0": {
         "type": "project",
         "framework": ".NETCoreApp,Version=v8.0",
@@ -1798,7 +1799,7 @@
           "Microsoft.AspNetCore.Identity.EntityFrameworkCore": "8.0.23",
           "Microsoft.EntityFrameworkCore.SqlServer": "9.0.9",
           "Microsoft.Extensions.DependencyInjection.Abstractions": "10.0.2",
-          "NorthWind.Membership.Backend.AspNetIdentity": "1.0.1",
+          "NorthWind.Membership.Backend.AspNetIdentity": "1.0.9",
           "NorthWind.Sales.Backend.BusinessObjects": "1.0.0"
         },
         "compile": {
@@ -3781,8 +3782,42 @@
         "readme.md"
       ]
     },
+    "NorthWind.Membership.Backend.AspNetIdentity/1.0.9": {
+      "sha512": "jPPbUz+YRREQtkiaeqyJ/f1B3qGcBgxPjpswQcDdUwRJrkFhjynZrlyXh1bmJYSyKfmM8TdUaBZwuzriMDDpFQ==",
+      "type": "package",
+      "path": "northwind.membership.backend.aspnetidentity/1.0.9",
+      "files": [
+        ".nupkg.metadata",
+        "lib/net8.0/NorthWind.Membership.Backend.AspNetIdentity.dll",
+        "lib/net8.0/NorthWind.Membership.Backend.AspNetIdentity.runtimeconfig.json",
+        "northwind.membership.backend.aspnetidentity.1.0.9.nupkg.sha512",
+        "northwind.membership.backend.aspnetidentity.nuspec"
+      ]
+    },
+    "NorthWind.Membership.Backend.Core/1.0.9": {
+      "sha512": "D1cgTziQmXr9BB2oB2RpQGIKXvPmBaNnnMptFtbtiS4Qb6mWss43/jVnQzRyp9l6K3nDMrD/NSauROlwd08Gqw==",
+      "type": "package",
+      "path": "northwind.membership.backend.core/1.0.9",
+      "files": [
+        ".nupkg.metadata",
+        "lib/net8.0/NorthWind.Membership.Backend.Core.dll",
+        "northwind.membership.backend.core.1.0.9.nupkg.sha512",
+        "northwind.membership.backend.core.nuspec"
+      ]
+    },
+    "NorthWind.Membership.Entities/1.0.9": {
+      "sha512": "1TA9gTWt6p0sv5XagE2dJsM9kyCwCoMOygvaMH1gSd9UATNCxQodS2/exvSwdm3XSpfqwUo7e1Wurhg2LX6CkQ==",
+      "type": "package",
+      "path": "northwind.membership.entities/1.0.9",
+      "files": [
+        ".nupkg.metadata",
+        "lib/net8.0/NorthWind.Membership.Entities.dll",
+        "northwind.membership.entities.1.0.9.nupkg.sha512",
+        "northwind.membership.entities.nuspec"
+      ]
+    },
     "NorthWind.Result.Entities/1.0.0": {
-      "sha512": "TaY4FHrUCEcKkmGN1z003ilnNwmbmYSljYTAkgh8lnZ9dmdSRxc7q+Fz5RPlZNSZ+Hqt+KmopqAfSPFMvFVb0A==",
+      "sha512": "Fr3dzbfHblVa7j3Yrsm2bHSeLBBqSpjGAJ1VVf3cMWtKUOqCMdeLo5Yc4gSP3ZeKp/wOpJWZhCQxuXnRWQftWA==",
       "type": "package",
       "path": "northwind.result.entities/1.0.0",
       "files": [
@@ -4884,21 +4919,6 @@
       "path": "../NorthWind.Exceptions.Entities/NorthWind.Exceptions.Entities.csproj",
       "msbuildProject": "../NorthWind.Exceptions.Entities/NorthWind.Exceptions.Entities.csproj"
     },
-    "NorthWind.Membership.Backend.AspNetIdentity/1.0.1": {
-      "type": "project",
-      "path": "../NorthWind.Membership/NorthWind.Membership.Backend.AspNetIdentity/NorthWind.Membership.Backend.AspNetIdentity.csproj",
-      "msbuildProject": "../NorthWind.Membership/NorthWind.Membership.Backend.AspNetIdentity/NorthWind.Membership.Backend.AspNetIdentity.csproj"
-    },
-    "NorthWind.Membership.Backend.Core/1.0.1": {
-      "type": "project",
-      "path": "../NorthWind.Membership/NorthWind.Membership.Backend.Core/NorthWind.Membership.Backend.Core.csproj",
-      "msbuildProject": "../NorthWind.Membership/NorthWind.Membership.Backend.Core/NorthWind.Membership.Backend.Core.csproj"
-    },
-    "NorthWind.Membership.Entities/1.0.2": {
-      "type": "project",
-      "path": "../NorthWind.Membership/NorthWind.Membership.Entities/NorthWind.Membership.Entities.csproj",
-      "msbuildProject": "../NorthWind.Membership/NorthWind.Membership.Entities/NorthWind.Membership.Entities.csproj"
-    },
     "NorthWind.Sales.Backend.BusinessObjects/1.0.0": {
       "type": "project",
       "path": "../NorthWind.Sales.Backend.BusinessObjects/NorthWind.Sales.Backend.BusinessObjects.csproj",
@@ -4940,23 +4960,24 @@
     ]
   },
   "packageFolders": {
-    "C:\\Users\\Johan\\.nuget\\packages\\": {},
+    "C:\\Users\\kdami\\.nuget\\packages\\": {},
     "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\MOVILES\\APLICACIONES_MOVILES\\JohanAngular\\NorthWindAngular\\NorthWind.Sales.Backend.DataContext.EFCore\\NorthWind.Sales.Backend.DataContext.EFCore.csproj",
+      "projectUniqueName": "C:\\ProyectoMoviles\\NorthWind.Sales.Backend.DataContext.EFCore\\NorthWind.Sales.Backend.DataContext.EFCore.csproj",
       "projectName": "NorthWind.Sales.Backend.DataContext.EFCore",
-      "projectPath": "C:\\MOVILES\\APLICACIONES_MOVILES\\JohanAngular\\NorthWindAngular\\NorthWind.Sales.Backend.DataContext.EFCore\\NorthWind.Sales.Backend.DataContext.EFCore.csproj",
-      "packagesPath": "C:\\Users\\Johan\\.nuget\\packages\\",
-      "outputPath": "C:\\MOVILES\\APLICACIONES_MOVILES\\JohanAngular\\NorthWindAngular\\NorthWind.Sales.Backend.DataContext.EFCore\\obj\\",
+      "projectPath": "C:\\ProyectoMoviles\\NorthWind.Sales.Backend.DataContext.EFCore\\NorthWind.Sales.Backend.DataContext.EFCore.csproj",
+      "packagesPath": "C:\\Users\\kdami\\.nuget\\packages\\",
+      "outputPath": "C:\\ProyectoMoviles\\NorthWind.Sales.Backend.DataContext.EFCore\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
       ],
       "configFilePaths": [
-        "C:\\Users\\Johan\\AppData\\Roaming\\NuGet\\NuGet.Config",
+        "C:\\ProyectoMoviles\\NuGet.Config",
+        "C:\\Users\\kdami\\AppData\\Roaming\\NuGet\\NuGet.Config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
       ],
@@ -4964,17 +4985,18 @@
         "net8.0"
       ],
       "sources": {
-        "C:\\MOVILES\\APLICACIONES_MOVILES\\JohanAngular\\NorthWind.Packages": {},
+        "C:\\Johan.Pakage": {},
         "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
         "C:\\Program Files\\dotnet\\library-packs": {},
         "https://api.nuget.org/v3/index.json": {}
       },
       "frameworks": {
         "net8.0": {
+          "framework": "net8.0",
           "targetAlias": "net8.0",
           "projectReferences": {
-            "C:\\MOVILES\\APLICACIONES_MOVILES\\JohanAngular\\NorthWindAngular\\NorthWind.Sales.Backend.Repositories\\NorthWind.Sales.Backend.Repositories.csproj": {
-              "projectPath": "C:\\MOVILES\\APLICACIONES_MOVILES\\JohanAngular\\NorthWindAngular\\NorthWind.Sales.Backend.Repositories\\NorthWind.Sales.Backend.Repositories.csproj"
+            "C:\\ProyectoMoviles\\NorthWind.Sales.Backend.Repositories\\NorthWind.Sales.Backend.Repositories.csproj": {
+              "projectPath": "C:\\ProyectoMoviles\\NorthWind.Sales.Backend.Repositories\\NorthWind.Sales.Backend.Repositories.csproj"
             }
           }
         }
@@ -4989,10 +5011,11 @@
         "auditLevel": "low",
         "auditMode": "direct"
       },
-      "SdkAnalysisLevel": "10.0.200"
+      "SdkAnalysisLevel": "10.0.300"
     },
     "frameworks": {
       "net8.0": {
+        "framework": "net8.0",
         "targetAlias": "net8.0",
         "dependencies": {
           "Microsoft.EntityFrameworkCore.SqlServer": {
@@ -5030,7 +5053,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.202/PortableRuntimeIdentifierGraph.json"
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.300/PortableRuntimeIdentifierGraph.json"
       }
     }
   }

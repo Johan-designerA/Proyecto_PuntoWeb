@@ -51,6 +51,7 @@ internal class UsersRepository(
                 Email = x.user.Email ?? string.Empty,
                 FirstName = x.user.FirstName ?? string.Empty,
                 LastName = x.user.LastName ?? string.Empty,
+                FotoPerfil = EncodeFotoPerfil(x.user.FotoPerfil),
                 Role = MembershipRoles.Normalize(
                     x.role != null ? x.role.Name : MembershipRoles.Employee
                 ),
@@ -92,6 +93,7 @@ internal class UsersRepository(
                 Email = user.Email ?? string.Empty,
                 FirstName = user.FirstName ?? string.Empty,
                 LastName = user.LastName ?? string.Empty,
+                FotoPerfil = EncodeFotoPerfil(user.FotoPerfil),
                 Role = MembershipRoles.Normalize(role != null ? role.Name : MembershipRoles.Employee),
                 EmailConfirmed = user.EmailConfirmed
             }).SingleOrDefaultAsync();
@@ -113,6 +115,7 @@ internal class UsersRepository(
                 Email = user.Email ?? string.Empty,
                 FirstName = user.FirstName ?? string.Empty,
                 LastName = user.LastName ?? string.Empty,
+                FotoPerfil = EncodeFotoPerfil(user.FotoPerfil),
                 Role = MembershipRoles.Normalize(role != null ? role.Name : MembershipRoles.Employee),
                 EmailConfirmed = user.EmailConfirmed
             }).SingleOrDefaultAsync();
@@ -131,6 +134,7 @@ internal class UsersRepository(
             NormalizedEmail = NormalizeEmail(user.Email),
             FirstName = user.FirstName,
             LastName = user.LastName,
+            FotoPerfil = DecodeFotoPerfil(user.FotoPerfil),
             EmailConfirmed = user.EmailConfirmed,
             SecurityStamp = Guid.NewGuid().ToString(),
             ConcurrencyStamp = Guid.NewGuid().ToString()
@@ -155,6 +159,10 @@ internal class UsersRepository(
         entity.NormalizedUserName = NormalizeEmail(user.Email);
         entity.FirstName = user.FirstName;
         entity.LastName = user.LastName;
+        if (user.FotoPerfil is not null)
+        {
+            entity.FotoPerfil = DecodeFotoPerfil(user.FotoPerfil);
+        }
         entity.EmailConfirmed = user.EmailConfirmed;
         entity.ConcurrencyStamp = Guid.NewGuid().ToString();
 
@@ -166,6 +174,18 @@ internal class UsersRepository(
 
         await context.SaveChangesAsync();
         await SetRoleAsync(entity.Id, user.Role);
+        return await GetUser(entity.Id) ?? throw UserNotFound();
+    }
+
+    public async Task<UserDto> UpdateProfilePhoto(string userId, string? fotoPerfil)
+    {
+        var entity = await context.Users.SingleOrDefaultAsync(current => current.Id == userId)
+            ?? throw UserNotFound();
+
+        entity.FotoPerfil = DecodeFotoPerfil(fotoPerfil);
+        entity.ConcurrencyStamp = Guid.NewGuid().ToString();
+
+        await context.SaveChangesAsync();
         return await GetUser(entity.Id) ?? throw UserNotFound();
     }
 
@@ -263,6 +283,28 @@ internal class UsersRepository(
 
     private static string NormalizeEmail(string email) =>
         (email ?? string.Empty).Trim().ToUpperInvariant();
+
+    private static string? EncodeFotoPerfil(byte[]? fotoPerfil) =>
+        fotoPerfil is null || fotoPerfil.Length == 0
+            ? null
+            : Convert.ToBase64String(fotoPerfil);
+
+    private static byte[]? DecodeFotoPerfil(string? fotoPerfil)
+    {
+        if (string.IsNullOrWhiteSpace(fotoPerfil))
+        {
+            return null;
+        }
+
+        string base64 = fotoPerfil.Trim();
+        int commaIndex = base64.IndexOf(',');
+        if (commaIndex >= 0)
+        {
+            base64 = base64[(commaIndex + 1)..];
+        }
+
+        return Convert.FromBase64String(base64);
+    }
 
     private static ValidationException UserNotFound() =>
         new([

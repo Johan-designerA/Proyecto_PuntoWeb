@@ -4,29 +4,63 @@
   align-items: center;
   gap: 1rem;
   flex-wrap: wrap;
+  padding: 0.5rem 0; // Un poco de aire arriba y abajo
 }
 
 .summary {
   color: #5e6c67;
-  font-size: 0.95rem;
+  font-size: 0.85rem;
+  font-weight: 500;
 }
 
 .actions {
   display: flex;
-  gap: 0.5rem;
-  flex-wrap: wrap;
+  gap: 0.4rem; // Espacio entre botones
+  align-items: center;
 }
 
 button {
   border: none;
   border-radius: 999px;
-  padding: 0.65rem 0.95rem;
+  
+  /* 🔥 CAMBIOS CLAVE AQUÍ */
+  min-width: 42px;         /* Ancho mínimo para que el círculo no se aplaste */
+  height: 42px;            /* Altura fija para mantener simetría */
+  padding: 0 10px;         /* Padding lateral para números de 3+ dígitos */
+  
+  display: inline-flex;    /* Para centrar el número */
+  align-items: center;
+  justify-content: center;
+  
   background: #d9e4dd;
   color: #16322b;
   cursor: pointer;
+  font-weight: 600;
+  font-size: 0.9rem;
+  transition: all 0.2s ease;
+  
+  /* Evita que los números "tiemblen" al cambiar entre 99 y 100 */
+  font-variant-numeric: tabular-nums; 
+
+  &:hover:not(:disabled) {
+    background: #c8d6ce;
+  }
+
+  &:disabled {
+    cursor: not-allowed;
+    opacity: 0.5;
+  }
 }
 
 button.active {
   background: #16322b;
   color: #f4f2ea;
+  box-shadow: 0 4px 10px rgba(22, 50, 43, 0.2);
+}
+
+/* Opcional: Si quieres que Anterior/Siguiente sean un poco más anchos */
+button:first-of-type, 
+button:last-of-type {
+  padding: 0 1.2rem;
+  min-width: auto; 
 }

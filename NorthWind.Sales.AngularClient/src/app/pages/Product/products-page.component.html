@@ -115,12 +115,36 @@
         <small class="field-error" *ngFor="let error of fieldErrors('estado')">{{ error }}</small>
       </label>
 
-      <label>
+      <!-- <label>
         <span>Imagen del producto</span>
         <input type="file" accept="image/*" (change)="onImageSelected($event)" />
         <div class="file-summary" *ngIf="imageFileName">
           <span>{{ imageFileName }}</span>
           <button type="button" class="link danger" (click)="clearImage()">Quitar</button>
+        </div>
+      </label> -->
+      <label>
+        <span>Imagen del producto</span>
+        <!-- 🔥 NUEVO: Miniatura de vista previa -->
+        <div class="image-preview-container" *ngIf="imagePreview">
+          <img [src]="imagePreview" alt="Vista previa" class="edit-preview-thumb" />
+        </div>
+
+        <div class="custom-file-upload">
+          <div class="file-button-mock">
+            {{ editing ? 'Cambiar imagen' : 'Seleccionar imagen' }}
+          </div>
+          <span class="file-name-text">
+            {{ imageFileName || 'Ningún archivo seleccionado' }}
+          </span>
+          <input type="file" 
+                accept="image/*" 
+                (change)="onImageSelected($event)" 
+                class="input-file-hidden" />
+        </div>
+
+        <div class="file-summary" *ngIf="imageFileName">
+          <button type="button" class="link danger" (click)="clearImage()">Quitar imagen</button>
         </div>
       </label>
 

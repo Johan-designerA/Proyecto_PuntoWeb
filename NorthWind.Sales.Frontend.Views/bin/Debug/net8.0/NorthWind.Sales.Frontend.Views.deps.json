@@ -9,7 +9,7 @@
       "NorthWind.Sales.Frontend.Views/1.0.0": {
         "dependencies": {
           "Microsoft.AspNetCore.Components.Web": "8.0.22",
-          "NorthWind.Membership.Frontend.RazorViews": "1.0.3",
+          "NorthWind.Membership.Frontend.RazorViews": "1.0.9",
           "NorthWind.RazorComponents": "1.0.0",
           "NorthWind.Sales.Frontend.BusinnessObjects": "1.0.0"
         },
@@ -304,14 +304,32 @@
           }
         }
       },
-      "NorthWind.Validation.Entities/1.0.0": {
+      "NorthWind.Membership.Entities/1.0.9": {
         "dependencies": {
-          "Microsoft.Extensions.DependencyInjection.Abstractions": "10.0.2"
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "10.0.2",
+          "NorthWind.Validation.Entities": "1.0.0"
         },
         "runtime": {
-          "lib/net8.0/NorthWind.Validation.Entities.dll": {
-            "assemblyVersion": "1.0.0.0",
-            "fileVersion": "1.0.0.0"
+          "lib/net8.0/NorthWind.Membership.Entities.dll": {
+            "assemblyVersion": "1.0.9.0",
+            "fileVersion": "1.0.9.0"
+          }
+        }
+      },
+      "NorthWind.Membership.Frontend.RazorViews/1.0.9": {
+        "dependencies": {
+          "Microsoft.AspNetCore.Components.Authorization": "8.0.23",
+          "Microsoft.AspNetCore.Components.Web": "8.0.22",
+          "Microsoft.Extensions.Http": "9.0.9",
+          "Microsoft.IdentityModel.JsonWebTokens": "8.15.0",
+          "NorthWind.HttpDelegatingHandlers": "1.0.0",
+          "NorthWind.Membership.Entities": "1.0.9",
+          "NorthWind.RazorComponents": "1.0.0"
+        },
+        "runtime": {
+          "lib/net8.0/NorthWind.Membership.Frontend.RazorViews.dll": {
+            "assemblyVersion": "1.0.9.0",
+            "fileVersion": "1.0.9.0"
           }
         }
       },
@@ -328,35 +346,6 @@
           "lib/net8.0/System.IO.Pipelines.dll": {
             "assemblyVersion": "8.0.0.0",
             "fileVersion": "8.0.23.53103"
-          }
-        }
-      },
-      "NorthWind.Membership.Entities/1.0.2": {
-        "dependencies": {
-          "Microsoft.Extensions.DependencyInjection.Abstractions": "10.0.2",
-          "NorthWind.Validation.Entities": "1.0.0"
-        },
-        "runtime": {
-          "NorthWind.Membership.Entities.dll": {
-            "assemblyVersion": "1.0.2.0",
-            "fileVersion": "1.0.2.0"
-          }
-        }
-      },
-      "NorthWind.Membership.Frontend.RazorViews/1.0.3": {
-        "dependencies": {
-          "Microsoft.AspNetCore.Components.Authorization": "8.0.23",
-          "Microsoft.AspNetCore.Components.Web": "8.0.22",
-          "Microsoft.Extensions.Http": "9.0.9",
-          "Microsoft.IdentityModel.JsonWebTokens": "8.15.0",
-          "NorthWind.HttpDelegatingHandlers": "1.0.0",
-          "NorthWind.Membership.Entities": "1.0.2",
-          "NorthWind.RazorComponents": "1.0.0"
-        },
-        "runtime": {
-          "NorthWind.Membership.Frontend.RazorViews.dll": {
-            "assemblyVersion": "1.0.3.0",
-            "fileVersion": "1.0.3.0"
           }
         }
       },
@@ -386,6 +375,17 @@
         },
         "runtime": {
           "NorthWind.Sales.Frontend.BusinnessObjects.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "NorthWind.Validation.Entities/1.0.0": {
+        "dependencies": {
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "10.0.2"
+        },
+        "runtime": {
+          "NorthWind.Validation.Entities.dll": {
             "assemblyVersion": "1.0.0.0",
             "fileVersion": "1.0.0.0"
           }
@@ -570,16 +570,23 @@
     "NorthWind.HttpDelegatingHandlers/1.0.0": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-ajOSI1LMYLWpR5Jaap7aKryD0a6P8Kpyj5rtmh+cjPKHW7k10tqek//yhvL58p4cNKucbb9W4aaIIrfJce29dg==",
+      "sha512": "sha512-AQG5xKUztGrAg2iwndGukrp95DaHsubUN+aD8YNH90fLwQ8o0fBZ/+0ys0Ib4Gyp9JtSL9DKYln+ykJOa/lctw==",
       "path": "northwind.httpdelegatinghandlers/1.0.0",
       "hashPath": "northwind.httpdelegatinghandlers.1.0.0.nupkg.sha512"
     },
-    "NorthWind.Validation.Entities/1.0.0": {
+    "NorthWind.Membership.Entities/1.0.9": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-xNQUOLkoOTln7zismbSJ61VArdu0xN63htazY68nzt6rGXn65KfYochP7pgPQUu0hK/y7j+Id/eoibgerXD3gQ==",
-      "path": "northwind.validation.entities/1.0.0",
-      "hashPath": "northwind.validation.entities.1.0.0.nupkg.sha512"
+      "sha512": "sha512-1TA9gTWt6p0sv5XagE2dJsM9kyCwCoMOygvaMH1gSd9UATNCxQodS2/exvSwdm3XSpfqwUo7e1Wurhg2LX6CkQ==",
+      "path": "northwind.membership.entities/1.0.9",
+      "hashPath": "northwind.membership.entities.1.0.9.nupkg.sha512"
+    },
+    "NorthWind.Membership.Frontend.RazorViews/1.0.9": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-PyCZfkZj/T4uxsiv75QWHITNe8s3+OUtp4r+iw+OWmLdFkjGpTQrcYNIu/fQU7CPgsiY4XGbEh1QOrMIezfDSg==",
+      "path": "northwind.membership.frontend.razorviews/1.0.9",
+      "hashPath": "northwind.membership.frontend.razorviews.1.0.9.nupkg.sha512"
     },
     "System.Diagnostics.DiagnosticSource/9.0.9": {
       "type": "package",
@@ -595,16 +602,6 @@
       "path": "system.io.pipelines/8.0.0",
       "hashPath": "system.io.pipelines.8.0.0.nupkg.sha512"
     },
-    "NorthWind.Membership.Entities/1.0.2": {
-      "type": "project",
-      "serviceable": false,
-      "sha512": ""
-    },
-    "NorthWind.Membership.Frontend.RazorViews/1.0.3": {
-      "type": "project",
-      "serviceable": false,
-      "sha512": ""
-    },
     "NorthWind.RazorComponents/1.0.0": {
       "type": "project",
       "serviceable": false,
@@ -616,6 +613,11 @@
       "sha512": ""
     },
     "NorthWind.Sales.Frontend.BusinnessObjects/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "NorthWind.Validation.Entities/1.0.0": {
       "type": "project",
       "serviceable": false,
       "sha512": ""

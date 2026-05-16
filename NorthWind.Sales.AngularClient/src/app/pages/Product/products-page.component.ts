@@ -66,7 +66,8 @@ export class ProductsPageComponent implements OnInit {
     { value: false, label: 'Bloqueado' },
   ];
 
-  protected imageFileName = '';
+  protected imageFileName = ''; 
+  protected imagePreview: string | null = null; // Variable para manejar preview de IMG
 
 
   ngOnInit(): void {
@@ -200,9 +201,13 @@ onlyDecimal(event: Event, controlName: string): void {
     const input = event.target as HTMLInputElement;
     const file = input.files?.[0];
 
+    // if (!file) {
+    //   this.form.controls.imagen.setValue('');
+    //   this.imageFileName = '';
+    //   return;
+    // }
     if (!file) {
-      this.form.controls.imagen.setValue('');
-      this.imageFileName = '';
+      this.clearImage(); // Usa clearImage para limpiar todo
       return;
     }
 
@@ -215,6 +220,7 @@ onlyDecimal(event: Event, controlName: string): void {
     const reader = new FileReader();
     reader.onload = () => {
       const result = reader.result?.toString() ?? '';
+      this.imagePreview = result; // 🔥 Mostrar vista previa local
       const base64 = result.includes(',') ? result.split(',')[1] : result;
       this.form.controls.imagen.setValue(base64);
       this.imageFileName = file.name;
@@ -225,6 +231,7 @@ onlyDecimal(event: Event, controlName: string): void {
   clearImage(): void {
     this.form.controls.imagen.setValue('');
     this.imageFileName = '';
+    this.imagePreview = null; // 🔥 Limpiar vista previa
   }
 
   getProductImage(product: Product): string | null {
@@ -288,6 +295,7 @@ onlyDecimal(event: Event, controlName: string): void {
 
  startCreate(): void {
   this.editing = false;
+  this.imagePreview = null; // 🔥 Limpiar al crear nuevo
 
   this.form.reset({
     id: 0,
@@ -320,6 +328,9 @@ onlyDecimal(event: Event, controlName: string): void {
     imagen: product.imagen ?? '',
   });
   this.imageFileName = product.imagen ? 'Imagen actual' : '';
+
+  // 🔥 NUEVO: Setea la vista previa con la imagen que viene del producto
+  this.imagePreview = product.imagen ? `data:image/*;base64,${product.imagen}` : null;
 
   // 🔥 FORZAR formato visual 2 decimales
   setTimeout(() => {

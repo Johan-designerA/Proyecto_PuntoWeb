@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("NorthWind.Events.Entities")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+470d9bd7e543707e585f0e736826df09ac33e07c")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+381c44b95226c2b6c034dfc7d5c8017747e6e8c9")]
 [assembly: System.Reflection.AssemblyProductAttribute("NorthWind.Events.Entities")]
 [assembly: System.Reflection.AssemblyTitleAttribute("NorthWind.Events.Entities")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

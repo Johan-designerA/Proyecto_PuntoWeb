@@ -27,6 +27,7 @@ export interface AppUser {
   email: string;
   firstName: string;
   lastName: string;
+  fotoPerfil?: string | null;
   role: 'Empleado' | 'Administrador' | 'Cliente' | 'Employee' | 'Administrator';
   emailConfirmed: boolean;
 }
@@ -36,6 +37,7 @@ export interface CreateUserRequest {
   password: string;
   firstName: string;
   lastName: string;
+  fotoPerfil?: string | null;
   role: 'Empleado' | 'Administrador' | 'Cliente';
   emailConfirmed: boolean;
 }
@@ -45,8 +47,13 @@ export interface UpdateUserRequest {
   password?: string | null;
   firstName: string;
   lastName: string;
+  fotoPerfil?: string | null;
   role: 'Empleado' | 'Administrador' | 'Cliente';
   emailConfirmed: boolean;
+}
+
+export interface UpdateProfilePhotoRequest {
+  fotoPerfil?: string | null;
 }
 
 export interface Customer {
