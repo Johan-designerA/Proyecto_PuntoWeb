@@ -1,6 +1,4 @@
-﻿
-
-namespace NorthWind.Sales.Backend.Repositories.Repositories;
+﻿namespace NorthWind.Sales.Backend.Repositories.Repositories;
 
 internal class DomainLogsRepository(
 INorthWindDomainLogsDataContext context) : IDomainLogsRepository
@@ -12,9 +10,15 @@ INorthWindDomainLogsDataContext context) : IDomainLogsRepository
             CreatedDate = log.DateTime,
             Information = log.Information,
             UserName = log.UserName,
+            // Datos tecnicos capturados automaticamente con la entidad DomainLog
+            Lugar = log.Lugar,
+            Clase = log.Clase,
+            Linea = log.Linea,
             Hora = log.DateTime,
+            Accion = log.Accion,
+            Error = log.Error,
             Usuario = log.UserName,
-            Evento = log.Information
+            Evento = log.Metodo
         });
     }
     public async Task SaveChanges() =>

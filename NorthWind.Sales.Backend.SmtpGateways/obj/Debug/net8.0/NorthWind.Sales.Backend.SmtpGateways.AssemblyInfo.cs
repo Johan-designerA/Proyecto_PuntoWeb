@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("NorthWind.Sales.Backend.SmtpGateways")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+65fe5118b6a32b00b9037f80ac14c84a458fd37e")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+353049cac1626d741d2f0206f1c5b85e7e47f475")]
 [assembly: System.Reflection.AssemblyProductAttribute("NorthWind.Sales.Backend.SmtpGateways")]
 [assembly: System.Reflection.AssemblyTitleAttribute("NorthWind.Sales.Backend.SmtpGateways")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
