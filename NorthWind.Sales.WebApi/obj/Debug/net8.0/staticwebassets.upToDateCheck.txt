@@ -1,7 +1,7 @@
 wwwroot\3rdpartylicenses.txt
 wwwroot\browser\favicon.ico
 wwwroot\browser\index.html
-wwwroot\browser\main-Z65OFSUJ.js
+wwwroot\browser\main-7JZRTQ7E.js
 wwwroot\browser\polyfills-5CFQRCPP.js
 wwwroot\browser\styles-UJIGN2IB.css
 wwwroot\prerendered-routes.json

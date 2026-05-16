@@ -1,31 +1,37 @@
-<section class="page-grid">
-  <article class="panel stretch">
+<p class="info" *ngIf="infoMessage">{{ infoMessage }}</p>
 
+<section class="page-grid solo-table">
+  <article class="panel stretch">
     <header class="section-header">
       <div>
         <span class="section-tag">Administración</span>
-        <h2>Usuarios sddsd</h2>
+        <h2>Usuarios</h2>
       </div>
 
-      <form [formGroup]="searchForm" class="search-row">
+      <div class="header-actions">
+        <form [formGroup]="searchForm" class="search-row">
 
-        <!-- CAMPO -->
-        <select formControlName="field">
-          <option value="firstName">Nombre</option>
-          <option value="lastName">Apellido</option>
-          <option value="email">Correo</option>
-          <option value="role">Rol</option>
-          <option value="status">Estado</option>
-        </select>
+          <!-- CAMPO -->
+          <select formControlName="field">
+            <option value="firstName">Nombre</option>
+            <option value="lastName">Apellido</option>
+            <option value="email">Correo</option>
+            <option value="role">Rol</option>
+            <option value="status">Estado</option>
+          </select>
 
-        <!-- VALOR -->
-        <input
-          type="text"
-          formControlName="value"
-          placeholder="Escriba el valor"
-        />
+          <!-- VALOR -->
+          <input
+            type="text"
+            formControlName="value"
+            placeholder="Escriba el valor"
+          />
+        </form>
 
-      </form>
+        <button class="btn-primary" (click)="openCreateModal()">
+          Nuevo Usuario
+        </button>
+      </div>
     </header>
 
     <!-- TABLA -->
@@ -39,82 +45,47 @@
             <th>Apellido</th>
             <th>Correo</th>
             <th>Rol</th>
-            <th>Estado</th>
-            <th>Acciones</th>
+            <th class="text-center">Estado</th>
+            <th class="text-center">Acciones</th>
           </tr>
         </thead>
 
         <tbody>
           <tr *ngFor="let user of users">
-
             <td>{{ user.firstName }}</td>
             <td>{{ user.lastName }}</td>
             <td>{{ user.email }}</td>
             <td>{{ user.role }}</td>
 
-            <td>
-              <span [class.active]="user.emailConfirmed"
+            <td class="text-center">
+              <span class="status-badge"
+                    [class.active]="user.emailConfirmed"
                     [class.blocked]="!user.emailConfirmed">
                 {{ user.emailConfirmed ? 'Activo' : 'Bloqueado' }}
               </span>
             </td>
 
-            <td class="actions">
-              <button type="button" class="link" (click)="startEdit(user)">
-                Editar
-              </button>
-              <button type="button" class="link danger" (click)="remove(user)">
-                Eliminar
-              </button>
+            <td class="actions text-center">
+              <button type="button" class="link" (click)="startEdit(user)">Editar</button>
+              <button type="button" class="link danger" (click)="remove(user)">Eliminar</button>
             </td>
 
           </tr>
         </tbody>
-
       </table>
-
     </div>
 
-    <!-- PAGINACIÓN -->
-<!-- PAGINACIÓN -->
-<!-- PAGINACIÓN -->
-<div class="pagination" *ngIf="totalPages > 1">
-
-  <!-- ANTERIOR -->
-  <button
-    class="page-btn nav"
-    type="button"
-    (click)="loadUsers(pageNumber - 1)"
-    [disabled]="pageNumber === 1">
-    Anterior
-  </button>
-
-  <!-- PÁGINAS -->
-  <button
-    class="page-btn"
-    *ngFor="let page of pages"
-    type="button"
-    (click)="loadUsers(page)"
-    [class.active]="page === pageNumber">
-    {{ page }}
-  </button>
-
-  <!-- SIGUIENTE -->
-  <button
-    class="page-btn nav"
-    type="button"
-    (click)="loadUsers(pageNumber + 1)"
-    [disabled]="pageNumber === totalPages">
-    Siguiente
-  </button>
-
-</div>
-
+    <app-pagination 
+    [pageNumber]="pageNumber" 
+    [totalPages]="totalPages" 
+    [totalCount]="totalCount"
+      (pageChange)="loadUsers($event)" />
   </article>
+</section>
 
   <!-- FORMULARIO -->
-  <article class="panel">
-
+<div *ngIf="showFormModal" class="modal-backdrop" (click)="closeFormModal()">
+  <article class="panel modal-content" (click)="$event.stopPropagation()">
     <header class="section-header compact">
       <div>
         <span class="section-tag">{{ editing ? 'Edición' : 'Nuevo' }}</span>
@@ -236,17 +207,16 @@
         <li *ngFor="let error of errors">{{ error }}</li>
       </ul>
 
-      <p class="info" *ngIf="infoMessage">{{ infoMessage }}</p>
-
       <!-- SUBMIT -->
-      <button type="submit" [disabled]="submitting">
-        {{ submitting ? 'Guardando...' : editing ? 'Actualizar' : 'Crear' }}
-      </button>
-
+      <div class="modal-footer">
+        <button type="button" class="btn-secondary" (click)="closeFormModal()">Cancelar</button>
+        <button type="submit" [disabled]="submitting">
+          {{ submitting ? 'Guardando...' : editing ? 'Actualizar' : 'Crear' }}
+        </button>
+      </div>
     </form>
-
   </article>
-</section>
+</div>
 
 <ng-template #loadingTpl>
   <p class="empty-state">Cargando usuarios...</p>

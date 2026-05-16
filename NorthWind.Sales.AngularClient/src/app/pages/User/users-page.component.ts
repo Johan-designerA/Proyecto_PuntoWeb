@@ -5,6 +5,7 @@ import { debounceTime, distinctUntilChanged } from 'rxjs';
 import { AppUser, CreateUserRequest, UpdateUserRequest } from '../../core/models/api.models';
 import { UsersService } from '../../core/services/users.service';
 import { extractApiErrors } from '../../core/utils/api-error';
+import { PaginationComponent } from '../../shared/pagination/pagination.component';
 import {
   digitValidator,
   getFieldErrors,
@@ -16,7 +17,7 @@ import {
 
 @Component({
   selector: 'app-users-page',
-  imports: [CommonModule, ReactiveFormsModule],
+  imports: [CommonModule, ReactiveFormsModule, PaginationComponent],
   templateUrl: './users-page.component.html',
   styleUrl: './users-page.component.scss',
 })
@@ -132,6 +133,31 @@ export class UsersPageComponent implements OnInit {
     }
   }
 
+  // MODAL Dinamico
+  protected showFormModal = false; // Control del modal
+
+  openCreateModal(): void {
+    this.startCreate();
+    this.showFormModal = true;
+  }
+
+  closeFormModal(): void {
+    this.showFormModal = false;
+    this.errors = [];
+    this.infoMessage = '';
+  }
+
+  private infoTimer: any; // Para limpiar el temporizador si se genera otro mensaje rápido
+  private showMessage(msg: string): void {
+    if (this.infoTimer) clearTimeout(this.infoTimer); // Limpia si había uno pendiente
+    
+    this.infoMessage = msg;
+
+    this.infoTimer = setTimeout(() => {
+      this.infoMessage = '';
+    }, 3500); // 3,5 segundos
+  }
+
   loadUsers(page: number = 1): void {
     if (page < 1) return;
     if (this.totalPages && page > this.totalPages) return;
@@ -183,6 +209,7 @@ export class UsersPageComponent implements OnInit {
 
   startEdit(user: AppUser): void {
     this.editing = true;
+    this.showFormModal = true;
     this.setPasswordValidators(false);
     this.clearMessages();
     this.form.reset({
@@ -242,11 +269,10 @@ export class UsersPageComponent implements OnInit {
     request.subscribe({
       next: () => {
         this.submitting = false;
-
-        this.infoMessage = this.editing
+        this.showMessage(this.editing
           ? 'Usuario actualizado correctamente.'
-          : 'Usuario creado correctamente.';
-
+          : 'Usuario creado correctamente.');
+        this.showFormModal = false;
         this.startCreate();
         this.loadUsers(this.pageNumber);
       },
@@ -294,7 +320,7 @@ export class UsersPageComponent implements OnInit {
         );
       }
     });
-  }
+}
 
   remove(user: AppUser): void {
     if (!confirm(`Eliminar al usuario ${user.email}?`)) {

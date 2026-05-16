@@ -94,10 +94,14 @@ protected productTotalCount =0; // variable para ver cantidad (registros) de pro
   protected showProductModal = false;
   protected products: Product[] = [];
 
-
+  protected showCustomerModal = false;
+  protected customers: Customer[] = [];
 
   protected customerSearchField = 'id';
   protected customerSearchValue = '';
+
+  protected productSearchField = 'name';
+  protected productSearchValue = '';
 
   protected selectedCustomer: Customer | null = null;
 
@@ -245,9 +249,6 @@ protected productTotalCount =0; // variable para ver cantidad (registros) de pro
   });
 
 
-  protected showCustomerModal = false;
-  protected customers: Customer[] = [];
-
   protected customerPageNumber = 1;
   protected customerPageSize = 5;
   protected customerTotalPages = 0;
@@ -280,14 +281,12 @@ protected productTotalCount =0; // variable para ver cantidad (registros) de pro
       searchParam
     ).subscribe({
       next: (response) => {
-        // 1. Filtrar solo los activos (Saldo <= 0)
-        const activeCustomers = response.items.filter(c => Number(c.currentBalance) <= 0);
+        // 1. Filtrar solo los activos
+        const activeCustomers = response.items.filter(c => c.estado === true);
         this.customers = activeCustomers;
         // 2. Lógica de Paginación Inteligente
-        if (activeCustomers.length > 0) {
-          // Si el filtrado redujo la cantidad de items de la página, "bloqueamos" a 1 página 
-          // para que no naveguen a páginas con datos que no coinciden con el filtro activo.
-          this.customerTotalPages = activeCustomers.length < response.items.length ? 1 : response.totalPages;
+        if (activeCustomers.length > 0 || response.totalCount > 0) {
+          this.customerTotalPages = response.totalPages;
           // this.customersTotalCount = activeCustomers.length;
           this.customersTotalCount = response.totalCount;
         } else {
@@ -701,7 +700,6 @@ get totalAmount(): number {
 
 
   selectProduct(product: Product): void {
-
     if (product.unitsInStock === 0 || !product.estado) return;
 
     this.selectedProduct = product;
@@ -710,112 +708,95 @@ get totalAmount(): number {
     this.closeProductModal();
   }
 
-  protected productSearchField = 'name';
-  protected productSearchValue = '';
-
-  searchProducts(): void {
-    let value = this.productSearchValue.trim();
-
-    let searchParam = '';
-
-    if (value !== '') {
-
-      if (this.productSearchField === 'unitPrice' || this.productSearchField === 'unitsInStock') {
-        const numeric = Number(value);
-
-        if (!isNaN(numeric)) {
-          searchParam = `${this.productSearchField}:${numeric}`;
-        } else {
-          this.filteredProducts = [];
-          return;
-        }
-
-      } else {
-
-        if (this.productSearchField === 'name') {
-          value = value.toUpperCase(); // 🔥 mismo patrón que backend
-        }
-
-        searchParam = `${this.productSearchField}:${value}`;
-      }
-    }
-
-    this.productsService.getProducts(1, 20, undefined, searchParam)
-      .subscribe({
-        next: (res) => {
-          this.filteredProducts = (res.items ?? []).filter(p => p.unitsInStock > 0 && p.estado);
-        },
-        error: () => {
-          this.filteredProducts = [];
-        }
-      });
-  }
-
   protected readonly productSearchForm = this.fb.nonNullable.group({
-    field: ['name'],
-    value: [''],
+    field: ['name'], // Asegúrate de que los nombres coincidan: 'field'
+    value: [''],     // y 'value'
   });
 
+  searchProducts(): void {
+  let value = this.productSearchValue.trim();
+  const field = this.productSearchField;
 
+  // Validaciones existentes
+  if (value !== '') {
+    if (field === 'unitPrice' || field === 'unitsInStock') {
+      if (isNaN(Number(value))) {
+        this.filteredProducts = [];
+        this.productTotalCount = 0;
+        this.productTotalPages = 0;
+        return;
+      }
+    } else if (field === 'name') {
+      value = value.toUpperCase(); // 🔥 mismo patrón que backend
+    }
+  }
+
+  // Sincronizamos con el Formulario Reactivo
+  this.productSearchForm.patchValue({
+    field: field,
+    value: value
+  });
+
+  // Delegamos a loadProductsModal en la página 1
+  this.loadProductsModal(1);
+  }
 
 loadProductsModal(page = 1): void {
-
   this.productPageNumber = page;
 
   const { field, value } = this.productSearchForm.getRawValue();
-
   let cleanValue = (value ?? '').toString().trim();
-
   let request$;
 
+  // Construcción de la petición con validaciones
   if (cleanValue !== '') {
-
     if (field === 'unitPrice' || field === 'unitsInStock') {
-
       const numeric = Number(cleanValue);
-
       if (isNaN(numeric)) {
         this.filteredProducts = [];
         return;
       }
 
       request$ = this.productsService.getProducts(
-        page,
-        this.productPageSize,
-        field,
+        page, 
+        this.productPageSize, 
+        field, 
         numeric.toString()
       );
-
     } else {
-
-      if (field === 'name') {
-        cleanValue = cleanValue.toUpperCase();
-      }
-
+      if (field === 'name') cleanValue = cleanValue.toUpperCase();
       request$ = this.productsService.getProducts(
-        page,
-        this.productPageSize,
-        field,
+        page, 
+        this.productPageSize, 
+        field, 
         cleanValue
       );
     }
-
   } else {
-    request$ = this.productsService.getProducts(page, this.productPageSize);
+    request$ = this.productsService.getProducts(
+      page,
+      this.productPageSize
+    );
   }
 
   request$.subscribe({
-    next: (res) => {
-      this.filteredProducts = (res.items ?? []).filter(p => p.unitsInStock > 0 && p.estado);
-      this.productTotalPages = res.totalPages;
-      this.productTotalCount = res.totalCount;
+    next: (res) => {      
+      this.filteredProducts = (res.items ?? []).filter(p => p.unitsInStock > 0 && p.estado); // Filtro de existencias y estado activo para la venta
+      if (this.filteredProducts.length > 0 || res.totalCount > 0) {
+        this.productTotalPages = res.totalPages;
+        this.productTotalCount = res.totalCount;
+      } else {
+        this.productTotalPages = 0;
+        this.productTotalCount = 0;
+      }
     },
     error: () => {
       this.filteredProducts = [];
+      this.productTotalPages = 0;
+      this.productTotalCount = 0;
     }
   });
 }
-
 
   formatQuantity(event: Event): void {
     const input = event.target as HTMLInputElement;

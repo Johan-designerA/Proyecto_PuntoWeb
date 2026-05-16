@@ -230,6 +230,31 @@ export class CustomersPageComponent implements OnInit {
   }
 }
 
+// MODAL Dinamico
+  protected showFormModal = false; // Control del modal
+
+  openCreateModal(): void {
+    this.startCreate();
+    this.showFormModal = true;
+  }
+
+  closeFormModal(): void {
+    this.showFormModal = false;
+    this.errors = [];
+    this.infoMessage = '';
+  }
+
+  private infoTimer: any; // Para limpiar el temporizador si se genera otro mensaje rápido
+  private showMessage(msg: string): void {
+    if (this.infoTimer) clearTimeout(this.infoTimer); // Limpia si había uno pendiente
+    
+    this.infoMessage = msg;
+
+    this.infoTimer = setTimeout(() => {
+      this.infoMessage = '';
+    }, 3500);
+  }
+
   loadCustomers(page = this.pageNumber): void {
     this.loading = true;
     this.errors = [];
@@ -286,6 +311,7 @@ export class CustomersPageComponent implements OnInit {
 
   startEdit(customer: Customer): void {
     this.editing = true;
+    this.showFormModal = true; // 🔥 Abrir modal al editar
 
     this.form.reset({
       ...customer,
@@ -334,15 +360,12 @@ export class CustomersPageComponent implements OnInit {
       ? this.customersService.updateCustomer(payload)
       : this.customersService.createCustomer(payload);
 
-      console.log(payload);
-
     request.subscribe({
       next: () => {
         this.submitting = false;
-        this.infoMessage = this.editing
-          ? 'Cliente actualizado correctamente.'
-          : 'Cliente creado correctamente.';
-
+        // 🔥 Usamos el nuevo método con temporizador
+        this.showMessage(this.editing ? 'Cliente actualizado correctamente.' : 'Cliente creado correctamente.');
+        this.showFormModal = false;
         this.startCreate();
         this.loadCustomers(this.pageNumber);
       },
@@ -360,7 +383,7 @@ export class CustomersPageComponent implements OnInit {
 
     this.customersService.deleteCustomer(customer.id).subscribe({
       next: () => {
-        this.infoMessage = 'Cliente eliminado correctamente.';
+        this.showMessage('Cliente eliminado correctamente.'); // 🔥 Usamos el nuevo método con temporizador
         this.loadCustomers(this.pageNumber);
       },
       error: (error) => {

@@ -1,4 +1,6 @@
-<section class="page-grid">
+<p class="info" *ngIf="infoMessage">{{ infoMessage }}</p>
+
+<section class="page-grid solo-table">
   <article class="panel stretch">
     <header class="section-header">
       <div>
@@ -6,17 +8,22 @@
         <h2>Clientes</h2>
       </div>
 
-      <form [formGroup]="searchForm" class="search-row">
+      <div class="header-actions">
+        <form [formGroup]="searchForm" class="search-row">
 
-        <select formControlName="field">
-          <option *ngFor="let option of filterOptions" [value]="option.value">
-            {{ option.label }}
-          </option>
-        </select>
+          <select formControlName="field">
+            <option *ngFor="let option of filterOptions" [value]="option.value">
+              {{ option.label }}
+            </option>
+          </select>
 
-        <input type="text" formControlName="value" placeholder="Buscar..." />
+          <input type="text" formControlName="value" placeholder="Buscar..." />
 
-      </form>
+        </form>
+        <button class="btn-primary" (click)="openCreateModal()">
+          Nuevo Cliente
+        </button>
+      </div>
     </header>
 
     <div class="table-shell" *ngIf="!loading; else loadingTpl">
@@ -26,25 +33,24 @@
             <th>Código</th>
             <th>Nombre</th>
             <th>Apellido</th>
-            <th>Saldo</th>
-            <th>Estado</th>
-            <th></th>
+            <th class="text-end">Saldo</th>
+            <th class="text-center">Estado</th>
+            <th class="text-center">Acciones</th>
           </tr>
         </thead>
-
         <tbody>
           <tr *ngFor="let customer of customers">
             <td>{{ customer.id }}</td>
             <td>{{ customer.name }}</td>
             <td>{{ customer.lastName }}</td>
-            <td>{{ customer.currentBalance | currency:'USD' }}</td>
-            <td>
+            <td class="text-end">{{ customer.currentBalance | currency:'USD' }}</td>
+            <td class="text-center">
               <span class="status-badge" [class.active]="getCustomerEstado(customer)" [class.blocked]="!getCustomerEstado(customer)">
                 {{ getCustomerEstado(customer) ? 'Activo' : 'Bloqueado' }}
               </span>
             </td>
 
-            <td class="actions">
+            <td class="actions text-center">
               <button type="button" class="link" (click)="startEdit(customer)">Editar</button>
               <button type="button" class="link danger" (click)="remove(customer)">Eliminar</button>
             </td>
@@ -53,24 +59,21 @@
       </table>
     </div>
 
-    <app-pagination 
-    [pageNumber]="pageNumber" 
-    [totalPages]="totalPages" 
-    [totalCount]="totalCount"
+    <app-pagination [pageNumber]="pageNumber" [totalPages]="totalPages" [totalCount]="totalCount"
       (pageChange)="loadCustomers($event)" />
   </article>
+</section>
 
-  <article class="panel">
+<div *ngIf="showFormModal" class="modal-backdrop" (click)="closeFormModal()">
+  <article class="modal-content panel" (click)="$event.stopPropagation()">
     <header class="section-header compact">
       <div>
         <span class="section-tag">{{ editing ? 'Edicion' : 'Nuevo' }}</span>
         <h2>{{ editing ? 'Editar cliente' : 'Crear cliente' }}</h2>
       </div>
-
     </header>
 
     <form class="form-grid" [formGroup]="form" (ngSubmit)="submit()">
-
       <label>
         <span>Codigo</span>
         <input type="text" formControlName="id" maxlength="5" (keydown)="blockSpace($event)"
@@ -134,14 +137,15 @@
         <li *ngFor="let error of errors">{{ error }}</li>
       </ul>
 
-      <p class="info" *ngIf="infoMessage">{{ infoMessage }}</p>
-
-      <button type="submit" [disabled]="submitting">
-        {{ submitting ? 'Guardando...' : editing ? 'Actualizar' : 'Crear' }}
-      </button>
+      <div class="modal-footer">
+        <button type="button" class="btn-secondary" (click)="closeFormModal()">Cancelar</button>
+        <button type="submit" [disabled]="submitting">
+          {{ submitting ? 'Guardando...' : editing ? 'Actualizar' : 'Crear' }}
+        </button>
+      </div>
     </form>
   </article>
-</section>
+</div>
 
 <ng-template #loadingTpl>
   <p class="empty-state">Cargando customers...</p>

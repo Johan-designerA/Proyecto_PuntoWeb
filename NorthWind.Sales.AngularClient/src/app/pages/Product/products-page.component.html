@@ -1,4 +1,6 @@
-<section class="page-grid">
+<p class="info" *ngIf="infoMessage">{{ infoMessage }}</p>
+
+<section class="page-grid solo-table">
   <article class="panel stretch">
     <header class="section-header">
       <div>
@@ -6,36 +8,41 @@
         <h2>Productos</h2>
       </div>
 
-      <form [formGroup]="searchForm" class="search-row">
+      <div class="header-actions">
+        <form [formGroup]="searchForm" class="search-row">
 
-        <select formControlName="field">
-          <option *ngFor="let option of filterOptions" [value]="option.value">
-            {{ option.label }}
-          </option>
-        </select>
+          <select formControlName="field">
+            <option *ngFor="let option of filterOptions" [value]="option.value">
+              {{ option.label }}
+            </option>
+          </select>
 
-        <input type="text" formControlName="value" placeholder="Escribe para buscar..." />
+          <input type="text" formControlName="value" placeholder="Escribe para buscar..." />
 
-      </form>
+        </form>
+        <button class="btn-primary" (click)="openCreateModal()">
+          Nuevo Producto
+        </button>
+      </div>
     </header>
 
     <div class="table-shell" *ngIf="!loading; else loadingTpl">
       <table>
         <thead>
           <tr>
-            <th>ID</th>
-            <th>Imagen</th>
+            <th class="text-end">ID</th>
+            <th class="text-center">Imagen</th>
             <th>Producto</th>
-            <th>Stock</th>
-            <th>Precio</th>
-            <th>Estado</th>
-            <th></th>
+            <th class="text-end">Stock</th>
+            <th class="text-end">Precio</th>
+            <th class="text-center">Estado</th>
+            <th class="text-center">Acciones</th>
           </tr>
         </thead>
         <tbody>
           <tr *ngFor="let product of products">
-            <td>{{ product.id }}</td>
-            <td>
+            <td class="text-end">{{ product.id }}</td>
+            <td class="text-center">
               <img *ngIf="getProductImage(product) as imageUrl; else noImageTpl" class="product-thumb"
                 [src]="imageUrl" [alt]="product.name" />
               <ng-template #noImageTpl>
@@ -43,14 +50,14 @@
               </ng-template>
             </td>
             <td>{{ product.name }}</td>
-            <td>{{ product.unitsInStock }}</td>
-            <td>{{ product.unitPrice | currency: 'USD' }}</td>
-            <td>
+            <td class="text-end">{{ product.unitsInStock }}</td>
+            <td class="text-end">{{ product.unitPrice | currency: 'USD' }}</td>
+            <td class="text-center">
               <span class="status-badge" [class.active]="product.estado" [class.blocked]="!product.estado">
                 {{ product.estado ? 'Activo' : 'Bloqueado' }}
               </span>
             </td>
-            <td class="actions">
+            <td class="actions text-center">
               <button type="button" class="link" (click)="startEdit(product)">Editar</button>
               <button type="button" class="link danger" (click)="remove(product)">Eliminar</button>
             </td>
@@ -62,15 +69,15 @@
     <app-pagination [pageNumber]="pageNumber" [totalPages]="totalPages" [totalCount]="totalCount"
       (pageChange)="loadProducts($event)" />
   </article>
+</section>
 
-  <article class="panel">
+<div *ngIf="showFormModal" class="modal-backdrop" (click)="closeFormModal()">
+  <article class="modal-content panel" (click)="$event.stopPropagation()">
     <header class="section-header compact">
       <div>
         <span class="section-tag">{{ editing ? 'Edicion' : 'Nuevo' }}</span>
         <h2>{{ editing ? 'Editar producto' : 'Crear producto' }}</h2>
       </div>
-
-
     </header>
 
     <form class="form-grid" [formGroup]="form" (ngSubmit)="submit()">
@@ -115,14 +122,6 @@
         <small class="field-error" *ngFor="let error of fieldErrors('estado')">{{ error }}</small>
       </label>
 
-      <!-- <label>
-        <span>Imagen del producto</span>
-        <input type="file" accept="image/*" (change)="onImageSelected($event)" />
-        <div class="file-summary" *ngIf="imageFileName">
-          <span>{{ imageFileName }}</span>
-          <button type="button" class="link danger" (click)="clearImage()">Quitar</button>
-        </div>
-      </label> -->
       <label>
         <span>Imagen del producto</span>
         <!-- 🔥 NUEVO: Miniatura de vista previa -->
@@ -152,14 +151,15 @@
         <li *ngFor="let error of errors">{{ error }}</li>
       </ul>
 
-      <p class="info" *ngIf="infoMessage">{{ infoMessage }}</p>
-
-      <button type="submit" [disabled]="submitting">
-        {{ submitting ? 'Guardando...' : editing ? 'Actualizar' : 'Crear' }}
-      </button>
+      <div class="modal-footer">
+        <button type="button" class="btn-secondary" (click)="closeFormModal()">Cancelar</button>
+        <button type="submit" [disabled]="submitting">
+          {{ submitting ? 'Guardando...' : editing ? 'Actualizar' : 'Crear' }}
+        </button>
+      </div>
     </form>
   </article>
-</section>
+</div>
 
 <ng-template #loadingTpl>
   <p class="empty-state">Cargando products...</p>

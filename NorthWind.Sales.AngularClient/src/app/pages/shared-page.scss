@@ -225,6 +225,8 @@ button {
   border: 1px solid rgba(42, 104, 86, 0.09);
   border-radius: 18px;
   padding: 0.95rem 1rem;
+  width: auto;
+  white-space: nowrap;
 }
 
 input:focus,
@@ -272,5 +274,56 @@ tbody tr:hover {
 
   .section-header h2 {
     font-size: 1.65rem;
+  }
+}
+
+/* --- Alineación de Tablas (Utilidades) --- */
+// Alineación a la izquierda (por defecto en texto)
+.text-start {
+  text-align: left !important;
+}
+
+// Alineación a la derecha (ideal para números, saldos y precios)
+.text-end {
+  text-align: right !important;
+  
+  // Opcional: mejora la lectura de números alineados
+  font-variant-numeric: tabular-nums; 
+}
+
+// Alineación centrada (ideal para estados o badges)
+.text-center {
+  text-align: center !important;
+}
+
+// Aplicar estilos base a los encabezados para que hereden el alineamiento
+table {
+  th {
+    &.text-end {
+      text-align: right;
+    }
+    &.text-start {
+      text-align: left;
+    }
+  }
+}
+button {
+  width: auto;
+  white-space: nowrap;
+}
+// Buscador más ancho
+.header-actions {
+  flex: 1; // Permite que el contenedor de acciones use el espacio disponible
+  display: flex;
+  justify-content: flex-end;
+  gap: 1.5rem;
+
+  .expansive-search {
+    flex: 1; // Toma todo el espacio sobrante
+    max-width: 700px; // Límite para que no se vea exagerado en pantallas enormes
+    
+    input {
+      width: 100%; // Asegura que el input crezca dentro del form
+    }
   }
 }

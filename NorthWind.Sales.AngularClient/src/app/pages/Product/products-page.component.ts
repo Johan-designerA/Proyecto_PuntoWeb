@@ -201,11 +201,6 @@ onlyDecimal(event: Event, controlName: string): void {
     const input = event.target as HTMLInputElement;
     const file = input.files?.[0];
 
-    // if (!file) {
-    //   this.form.controls.imagen.setValue('');
-    //   this.imageFileName = '';
-    //   return;
-    // }
     if (!file) {
       this.clearImage(); // Usa clearImage para limpiar todo
       return;
@@ -238,6 +233,30 @@ onlyDecimal(event: Event, controlName: string): void {
     return product.imagen ? `data:image/*;base64,${product.imagen}` : null;
   }
 
+  // MODAL Dinamico
+  protected showFormModal = false; // Control del modal
+
+  openCreateModal(): void {
+    this.startCreate();
+    this.showFormModal = true;
+  }
+
+  closeFormModal(): void {
+    this.showFormModal = false;
+    this.errors = [];
+    this.infoMessage = '';
+  }
+
+  private infoTimer: any; // Para limpiar el temporizador si se genera otro mensaje rápido
+  private showMessage(msg: string): void {
+    if (this.infoTimer) clearTimeout(this.infoTimer); // Limpia si había uno pendiente
+    
+    this.infoMessage = msg;
+
+    this.infoTimer = setTimeout(() => {
+      this.infoMessage = '';
+    }, 3500); // 3500ms = 3,5 segundos
+  }
 
   loadProducts(page = this.pageNumber): void {
     this.loading = true;
@@ -293,7 +312,7 @@ onlyDecimal(event: Event, controlName: string): void {
     });
   }
 
- startCreate(): void {
+startCreate(): void {
   this.editing = false;
   this.imagePreview = null; // 🔥 Limpiar al crear nuevo
 
@@ -319,6 +338,7 @@ onlyDecimal(event: Event, controlName: string): void {
 
   startEdit(product: Product): void {
   this.editing = true;
+  this.showFormModal = true; // 🔥 Abrir modal al editar
 
   this.form.reset({
     ...product,
@@ -371,7 +391,9 @@ onlyDecimal(event: Event, controlName: string): void {
     request.subscribe({
       next: () => {
         this.submitting = false;
-        this.infoMessage = this.editing ? 'Producto actualizado correctamente.' : 'Producto creado correctamente.';
+        this.showMessage(this.editing ? 'Producto actualizado correctamente.' : 'Producto creado correctamente.');
+
+        this.showFormModal = false;
         this.startCreate();
         this.loadProducts(this.pageNumber);
       },
@@ -385,7 +407,7 @@ onlyDecimal(event: Event, controlName: string): void {
 remove(product: Product): void {
   this.productsService.deleteProduct(product.id).subscribe({
     next: () => {
-      this.infoMessage = 'Producto eliminado correctamente.';
+      this.showMessage('Producto eliminado correctamente.');
       this.loadProducts(this.pageNumber);
     },
     error: (error) => {
