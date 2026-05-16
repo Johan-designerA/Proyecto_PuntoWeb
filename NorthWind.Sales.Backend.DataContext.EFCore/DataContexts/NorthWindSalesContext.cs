@@ -41,7 +41,13 @@ internal class NorthWindSalesContext(IOptions<DBOptions> dbOptions) : DbContext
         foreach (var entry in ChangeTracker.Entries<Customer>()
             .Where(e => e.State is EntityState.Added or EntityState.Modified))
         {
-            entry.Entity.Estado = entry.Entity.CurrentBalance > 0;
+            // Solo aplicamos la regla automática si el estado NO ha sido 
+            // modificado explícitamente a 'false' (borrado lógico) en esta operación.
+            if (entry.Property(x => x.Estado).IsModified && entry.Entity.Estado == false)
+            {
+                continue;
+            }
+            entry.Entity.Estado = entry.Entity.CurrentBalance <= 0;
         }
     }
 }

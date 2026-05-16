@@ -3,24 +3,12 @@
   "WorkspaceRootPath": "C:\\ProyectoMoviles\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{B1529F32-518A-4CCA-84C8-51C71B12155B}|NorthWind.Sales.WebApi\\NorthWind.Sales.WebApi.csproj|c:\\proyectomoviles\\northwind.sales.webapi\\startup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{B1529F32-518A-4CCA-84C8-51C71B12155B}|NorthWind.Sales.WebApi\\NorthWind.Sales.WebApi.csproj|solutionrelative:northwind.sales.webapi\\startup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{DFD76777-7471-48A8-86E6-1ED7046A4B18}|NorthWind.Sales.Backend.DataContext.EFCore\\NorthWind.Sales.Backend.DataContext.EFCore.csproj|c:\\proyectomoviles\\northwind.sales.backend.datacontext.efcore\\datacontexts\\northwindcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{DFD76777-7471-48A8-86E6-1ED7046A4B18}|NorthWind.Sales.Backend.DataContext.EFCore\\NorthWind.Sales.Backend.DataContext.EFCore.csproj|solutionrelative:northwind.sales.backend.datacontext.efcore\\datacontexts\\northwindcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{DFD76777-7471-48A8-86E6-1ED7046A4B18}|NorthWind.Sales.Backend.DataContext.EFCore\\NorthWind.Sales.Backend.DataContext.EFCore.csproj|c:\\proyectomoviles\\northwind.sales.backend.datacontext.efcore\\datacontexts\\northwinddomainlogscontextfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{DFD76777-7471-48A8-86E6-1ED7046A4B18}|NorthWind.Sales.Backend.DataContext.EFCore\\NorthWind.Sales.Backend.DataContext.EFCore.csproj|solutionrelative:northwind.sales.backend.datacontext.efcore\\datacontexts\\northwinddomainlogscontextfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{DFD76777-7471-48A8-86E6-1ED7046A4B18}|NorthWind.Sales.Backend.DataContext.EFCore\\NorthWind.Sales.Backend.DataContext.EFCore.csproj|c:\\proyectomoviles\\northwind.sales.backend.datacontext.efcore\\datacontexts\\northwindsalescontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DFD76777-7471-48A8-86E6-1ED7046A4B18}|NorthWind.Sales.Backend.DataContext.EFCore\\NorthWind.Sales.Backend.DataContext.EFCore.csproj|solutionrelative:northwind.sales.backend.datacontext.efcore\\datacontexts\\northwindsalescontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{B1529F32-518A-4CCA-84C8-51C71B12155B}|NorthWind.Sales.WebApi\\NorthWind.Sales.WebApi.csproj|c:\\proyectomoviles\\northwind.sales.webapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
       "RelativeMoniker": "D:0:0:{B1529F32-518A-4CCA-84C8-51C71B12155B}|NorthWind.Sales.WebApi\\NorthWind.Sales.WebApi.csproj|solutionrelative:northwind.sales.webapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{DFD76777-7471-48A8-86E6-1ED7046A4B18}|NorthWind.Sales.Backend.DataContext.EFCore\\NorthWind.Sales.Backend.DataContext.EFCore.csproj|c:\\proyectomoviles\\northwind.sales.backend.datacontext.efcore\\datacontexts\\northwindsalescontextfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{DFD76777-7471-48A8-86E6-1ED7046A4B18}|NorthWind.Sales.Backend.DataContext.EFCore\\NorthWind.Sales.Backend.DataContext.EFCore.csproj|solutionrelative:northwind.sales.backend.datacontext.efcore\\datacontexts\\northwindsalescontextfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -30,11 +18,11 @@
       "DocumentGroups": [
         {
           "DockedHeight": 248,
-          "SelectedChildIndex": 3,
+          "SelectedChildIndex": 1,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 1,
               "Title": "appsettings.json",
               "DocumentMoniker": "C:\\ProyectoMoviles\\NorthWind.Sales.WebApi\\appsettings.json",
               "RelativeDocumentMoniker": "NorthWind.Sales.WebApi\\appsettings.json",
@@ -47,64 +35,26 @@
               "EditorCaption": ""
             },
             {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "NorthWindSalesContext.cs",
+              "DocumentMoniker": "C:\\ProyectoMoviles\\NorthWind.Sales.Backend.DataContext.EFCore\\DataContexts\\NorthWindSalesContext.cs",
+              "RelativeDocumentMoniker": "NorthWind.Sales.Backend.DataContext.EFCore\\DataContexts\\NorthWindSalesContext.cs",
+              "ToolTip": "C:\\ProyectoMoviles\\NorthWind.Sales.Backend.DataContext.EFCore\\DataContexts\\NorthWindSalesContext.cs",
+              "RelativeToolTip": "NorthWind.Sales.Backend.DataContext.EFCore\\DataContexts\\NorthWindSalesContext.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAAADEAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T17:19:30.882Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
               "$type": "Bookmark",
               "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
             },
             {
               "$type": "Bookmark",
               "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "Startup.cs",
-              "DocumentMoniker": "C:\\ProyectoMoviles\\NorthWind.Sales.WebApi\\Startup.cs",
-              "RelativeDocumentMoniker": "NorthWind.Sales.WebApi\\Startup.cs",
-              "ToolTip": "C:\\ProyectoMoviles\\NorthWind.Sales.WebApi\\Startup.cs",
-              "RelativeToolTip": "NorthWind.Sales.WebApi\\Startup.cs",
-              "ViewState": "AgIAAC4AAAAAAAAAAAAQwEEAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-15T23:23:00.041Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "NorthWindSalesContextFactory.cs",
-              "DocumentMoniker": "C:\\ProyectoMoviles\\NorthWind.Sales.Backend.DataContext.EFCore\\DataContexts\\NorthWindSalesContextFactory.cs",
-              "RelativeDocumentMoniker": "NorthWind.Sales.Backend.DataContext.EFCore\\DataContexts\\NorthWindSalesContextFactory.cs",
-              "ToolTip": "C:\\ProyectoMoviles\\NorthWind.Sales.Backend.DataContext.EFCore\\DataContexts\\NorthWindSalesContextFactory.cs",
-              "RelativeToolTip": "NorthWind.Sales.Backend.DataContext.EFCore\\DataContexts\\NorthWindSalesContextFactory.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAJAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-15T23:03:36.996Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "NorthWindDomainLogsContextFactory.cs",
-              "DocumentMoniker": "C:\\ProyectoMoviles\\NorthWind.Sales.Backend.DataContext.EFCore\\DataContexts\\NorthWindDomainLogsContextFactory.cs",
-              "RelativeDocumentMoniker": "NorthWind.Sales.Backend.DataContext.EFCore\\DataContexts\\NorthWindDomainLogsContextFactory.cs",
-              "ToolTip": "C:\\ProyectoMoviles\\NorthWind.Sales.Backend.DataContext.EFCore\\DataContexts\\NorthWindDomainLogsContextFactory.cs",
-              "RelativeToolTip": "NorthWind.Sales.Backend.DataContext.EFCore\\DataContexts\\NorthWindDomainLogsContextFactory.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-15T23:03:28.998Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "NorthWindContext.cs",
-              "DocumentMoniker": "C:\\ProyectoMoviles\\NorthWind.Sales.Backend.DataContext.EFCore\\DataContexts\\NorthWindContext.cs",
-              "RelativeDocumentMoniker": "NorthWind.Sales.Backend.DataContext.EFCore\\DataContexts\\NorthWindContext.cs",
-              "ToolTip": "C:\\ProyectoMoviles\\NorthWind.Sales.Backend.DataContext.EFCore\\DataContexts\\NorthWindContext.cs",
-              "RelativeToolTip": "NorthWind.Sales.Backend.DataContext.EFCore\\DataContexts\\NorthWindContext.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAtAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-15T23:03:18.879Z",
-              "EditorCaption": ""
             }
           ]
         }

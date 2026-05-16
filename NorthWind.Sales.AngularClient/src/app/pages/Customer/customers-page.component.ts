@@ -297,7 +297,7 @@ export class CustomersPageComponent implements OnInit {
   }
 
   protected getCustomerEstado(customer: Customer): boolean {
-    return Number(customer.currentBalance) <= 0;
+    return  customer.estado == true;
   }
 
   private toBooleanEstado(value: unknown): boolean {
@@ -326,12 +326,15 @@ export class CustomersPageComponent implements OnInit {
       name: raw.name.trim(),
       lastName: raw.lastName.trim(),
       currentBalance: Number(raw.currentBalance),
-      estado: this.toBooleanEstado(raw.estado),
+      //estado: this.toBooleanEstado(raw.estado),
+      estado: Number(raw.currentBalance) <= 0
     };
 
     const request = this.editing
       ? this.customersService.updateCustomer(payload)
       : this.customersService.createCustomer(payload);
+
+      console.log(payload);
 
     request.subscribe({
       next: () => {
