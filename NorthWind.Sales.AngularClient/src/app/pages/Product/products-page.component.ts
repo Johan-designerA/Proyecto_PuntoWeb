@@ -59,11 +59,17 @@ export class ProductsPageComponent implements OnInit {
     estado: {
       required: 'Debe seleccionar un estado.',
     },
+    iva: { required: 'Debes seleccionar un porcentaje de IVA.' },
   };
 
   protected readonly statusOptions = [
     { value: true, label: 'Activo' },
     { value: false, label: 'Bloqueado' },
+  ];
+
+    protected readonly ivaOptions = [
+    { value: 0.0, label: '0 %' },
+    { value: 0.15, label: '15 %' },
   ];
 
   protected imageFileName = ''; 
@@ -424,7 +430,7 @@ remove(product: Product): void {
     },
   });
 }
-  fieldErrors(fieldName: 'name' | 'unitsInStock' | 'unitPrice' | 'estado'): string[] {
+  fieldErrors(fieldName: 'name' | 'unitsInStock' | 'unitPrice' | 'estado' | 'iva'): string[] {
     return getFieldErrors(this.form.get(fieldName), this.validationMessages[fieldName]);
   }
 

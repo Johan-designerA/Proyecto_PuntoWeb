@@ -780,7 +780,7 @@ loadProductsModal(page = 1): void {
   }
 
   request$.subscribe({
-    next: (res) => {      
+    next: (res) => {
       this.filteredProducts = (res.items ?? []).filter(p => p.unitsInStock > 0 && p.estado); // Filtro de existencias y estado activo para la venta
       if (this.filteredProducts.length > 0 || res.totalCount > 0) {
         this.productTotalPages = res.totalPages;
@@ -835,6 +835,30 @@ loadProductsModal(page = 1): void {
 
     this.quantityControl.setValue(raw.quantity);
     this.editingIndex = index;
+  }
+
+  // 1. Suma de los precios base puros (Precio * Cantidad)
+  get totalSubtotal(): number {
+    return this.orderDetails.controls.reduce((acc, control) => {
+      const price = control.get('unitPrice')?.value || 0;
+      const qty = control.get('quantity')?.value || 0;
+      return acc + (price * qty);
+    }, 0);
+  }
+
+  // 2. Suma acumulada de los valores de IVA por producto (Precio * %IVA * Cantidad)
+  get totalIva(): number {
+    return this.orderDetails.controls.reduce((acc, control) => {
+      const price = control.get('unitPrice')?.value || 0;
+      const ivaPercent = control.get('iva')?.value || 0;
+      const qty = control.get('quantity')?.value || 0;
+      return acc + (price * ivaPercent * qty);
+    }, 0);
+  }
+
+  // 3. Gran Total (Subtotal neto sin impuestos + Impuestos acumulados)
+  get totalInvoiceAmount(): number {
+    return this.totalSubtotal + this.totalIva;
   }
 
   private getCurrentQuantityInOrder(productId: number): number {
@@ -1055,11 +1079,9 @@ protected invoiceData: any = null;
 
 
 printInvoice(data: any): void {
-
   const win = window.open('', '_blank', 'width=900,height=700');
 
   if (!win) {
-    // 🔥 fallback si el navegador bloquea popups
     this.invoiceData = data;
     this.showInvoiceModal = true;
     return;
@@ -1067,7 +1089,37 @@ printInvoice(data: any): void {
 
   const safe = (value: any) => (value ?? '').toString();
 
- const html = `
+  // variables para acumular los totales generales durante el mapeo de la tabla
+  let totalSubtotalBase = 0;
+  let totalIvaAcumulado = 0;
+
+  const tableRowsHtml = data.details.map((d: any) => {
+    const price = Number(d.unitPrice) || 0;
+    const qty = Number(d.quantity) || 0;
+    const ivaPercent = Number(d.iva) || 0; // Capturamos el decimal del IVA (ej: 0.12 o 0.15)
+
+    // Cálculos por fila
+    const baseRowSubtotal = price * qty;
+    const ivaRowValue = baseRowSubtotal * ivaPercent;
+    const finalRowSubtotal = baseRowSubtotal + ivaRowValue; // Precio + IVA multiplicado por cantidad
+
+    // Acumuladores para el bloque de resumen inferior
+    totalSubtotalBase += baseRowSubtotal;
+    totalIvaAcumulado += ivaRowValue;
+
+    return `
+      <tr>
+        <td>${safe(d.productId)}</td>
+        <td>${safe(d.productName)}</td>
+        <td class="right">$${price.toFixed(2)}</td>
+        <td class="right">${(ivaPercent * 100).toFixed(0)}%</td> <td class="right">${qty}</td>
+        <td class="right">$${finalRowSubtotal.toFixed(2)}</td> </tr>
+    `;
+  }).join('');
+
+  const grandTotal = totalSubtotalBase + totalIvaAcumulado;
+
+  const html = `
 <html>
 <head>
   <title>Factura ${safe(data.orderNumber)}</title>
@@ -1159,24 +1211,37 @@ printInvoice(data: any): void {
       font-size: 13px;
     }
 
-    td.right {
+    td.right, th.right {
       text-align: right;
     }
 
-    /* TOTAL */
-    .total-box {
+    /* TOTAL BOX OPTIMIZADO */
+    .total-container {
       margin-top: 20px;
       display: flex;
       justify-content: flex-end;
     }
 
-    .total {
-      width: 250px;
+    .total-box {
+      width: 280px;
+      font-size: 14px;
+    }
+
+    .total-row {
+      display: flex;
+      justify-content: space-between;
+      padding: 4px 0;
+    }
+
+    .grand-total-row {
+      display: flex;
+      justify-content: space-between;
       border-top: 2px solid #2e7d5b;
-      padding-top: 10px;
+      padding-top: 8px;
+      margin-top: 6px;
       font-size: 18px;
-      text-align: right;
       font-weight: bold;
+      color: #2e7d5b;
     }
 
     /* FOOTER */
@@ -1187,6 +1252,11 @@ printInvoice(data: any): void {
       color: #777;
     }
 
+    /* Estilos nativos para forzar la impresión limpia */
+    @media print {
+      body { padding: 0; }
+      .invoice-box { border: none; padding: 0; }
+    }
   </style>
 </head>
 
@@ -1194,7 +1264,6 @@ printInvoice(data: any): void {
 
   <div class="invoice-box">
 
-    <!-- HEADER -->
     <div class="header">
       <div class="company">
         Mi Empresa S.A.
@@ -1207,9 +1276,7 @@ printInvoice(data: any): void {
       </div>
     </div>
 
-    <!-- INFO -->
     <div class="info">
-
       <div class="block">
         <h4>Cliente</h4>
         <div>${safe(data.customer?.name)} ${safe(data.customer?.lastName)}</div>
@@ -1218,52 +1285,43 @@ printInvoice(data: any): void {
       <div class="block">
         <h4>Dirección de envío</h4>
         <div>${safe(data.address?.shipAddress)}</div>
-        <div>${safe(data.address?.shipCity)}</div>
-        <div>${safe(data.address?.shipCountry)}</div>
+        <div>${safe(data.address?.shipCity)}, ${safe(data.address?.shipCountry)}</div>
         <div>CP: ${safe(data.address?.shipPostalCode)}</div>
       </div>
-
     </div>
 
-    <!-- TABLE -->
     <table>
       <thead>
         <tr>
           <th>ID</th>
           <th>Producto</th>
-          <th class="right">Precio</th>
-          <th class="right">Cantidad</th>
+          <th class="right">Precio Base</th>
+          <th class="right">IVA</th> <th class="right">Cantidad</th>
           <th class="right">Subtotal</th>
         </tr>
       </thead>
-
       <tbody>
-        ${data.details.map((d: any) => {
-          const price = Number(d.unitPrice) || 0;
-          const qty = Number(d.quantity) || 0;
-          const subtotal = price * qty;
-
-          return `
-            <tr>
-              <td>${safe(d.productId)}</td>
-              <td>${safe(d.productName)}</td>
-              <td class="right">$${price.toFixed(2)}</td>
-              <td class="right">${qty}</td>
-              <td class="right">$${subtotal.toFixed(2)}</td>
-            </tr>
-          `;
-        }).join('')}
+        ${tableRowsHtml}
       </tbody>
     </table>
 
-    <!-- TOTAL -->
-    <div class="total-box">
-      <div class="total">
-        TOTAL: $${Number(data.total || 0).toFixed(2)}
+    <div class="total-container">
+      <div class="total-box">
+        <div class="total-row">
+          <span>Subtotal Neto:</span>
+          <span>$${totalSubtotalBase.toFixed(2)}</span>
+        </div>
+        <div class="total-row">
+          <span>Subtotal IVA:</span>
+          <span>$${totalIvaAcumulado.toFixed(2)}</span>
+        </div>
+        <div class="grand-total-row">
+          <span>TOTAL:</span>
+          <span>$${grandTotal.toFixed(2)}</span>
+        </div>
       </div>
     </div>
 
-    <!-- FOOTER -->
     <div class="footer">
       Gracias por su compra
     </div>
@@ -1274,17 +1332,13 @@ printInvoice(data: any): void {
 </html>
 `;
 
-  // 🔥 forma correcta de escribir el documento
   win.document.open();
   win.document.write(html);
   win.document.close();
 
-  // 🔥 esperar a que cargue antes de imprimir
   win.onload = () => {
     win.focus();
     win.print();
-
-    // opcional: cerrar después de imprimir
     win.onafterprint = () => {
       win.close();
     };

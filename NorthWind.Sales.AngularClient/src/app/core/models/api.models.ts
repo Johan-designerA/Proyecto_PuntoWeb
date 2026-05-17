@@ -110,6 +110,7 @@ export interface SaleDetailLine {
   productId: number;
   productName: string;
   unitPrice: number;
+  iva: number;
   quantity: number;
   lineTotal: number;
 }

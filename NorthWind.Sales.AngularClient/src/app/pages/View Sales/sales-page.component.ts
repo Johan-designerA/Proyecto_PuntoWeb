@@ -112,7 +112,7 @@ export class SalesPageComponent implements OnInit {
 
       const id = Number(value);
 
-      this.salesService.getSaleDetail(id, 1, 1).subscribe({
+      this.salesService.getSaleDetail(id, 1, 100).subscribe({
         next: (sale) => {
 
           this.loadingSales = false;
@@ -218,6 +218,9 @@ export class SalesPageComponent implements OnInit {
 printInvoiceFromSale(): void {
   if (!this.selectedSale) return;
 
+  // 🔥 Pon esto para espiar el detalle real en la consola de desarrollador:
+  console.log('REVISANDO EL DETALLE:', this.selectedSale.details.items[0]);
+  
   const data = {
     orderNumber: this.selectedSale.id,
     date: this.formatDate(this.selectedSale.orderDate),
@@ -238,7 +241,8 @@ printInvoiceFromSale(): void {
       productId: d.productId,
       productName: d.productName,
       unitPrice: d.unitPrice,
-      quantity: d.quantity
+      quantity: d.quantity,
+      iva: d.iva // 🔥 CAPTURAMOS EL IVA POR PRODUCTO DESDE EL HISTORIAL
     })),
 
     total: this.selectedSale.totalAmount
@@ -262,12 +266,40 @@ private formatDate(date: string | Date): string {
 }
 
 printInvoice(data: any): void {
-
   const win = window.open('', '_blank', 'width=900,height=700');
 
   if (!win) return;
 
   const safe = (value: any) => (value ?? '').toString();
+
+  // Acumuladores dinámicos para el bloque inferior
+  let totalSubtotalBase = 0;
+  let totalIvaAcumulado = 0;
+
+  const tableRowsHtml = data.details.map((d: any) => {
+    const price = Number(d.unitPrice) || 0;
+    const qty = Number(d.quantity) || 0;
+    const ivaPercent = Number(d.iva) || 0; // Porcentaje en decimal (ej: 0.12 o 0.15)
+
+    const baseRowSubtotal = price * qty;
+    const ivaRowValue = baseRowSubtotal * ivaPercent;
+    const finalRowSubtotal = baseRowSubtotal + ivaRowValue;
+
+    totalSubtotalBase += baseRowSubtotal;
+    totalIvaAcumulado += ivaRowValue;
+
+    return `
+      <tr>
+        <td>${safe(d.productId)}</td>
+        <td>${safe(d.productName)}</td>
+        <td class="right">$${price.toFixed(2)}</td>
+        <td class="right">${(ivaPercent * 100).toFixed(0)}%</td> <td class="right">${qty}</td>
+        <td class="right">$${finalRowSubtotal.toFixed(2)}</td>
+      </tr>
+    `;
+  }).join('');
+
+  const grandTotal = totalSubtotalBase + totalIvaAcumulado;
 
   const html = `
 <html>
@@ -358,23 +390,37 @@ printInvoice(data: any): void {
       font-size: 13px;
     }
 
-    td.right {
+    td.right, th.right {
       text-align: right;
     }
 
-    .total-box {
+    /* NUEVO CONTENEDOR DE TOTALES DESGLOSADOS */
+    .total-container {
       margin-top: 20px;
       display: flex;
       justify-content: flex-end;
     }
 
-    .total {
-      width: 250px;
+    .total-box {
+      width: 280px;
+      font-size: 14px;
+    }
+
+    .total-row {
+      display: flex;
+      justify-content: space-between;
+      padding: 4px 0;
+    }
+
+    .grand-total-row {
+      display: flex;
+      justify-content: space-between;
       border-top: 2px solid #2e7d5b;
-      padding-top: 10px;
+      padding-top: 8px;
+      margin-top: 6px;
       font-size: 18px;
-      text-align: right;
       font-weight: bold;
+      color: #2e7d5b;
     }
 
     .footer {
@@ -382,6 +428,11 @@ printInvoice(data: any): void {
       text-align: center;
       font-size: 12px;
       color: #777;
+    }
+
+    @media print {
+      body { padding: 0; }
+      .invoice-box { border: none; padding: 0; }
     }
   </style>
 </head>
@@ -403,7 +454,6 @@ printInvoice(data: any): void {
     </div>
 
     <div class="info">
-
       <div class="block">
         <h4>Cliente</h4>
         <div>${safe(data.customer?.name)} ${safe(data.customer?.lastName)}</div>
@@ -412,11 +462,9 @@ printInvoice(data: any): void {
       <div class="block">
         <h4>Dirección de envío</h4>
         <div>${safe(data.address?.shipAddress)}</div>
-        <div>${safe(data.address?.shipCity)}</div>
-        <div>${safe(data.address?.shipCountry)}</div>
+        <div>${safe(data.address?.shipCity)}, ${safe(data.address?.shipCountry)}</div>
         <div>CP: ${safe(data.address?.shipPostalCode)}</div>
       </div>
-
     </div>
 
     <table>
@@ -425,33 +473,29 @@ printInvoice(data: any): void {
           <th>ID</th>
           <th>Producto</th>
           <th class="right">Precio</th>
-          <th class="right">Cantidad</th>
+          <th class="right">IVA</th> <th class="right">Cantidad</th>
           <th class="right">Subtotal</th>
         </tr>
       </thead>
-
       <tbody>
-        ${data.details.map((d: any) => {
-          const price = Number(d.unitPrice) || 0;
-          const qty = Number(d.quantity) || 0;
-          const subtotal = price * qty;
-
-          return `
-            <tr>
-              <td>${safe(d.productId)}</td>
-              <td>${safe(d.productName)}</td>
-              <td class="right">$${price.toFixed(2)}</td>
-              <td class="right">${qty}</td>
-              <td class="right">$${subtotal.toFixed(2)}</td>
-            </tr>
-          `;
-        }).join('')}
+        ${tableRowsHtml}
       </tbody>
     </table>
 
-    <div class="total-box">
-      <div class="total">
-        TOTAL: $${Number(data.total || 0).toFixed(2)}
+    <div class="total-container">
+      <div class="total-box">
+        <div class="total-row">
+          <span>Subtotal Neto:</span>
+          <span>$${totalSubtotalBase.toFixed(2)}</span>
+        </div>
+        <div class="total-row">
+          <span>Subtotal IVA:</span>
+          <span>$${totalIvaAcumulado.toFixed(2)}</span>
+        </div>
+        <div class="grand-total-row">
+          <span>TOTAL:</span>
+          <span>$${grandTotal.toFixed(2)}</span>
+        </div>
       </div>
     </div>
 
@@ -474,6 +518,7 @@ printInvoice(data: any): void {
     win.print();
     win.onafterprint = () => win.close();
   };
+  console.log(data)
 }
 
 

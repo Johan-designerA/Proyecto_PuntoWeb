@@ -7,4 +7,5 @@ public class SaleDetailLineDto
     public decimal UnitPrice { get; init; }
     public short Quantity { get; init; }
     public decimal LineTotal { get; init; }
+    public decimal Iva { get; init; }
 }

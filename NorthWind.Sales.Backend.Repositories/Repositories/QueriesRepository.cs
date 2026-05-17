@@ -306,6 +306,7 @@ IQueriesRepository
 
         int totalCount = await context.CountAsync(query);
 
+        /*
         var items = await context.ToListAsync(query
             .OrderByDescending(x => x.order.OrderDate)
             .ThenByDescending(x => x.order.Id)
@@ -331,7 +332,46 @@ IQueriesRepository
                     TotalProducts = details.Count()
                 }));
 
-        return CreatePagedResult(items.ToList(), request, totalCount);
+        return CreatePagedResult(items.ToList(), request, totalCount);*/
+        var items = await context.ToListAsync(query
+            .OrderByDescending(x => x.order.OrderDate)
+            .ThenByDescending(x => x.order.Id)
+            .Skip((request.PageNumber - 1) * request.PageSize)
+            .Take(request.PageSize)
+            .GroupJoin(
+                context.OrderDetails,
+                x => x.order.Id,
+                detail => detail.OrderId,
+                (x, details) => new { x.order, x.customer, details }
+            )
+        );
+
+        // Mapeamos en memoria procesando el IVA mediante la navegación al Producto
+        var dtos = items.Select(x => new SaleSummaryDto
+        {
+            Id = x.order.Id,
+            CustomerId = x.customer.Id,
+            CustomerName = x.customer.Name,
+            CustomerLastName = x.customer.LastName,
+            OrderDate = x.order.OrderDate,
+            ShipAddress = x.order.ShipAddress,
+            ShipCity = x.order.ShipCity,
+            ShipCountry = x.order.ShipCountry,
+            ShipPostalCode = x.order.ShipPostalCode,
+
+            // 🔥 CORRECCIÓN: Sumamos buscando el IVA de cada producto en el contexto
+            TotalAmount = x.details.Sum(d =>
+            {
+                var product = context.Products.FirstOrDefault(p => p.Id == d.ProductId);
+                decimal ivaRate = product?.Iva ?? 0;
+                return (d.UnitPrice * (1 + ivaRate)) * d.Quantity;
+            }),
+
+            TotalItems = x.details.Sum(d => (int)d.Quantity),
+            TotalProducts = x.details.Count()
+        }).ToList();
+
+        return CreatePagedResult(dtos, request, totalCount);
     }
 
     public async Task<SaleDetailDto?> GetSale(int saleId, PagedRequestDto request)
@@ -368,7 +408,8 @@ IQueriesRepository
                 ProductName = product.Name,
                 UnitPrice = detail.UnitPrice,
                 Quantity = detail.Quantity,
-                LineTotal = detail.UnitPrice * detail.Quantity
+                LineTotal = (detail.UnitPrice * (1 + product.Iva)) * detail.Quantity,
+                Iva = product.Iva
             };
 
         int totalCount = await context.CountAsync(detailsQuery);

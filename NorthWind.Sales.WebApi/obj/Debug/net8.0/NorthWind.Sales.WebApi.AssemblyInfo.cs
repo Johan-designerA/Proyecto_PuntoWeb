@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("NorthWind.Sales.WebApi")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+9e690e47a72f8f31f51908ef5e831012e0567e82")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+b4c04255547fbd1e493193869bd6e0b102044620")]
 [assembly: System.Reflection.AssemblyProductAttribute("NorthWind.Sales.WebApi")]
 [assembly: System.Reflection.AssemblyTitleAttribute("NorthWind.Sales.WebApi")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

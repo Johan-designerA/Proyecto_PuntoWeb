@@ -213,14 +213,14 @@ input.ng-invalid.ng-dirty {
 
 /* HEADER */
 .product-row.header {
-  grid-template-columns: 80px 1fr 120px 100px;
+  grid-template-columns: 80px 1fr 120px 80px 80px;
   background: transparent;
   border: none;
   font-weight: 700;
 }
 
 .product-row.selectable-row {
-  grid-template-columns: 80px 1fr 120px 100px;
+  grid-template-columns: 80px 1fr 120px 80px 80px;
 }
 
 /* ================= VARIANTES ================= */
@@ -480,7 +480,15 @@ input.ng-invalid.ng-dirty {
 
 .detail-row {
   display: grid;
- grid-template-columns: 60px 1fr 90px 110px 100px;// 🔥 ajustado
+  /* 1. ID: 60px
+    2. Producto: Toma el espacio restante (1fr)
+    3. Precio Base: 100px
+    4. IVA: 70px
+    5. Cantidad: 80px
+    6. Subtotal: 100px  <-- Espacio para el nuevo cálculo
+    7. Botón Quitar: 80px
+  */
+  grid-template-columns: 60px 1fr 100px 70px 80px 100px 80px;
   align-items: center;
 
   padding: 6px 8px;   // 🔥 menos alto

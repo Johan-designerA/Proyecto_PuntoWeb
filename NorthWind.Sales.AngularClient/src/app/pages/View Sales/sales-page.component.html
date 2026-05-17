@@ -87,8 +87,9 @@
               <th>ID</th>
               <th>Producto</th>
               <th class="text-right">Precio</th>
+              <th class="text-right">IVA</th> 
               <th class="text-right">Cantidad</th>
-              <th class="text-right">Total</th>
+              <th class="text-right">Subtotal</th> 
             </tr>
           </thead>
           <tbody>
@@ -96,6 +97,7 @@
               <td>{{ detail.productId }}</td>
               <td>{{ detail.productName }}</td>
               <td class="text-right">{{ detail.unitPrice | currency: 'USD' }}</td>
+              <td class="text-right">{{ (detail.iva | percent:'1.0-0') || '0%' }}</td>
               <td class="text-right">{{ detail.quantity }}</td>
               <td class="text-right">{{ detail.lineTotal | currency: 'USD' }}</td>
             </tr>

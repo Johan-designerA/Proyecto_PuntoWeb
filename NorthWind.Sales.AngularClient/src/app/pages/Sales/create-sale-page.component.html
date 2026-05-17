@@ -133,24 +133,32 @@
   <!-- 🔥 GRUPO DERECHO (IVA + TOTAL juntos) -->
   <div class="right-summary">
 
-    <div class="iva-box">
+    <!-- <div class="iva-box">
       <label>IVA</label>
       <select formControlName="taxRate">
         <option [value]="0">0%</option>
         <option [value]="0.12">12%</option>
         <option [value]="0.15">15%</option>
       </select>
-    </div>
+    </div> -->
 
     <div class="total-box">
-      <div>Subtotal: {{ subtotal | number:'1.2-2' }}</div>
-
-      <div>
-        IVA ({{ (selectedIva * 100) | number:'1.0-0' }}%):
-        {{ iva | number:'1.2-2' }}
+      <div class="summary-row">
+        <span>Subtotal Base:</span>
+        <span class="val">${{ totalSubtotal | number:'1.2-2' }}</span>
       </div>
 
-      <strong>Total: {{ totalAmount | number:'1.2-2' }}</strong>
+      <div class="summary-row">
+        <span>Subtotal IVA:</span>
+        <span class="val">${{ totalIva | number:'1.2-2' }}</span>
+      </div>
+
+      <hr class="summary-divider" />
+
+      <div class="summary-row total">
+        <strong>Total a Pagar: </strong>
+        <strong class="val">${{ totalInvoiceAmount | number:'1.2-2' }}</strong>
+      </div>
     </div>
 
   </div>
@@ -166,8 +174,16 @@
       </div>
 
       <div class="field">
-        <label>Precio Unitario</label>
+        <label>Precio Base</label>
         <input type="text" [value]="formatPrice(selectedProduct?.unitPrice)" disabled
+          style="text-align: right; font-variant-numeric: tabular-nums;" />
+      </div>
+
+      <div class="field" *ngIf="false">
+        <label>Iva</label>
+        <input type="text" 
+        value="{{ selectedProduct ? (selectedProduct?.iva | percent:'1.0-2') : '' }}"
+        disabled
           style="text-align: right; font-variant-numeric: tabular-nums;" />
       </div>
 
@@ -206,8 +222,10 @@
       <div class="detail-row header">
         <span>ID</span>
         <span>Producto</span>
-        <span>Precio</span>
-        <span>Cantidad</span>
+        <span>Precio Base</span>
+        <span>Iva</span>
+        <span class="text-end">Cantidad</span>
+        <span class="text-end">Subtotal</span>
         <span></span>
       </div>
 
@@ -225,8 +243,14 @@
             ${{ group.get('unitPrice')?.value | number:'1.2-2' }}
           </span>
 
+          <span class="text-end">{{ (group.get('iva')?.value | percent:'1.0-0') || '0%' }}</span>
+
           <span class="col-qty">
             {{ group.get('quantity')?.value | number:'1.0-0' }}
+          </span>
+
+          <span class="text-end">
+            ${{ (group.get('unitPrice')?.value * (1 + (group.get('iva')?.value || 0)) * group.get('quantity')?.value) | number:'1.2-2' }}
           </span>
 
           <button type="button" (click)="removeDetail(i); $event.stopPropagation()">
@@ -292,7 +316,8 @@
       <div class="product-row header">
         <span>Id</span>
         <span>Nombre</span>
-        <span style="text-align: right; padding-right: 10px;">Precio</span>
+        <span style="text-align: right; padding-right: 10px;">Precio Base</span>
+        <span style="text-align: right; padding-right: 10px;">Iva</span>
         <span style="text-align: right; padding-right: 10px;">Stock</span>
       </div>
 
@@ -304,6 +329,10 @@
         <span class="name">{{ p.name }}</span>
         <span class="price" style="text-align: right; padding-right: 10px; font-variant-numeric: tabular-nums;">
           ${{ p.unitPrice | number:'1.2-2' }}
+        </span>
+
+        <span style="text-align: right; padding-right: 10px; font-variant-numeric: tabular-nums;">
+          {{ p.iva | percent }}
         </span>
 
         <span class="stock" style="text-align: right; padding-right: 10px; font-variant-numeric: tabular-nums;">
