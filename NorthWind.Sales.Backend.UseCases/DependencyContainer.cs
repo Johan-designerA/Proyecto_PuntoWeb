@@ -1,4 +1,6 @@
 ﻿
+using NorthWind.Sales.Backend.UseCases.Logs;
+
 namespace NorthWind.Sales.Backend.UseCases;
 
 //  Agregar el contenedor de dependencias (IoC)
@@ -36,6 +38,7 @@ public static class DependencyContainer
         services.AddModelValidator<CreateOrderDto, CreateOrderCustomerValidator>();
         services.AddModelValidator < CreateOrderDto, CreateOrderProductValidator>();
         services.AddScoped<IDomainEventHandler<SpecialOrderCreatedEvent>,SendEMailWhenSpecialOrderCreatedEventHandler>();
+        services.AddScoped<ILogsService, LogsService>();
 
         return services;
     }

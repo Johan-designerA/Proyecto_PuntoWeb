@@ -1,5 +1,5 @@
 {
-  "version": 4,
+  "version": 3,
   "targets": {
     "net8.0": {
       "Microsoft.Extensions.DependencyInjection.Abstractions/9.0.9": {
@@ -58,7 +58,7 @@
     ]
   },
   "packageFolders": {
-    "C:\\Users\\kdami\\.nuget\\packages\\": {},
+    "C:\\Users\\dar_1\\.nuget\\packages\\": {},
     "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages": {}
   },
   "project": {
@@ -67,7 +67,7 @@
       "projectUniqueName": "C:\\ProyectoMoviles\\NorthWind.Events.Entities\\NorthWind.Events.Entities.csproj",
       "projectName": "NorthWind.Events.Entities",
       "projectPath": "C:\\ProyectoMoviles\\NorthWind.Events.Entities\\NorthWind.Events.Entities.csproj",
-      "packagesPath": "C:\\Users\\kdami\\.nuget\\packages\\",
+      "packagesPath": "C:\\Users\\dar_1\\.nuget\\packages\\",
       "outputPath": "C:\\ProyectoMoviles\\NorthWind.Events.Entities\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
@@ -75,7 +75,7 @@
       ],
       "configFilePaths": [
         "C:\\ProyectoMoviles\\NuGet.Config",
-        "C:\\Users\\kdami\\AppData\\Roaming\\NuGet\\NuGet.Config",
+        "C:\\Users\\dar_1\\AppData\\Roaming\\NuGet\\NuGet.Config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
       ],
@@ -85,7 +85,6 @@
       "sources": {
         "C:\\Johan.Pakage": {},
         "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
-        "C:\\Program Files\\dotnet\\library-packs": {},
         "https://api.nuget.org/v3/index.json": {}
       },
       "frameworks": {
@@ -105,7 +104,7 @@
         "auditLevel": "low",
         "auditMode": "direct"
       },
-      "SdkAnalysisLevel": "10.0.300"
+      "SdkAnalysisLevel": "10.0.200"
     },
     "frameworks": {
       "net8.0": {
@@ -133,7 +132,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.300/PortableRuntimeIdentifierGraph.json"
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.203/PortableRuntimeIdentifierGraph.json"
       }
     }
   }

@@ -91,6 +91,21 @@ export interface SaveProductRequest {
   imagen?: string | null;
 }
 
+export interface DomainLog {
+  id: number;
+  createdDate: string;
+  information: string;
+  userName: string;
+  lugar?: string | null;
+  clase?: string | null;
+  linea: number;
+  hora: string;
+  accion?: string | null;
+  error?: string | null;
+  usuario?: string | null;
+  evento?: string | null;
+}
+
 export interface SaleSummary {
   id: number;
   customerId: string;

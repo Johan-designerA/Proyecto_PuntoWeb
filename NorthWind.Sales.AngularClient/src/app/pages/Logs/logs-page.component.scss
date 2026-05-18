@@ -1,0 +1,39 @@
+@use '../shared-page';
+
+.page-grid.solo-table {
+  grid-template-columns: 1fr;
+}
+
+.panel.stretch {
+  display: flex;
+  flex-direction: column;
+  max-height: 100vh;
+  overflow: hidden;
+}
+
+.header-actions {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+  min-width: min(100%, 520px);
+}
+
+.table-shell {
+  flex: 1;
+  min-height: 520px;
+  overflow: auto;
+}
+
+td {
+  vertical-align: top;
+}
+
+td small {
+  display: block;
+  margin-top: 0.25rem;
+}
+
+.error-text {
+  color: var(--danger);
+  font-weight: 700;
+}

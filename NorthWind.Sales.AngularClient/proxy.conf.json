@@ -35,6 +35,12 @@
     "changeOrigin": true,
     "logLevel": "debug"
   },
+  "/logs": {
+    "target": "https://localhost:7069",
+    "secure": false,
+    "changeOrigin": true,
+    "logLevel": "debug"
+  },
   "/CreateOrder": {
     "target": "https://localhost:7069",
     "secure": false,

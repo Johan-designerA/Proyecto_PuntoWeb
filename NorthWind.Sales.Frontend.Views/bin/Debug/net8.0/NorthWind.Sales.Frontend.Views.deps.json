@@ -570,7 +570,7 @@
     "NorthWind.HttpDelegatingHandlers/1.0.0": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-AQG5xKUztGrAg2iwndGukrp95DaHsubUN+aD8YNH90fLwQ8o0fBZ/+0ys0Ib4Gyp9JtSL9DKYln+ykJOa/lctw==",
+      "sha512": "sha512-iyu3QFPPY0fC8yWDcqiUJ0Lz9pYeTZv/Bz95Yn08WBbAymGdL4g7pBY3pcJLHZqGZR5iT4ZBjJf4ynkzONlz/A==",
       "path": "northwind.httpdelegatinghandlers/1.0.0",
       "hashPath": "northwind.httpdelegatinghandlers.1.0.0.nupkg.sha512"
     },

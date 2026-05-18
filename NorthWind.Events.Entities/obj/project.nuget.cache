@@ -1,10 +1,10 @@
 {
   "version": 2,
-  "dgSpecHash": "OUXu9Q91jPU=",
+  "dgSpecHash": "jAWMmc/3fAQ=",
   "success": true,
   "projectFilePath": "C:\\ProyectoMoviles\\NorthWind.Events.Entities\\NorthWind.Events.Entities.csproj",
   "expectedPackageFiles": [
-    "C:\\Users\\kdami\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\9.0.9\\microsoft.extensions.dependencyinjection.abstractions.9.0.9.nupkg.sha512"
+    "C:\\Users\\dar_1\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\9.0.9\\microsoft.extensions.dependencyinjection.abstractions.9.0.9.nupkg.sha512"
   ],
   "logs": []
 }

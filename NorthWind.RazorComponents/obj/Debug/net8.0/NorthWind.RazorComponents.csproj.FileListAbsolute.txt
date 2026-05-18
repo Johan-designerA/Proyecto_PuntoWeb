@@ -272,7 +272,6 @@ C:\ProyectoMoviles\NorthWind.RazorComponents\obj\Debug\net8.0\staticwebassets\ms
 C:\ProyectoMoviles\NorthWind.RazorComponents\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.NorthWind.RazorComponents.props
 C:\ProyectoMoviles\NorthWind.RazorComponents\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.NorthWind.RazorComponents.props
 C:\ProyectoMoviles\NorthWind.RazorComponents\obj\Debug\net8.0\staticwebassets.pack.json
-C:\ProyectoMoviles\NorthWind.RazorComponents\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
 C:\ProyectoMoviles\NorthWind.RazorComponents\obj\Debug\net8.0\NorthWin.412EB7B9.Up2Date
 C:\ProyectoMoviles\NorthWind.RazorComponents\obj\Debug\net8.0\NorthWind.RazorComponents.dll
 C:\ProyectoMoviles\NorthWind.RazorComponents\obj\Debug\net8.0\refint\NorthWind.RazorComponents.dll

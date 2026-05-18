@@ -34,3 +34,4 @@ global using NorthWind.Transactions.Entities.Interfaces;
 global using NorthWind.Validation.Entities.Enums;
 global using NorthWind.Validation.Entities.Interfaces;
 global using NorthWind.Validation.Entities.ValueObjects;
+global using NorthWind.Sales.Backend.BusinessObjects.Interfaces.Logs;

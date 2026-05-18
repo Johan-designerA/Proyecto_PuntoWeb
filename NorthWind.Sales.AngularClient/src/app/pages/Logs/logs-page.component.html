@@ -1,0 +1,77 @@
+<section class="page-grid solo-table">
+  <article class="panel stretch">
+    <header class="section-header">
+      <div>
+        <span class="section-tag">Auditoria</span>
+        <h2>Logs</h2>
+      </div>
+
+      <div class="header-actions">
+        <form [formGroup]="searchForm" class="search-row">
+          <select formControlName="field">
+            <option value="user">Usuario</option>
+            <option value="id">Id</option>
+            <option value="accion">Accion</option>
+            <option value="clase">Clase</option>
+            <option value="evento">Evento</option>
+            <option value="error">Error</option>
+          </select>
+
+          <input type="text" formControlName="value" placeholder="Escriba el valor" />
+        </form>
+      </div>
+    </header>
+
+    <ul class="errors validation-summary" *ngIf="errors.length > 0">
+      <li *ngFor="let error of errors">{{ error }}</li>
+    </ul>
+
+    <div class="table-shell" *ngIf="!loading; else loadingTpl">
+      <table>
+        <thead>
+          <tr>
+            <th class="text-end">Id</th>
+            <th>Fecha</th>
+            <th>Usuario</th>
+            <th>Accion</th>
+            <th>Informacion</th>
+            <th>Clase</th>
+            <th class="text-end">Linea</th>
+            <th>Evento</th>
+            <th>Error</th>
+          </tr>
+        </thead>
+
+        <tbody>
+          <tr *ngFor="let log of logs">
+            <td class="text-end">{{ log.id }}</td>
+            <td>{{ log.createdDate | date:'short' }}</td>
+            <td>{{ log.usuario || log.userName }}</td>
+            <td>{{ log.accion || '-' }}</td>
+            <td>{{ log.information }}</td>
+            <td>
+              <span>{{ log.clase || '-' }}</span>
+              <small class="muted" *ngIf="log.lugar">{{ fileName(log.lugar) }}</small>
+            </td>
+            <td class="text-end">{{ log.linea }}</td>
+            <td>{{ log.evento || '-' }}</td>
+            <td>
+              <span class="error-text" *ngIf="log.error; else noError">{{ log.error }}</span>
+              <ng-template #noError>-</ng-template>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <app-pagination
+      [pageNumber]="pageNumber"
+      [totalPages]="totalPages"
+      [totalCount]="totalCount"
+      (pageChange)="loadLogs($event)" />
+  </article>
+</section>
+
+<ng-template #loadingTpl>
+  <p class="empty-state">Cargando logs...</p>
+</ng-template>

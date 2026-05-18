@@ -3,24 +3,120 @@
   "WorkspaceRootPath": "C:\\ProyectoMoviles\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{790CC645-9201-4574-AD4E-BEF9C5ED8826}|NorthWind.Sales.Backend.Repositories\\NorthWind.Sales.Backend.Repositories.csproj|c:\\proyectomoviles\\northwind.sales.backend.repositories\\repositories\\queriesrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{790CC645-9201-4574-AD4E-BEF9C5ED8826}|NorthWind.Sales.Backend.Repositories\\NorthWind.Sales.Backend.Repositories.csproj|solutionrelative:northwind.sales.backend.repositories\\repositories\\queriesrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A197926B-5738-4D37-8CD3-35D45B8783F2}|NorthWind.Sales.Entities\\NorthWind.Sales.Entities.csproj|c:\\proyectomoviles\\northwind.sales.entities\\dtos\\sales\\saledetaillinedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A197926B-5738-4D37-8CD3-35D45B8783F2}|NorthWind.Sales.Entities\\NorthWind.Sales.Entities.csproj|solutionrelative:northwind.sales.entities\\dtos\\sales\\saledetaillinedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{B1529F32-518A-4CCA-84C8-51C71B12155B}|NorthWind.Sales.WebApi\\NorthWind.Sales.WebApi.csproj|c:\\proyectomoviles\\northwind.sales.webapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{B1529F32-518A-4CCA-84C8-51C71B12155B}|NorthWind.Sales.WebApi\\NorthWind.Sales.WebApi.csproj|solutionrelative:northwind.sales.webapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+      "AbsoluteMoniker": "D:0:0:{E32EA163-4523-45C5-ADB3-6D83C771BC50}|NorthWind.Sales.Backend.UseCases\\NorthWind.Sales.Backend.UseCases.csproj|c:\\proyectomoviles\\northwind.sales.backend.usecases\\users\\usersservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E32EA163-4523-45C5-ADB3-6D83C771BC50}|NorthWind.Sales.Backend.UseCases\\NorthWind.Sales.Backend.UseCases.csproj|solutionrelative:northwind.sales.backend.usecases\\users\\usersservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{790CC645-9201-4574-AD4E-BEF9C5ED8826}|NorthWind.Sales.Backend.Repositories\\NorthWind.Sales.Backend.Repositories.csproj|c:\\proyectomoviles\\northwind.sales.backend.repositories\\repositories\\domainlogsrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{790CC645-9201-4574-AD4E-BEF9C5ED8826}|NorthWind.Sales.Backend.Repositories\\NorthWind.Sales.Backend.Repositories.csproj|solutionrelative:northwind.sales.backend.repositories\\repositories\\domainlogsrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{E32EA163-4523-45C5-ADB3-6D83C771BC50}|NorthWind.Sales.Backend.UseCases\\NorthWind.Sales.Backend.UseCases.csproj|c:\\proyectomoviles\\northwind.sales.backend.usecases\\dependencycontainer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E32EA163-4523-45C5-ADB3-6D83C771BC50}|NorthWind.Sales.Backend.UseCases\\NorthWind.Sales.Backend.UseCases.csproj|solutionrelative:northwind.sales.backend.usecases\\dependencycontainer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E32EA163-4523-45C5-ADB3-6D83C771BC50}|NorthWind.Sales.Backend.UseCases\\NorthWind.Sales.Backend.UseCases.csproj|c:\\proyectomoviles\\northwind.sales.backend.usecases\\logs\\logsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E32EA163-4523-45C5-ADB3-6D83C771BC50}|NorthWind.Sales.Backend.UseCases\\NorthWind.Sales.Backend.UseCases.csproj|solutionrelative:northwind.sales.backend.usecases\\logs\\logsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18DD2D45-7E3D-4D09-90D4-D7A3B487A45E}|NorthWind.DomainLogs.Entities\\NorthWind.DomainLogs.Entities.csproj|c:\\proyectomoviles\\northwind.domainlogs.entities\\dependencycontainer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{18DD2D45-7E3D-4D09-90D4-D7A3B487A45E}|NorthWind.DomainLogs.Entities\\NorthWind.DomainLogs.Entities.csproj|solutionrelative:northwind.domainlogs.entities\\dependencycontainer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18DD2D45-7E3D-4D09-90D4-D7A3B487A45E}|NorthWind.DomainLogs.Entities\\NorthWind.DomainLogs.Entities.csproj|c:\\proyectomoviles\\northwind.domainlogs.entities\\interfaces\\idomainlogger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{18DD2D45-7E3D-4D09-90D4-D7A3B487A45E}|NorthWind.DomainLogs.Entities\\NorthWind.DomainLogs.Entities.csproj|solutionrelative:northwind.domainlogs.entities\\interfaces\\idomainlogger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{511508C9-5170-400D-B522-2905F547DDF7}|NorthWind.Sales.Backend.BusinessObjects\\NorthWind.Sales.Backend.BusinessObjects.csproj|c:\\proyectomoviles\\northwind.sales.backend.businessobjects\\interfaces\\logs\\ilogsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{511508C9-5170-400D-B522-2905F547DDF7}|NorthWind.Sales.Backend.BusinessObjects\\NorthWind.Sales.Backend.BusinessObjects.csproj|solutionrelative:northwind.sales.backend.businessobjects\\interfaces\\logs\\ilogsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D4116D2-151F-430C-A46B-3897BD4FE8B3}|NorthWind.Sales.Backend.Ioc\\NorthWind.Sales.Backend.Ioc.csproj|c:\\proyectomoviles\\northwind.sales.backend.ioc\\dependencycontainer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0D4116D2-151F-430C-A46B-3897BD4FE8B3}|NorthWind.Sales.Backend.Ioc\\NorthWind.Sales.Backend.Ioc.csproj|solutionrelative:northwind.sales.backend.ioc\\dependencycontainer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1529F32-518A-4CCA-84C8-51C71B12155B}|NorthWind.Sales.WebApi\\NorthWind.Sales.WebApi.csproj|c:\\proyectomoviles\\northwind.sales.webapi\\startup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1529F32-518A-4CCA-84C8-51C71B12155B}|NorthWind.Sales.WebApi\\NorthWind.Sales.WebApi.csproj|solutionrelative:northwind.sales.webapi\\startup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D7F0C6C-CBAC-459B-BDB8-5E97542E1C1E}|NorthWind.Sales.Backend.Controllers\\NorthWind.Sales.Backend.Controllers.csproj|c:\\proyectomoviles\\northwind.sales.backend.controllers\\logs\\logscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7D7F0C6C-CBAC-459B-BDB8-5E97542E1C1E}|NorthWind.Sales.Backend.Controllers\\NorthWind.Sales.Backend.Controllers.csproj|solutionrelative:northwind.sales.backend.controllers\\logs\\logscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D4116D2-151F-430C-A46B-3897BD4FE8B3}|NorthWind.Sales.Backend.Ioc\\NorthWind.Sales.Backend.Ioc.csproj|c:\\proyectomoviles\\northwind.sales.backend.ioc\\endpointscontainer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0D4116D2-151F-430C-A46B-3897BD4FE8B3}|NorthWind.Sales.Backend.Ioc\\NorthWind.Sales.Backend.Ioc.csproj|solutionrelative:northwind.sales.backend.ioc\\endpointscontainer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1529F32-518A-4CCA-84C8-51C71B12155B}|NorthWind.Sales.WebApi\\NorthWind.Sales.WebApi.csproj|c:\\proyectomoviles\\northwind.sales.webapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1529F32-518A-4CCA-84C8-51C71B12155B}|NorthWind.Sales.WebApi\\NorthWind.Sales.WebApi.csproj|solutionrelative:northwind.sales.webapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{18DD2D45-7E3D-4D09-90D4-D7A3B487A45E}|NorthWind.DomainLogs.Entities\\NorthWind.DomainLogs.Entities.csproj|c:\\proyectomoviles\\northwind.domainlogs.entities\\valueobjects\\domainlog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{18DD2D45-7E3D-4D09-90D4-D7A3B487A45E}|NorthWind.DomainLogs.Entities\\NorthWind.DomainLogs.Entities.csproj|solutionrelative:northwind.domainlogs.entities\\valueobjects\\domainlog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1529F32-518A-4CCA-84C8-51C71B12155B}|NorthWind.Sales.WebApi\\NorthWind.Sales.WebApi.csproj|c:\\proyectomoviles\\northwind.sales.webapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{B1529F32-518A-4CCA-84C8-51C71B12155B}|NorthWind.Sales.WebApi\\NorthWind.Sales.WebApi.csproj|solutionrelative:northwind.sales.webapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{790CC645-9201-4574-AD4E-BEF9C5ED8826}|NorthWind.Sales.Backend.Repositories\\NorthWind.Sales.Backend.Repositories.csproj|c:\\proyectomoviles\\northwind.sales.backend.repositories\\dependencycontainer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{790CC645-9201-4574-AD4E-BEF9C5ED8826}|NorthWind.Sales.Backend.Repositories\\NorthWind.Sales.Backend.Repositories.csproj|solutionrelative:northwind.sales.backend.repositories\\dependencycontainer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D7F0C6C-CBAC-459B-BDB8-5E97542E1C1E}|NorthWind.Sales.Backend.Controllers\\NorthWind.Sales.Backend.Controllers.csproj|c:\\proyectomoviles\\northwind.sales.backend.controllers\\northwind.sales.backend.controllers.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{7D7F0C6C-CBAC-459B-BDB8-5E97542E1C1E}|NorthWind.Sales.Backend.Controllers\\NorthWind.Sales.Backend.Controllers.csproj|solutionrelative:northwind.sales.backend.controllers\\northwind.sales.backend.controllers.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D4116D2-151F-430C-A46B-3897BD4FE8B3}|NorthWind.Sales.Backend.Ioc\\NorthWind.Sales.Backend.Ioc.csproj|c:\\proyectomoviles\\northwind.sales.backend.ioc\\globalusings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0D4116D2-151F-430C-A46B-3897BD4FE8B3}|NorthWind.Sales.Backend.Ioc\\NorthWind.Sales.Backend.Ioc.csproj|solutionrelative:northwind.sales.backend.ioc\\globalusings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E32EA163-4523-45C5-ADB3-6D83C771BC50}|NorthWind.Sales.Backend.UseCases\\NorthWind.Sales.Backend.UseCases.csproj|c:\\proyectomoviles\\northwind.sales.backend.usecases\\createorder\\createorderinteractor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E32EA163-4523-45C5-ADB3-6D83C771BC50}|NorthWind.Sales.Backend.UseCases\\NorthWind.Sales.Backend.UseCases.csproj|solutionrelative:northwind.sales.backend.usecases\\createorder\\createorderinteractor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DFD76777-7471-48A8-86E6-1ED7046A4B18}|NorthWind.Sales.Backend.DataContext.EFCore\\NorthWind.Sales.Backend.DataContext.EFCore.csproj|c:\\proyectomoviles\\northwind.sales.backend.datacontext.efcore\\services\\northwinddomainlogsdatacontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DFD76777-7471-48A8-86E6-1ED7046A4B18}|NorthWind.Sales.Backend.DataContext.EFCore\\NorthWind.Sales.Backend.DataContext.EFCore.csproj|solutionrelative:northwind.sales.backend.datacontext.efcore\\services\\northwinddomainlogsdatacontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{790CC645-9201-4574-AD4E-BEF9C5ED8826}|NorthWind.Sales.Backend.Repositories\\NorthWind.Sales.Backend.Repositories.csproj|c:\\proyectomoviles\\northwind.sales.backend.repositories\\globalusing.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{790CC645-9201-4574-AD4E-BEF9C5ED8826}|NorthWind.Sales.Backend.Repositories\\NorthWind.Sales.Backend.Repositories.csproj|solutionrelative:northwind.sales.backend.repositories\\globalusing.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{790CC645-9201-4574-AD4E-BEF9C5ED8826}|NorthWind.Sales.Backend.Repositories\\NorthWind.Sales.Backend.Repositories.csproj|c:\\proyectomoviles\\northwind.sales.backend.repositories\\interfaces\\inorthwinddomainlogsdatacontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{790CC645-9201-4574-AD4E-BEF9C5ED8826}|NorthWind.Sales.Backend.Repositories\\NorthWind.Sales.Backend.Repositories.csproj|solutionrelative:northwind.sales.backend.repositories\\interfaces\\inorthwinddomainlogsdatacontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{511508C9-5170-400D-B522-2905F547DDF7}|NorthWind.Sales.Backend.BusinessObjects\\NorthWind.Sales.Backend.BusinessObjects.csproj|c:\\proyectomoviles\\northwind.sales.backend.businessobjects\\interfaces\\repositories\\ilogsrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{511508C9-5170-400D-B522-2905F547DDF7}|NorthWind.Sales.Backend.BusinessObjects\\NorthWind.Sales.Backend.BusinessObjects.csproj|solutionrelative:northwind.sales.backend.businessobjects\\interfaces\\repositories\\ilogsrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A197926B-5738-4D37-8CD3-35D45B8783F2}|NorthWind.Sales.Entities\\NorthWind.Sales.Entities.csproj|c:\\proyectomoviles\\northwind.sales.entities\\valueobjects\\endpoints.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A197926B-5738-4D37-8CD3-35D45B8783F2}|NorthWind.Sales.Entities\\NorthWind.Sales.Entities.csproj|solutionrelative:northwind.sales.entities\\valueobjects\\endpoints.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E32EA163-4523-45C5-ADB3-6D83C771BC50}|NorthWind.Sales.Backend.UseCases\\NorthWind.Sales.Backend.UseCases.csproj|c:\\proyectomoviles\\northwind.sales.backend.usecases\\globalusings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E32EA163-4523-45C5-ADB3-6D83C771BC50}|NorthWind.Sales.Backend.UseCases\\NorthWind.Sales.Backend.UseCases.csproj|solutionrelative:northwind.sales.backend.usecases\\globalusings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E32EA163-4523-45C5-ADB3-6D83C771BC50}|NorthWind.Sales.Backend.UseCases\\NorthWind.Sales.Backend.UseCases.csproj|c:\\proyectomoviles\\northwind.sales.backend.usecases\\northwind.sales.backend.usecases.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{E32EA163-4523-45C5-ADB3-6D83C771BC50}|NorthWind.Sales.Backend.UseCases\\NorthWind.Sales.Backend.UseCases.csproj|solutionrelative:northwind.sales.backend.usecases\\northwind.sales.backend.usecases.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{511508C9-5170-400D-B522-2905F547DDF7}|NorthWind.Sales.Backend.BusinessObjects\\NorthWind.Sales.Backend.BusinessObjects.csproj|c:\\proyectomoviles\\northwind.sales.backend.businessobjects\\globalusings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{511508C9-5170-400D-B522-2905F547DDF7}|NorthWind.Sales.Backend.BusinessObjects\\NorthWind.Sales.Backend.BusinessObjects.csproj|solutionrelative:northwind.sales.backend.businessobjects\\globalusings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A197926B-5738-4D37-8CD3-35D45B8783F2}|NorthWind.Sales.Entities\\NorthWind.Sales.Entities.csproj|c:\\proyectomoviles\\northwind.sales.entities\\dtos\\logs\\logdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A197926B-5738-4D37-8CD3-35D45B8783F2}|NorthWind.Sales.Entities\\NorthWind.Sales.Entities.csproj|solutionrelative:northwind.sales.entities\\dtos\\logs\\logdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{790CC645-9201-4574-AD4E-BEF9C5ED8826}|NorthWind.Sales.Backend.Repositories\\NorthWind.Sales.Backend.Repositories.csproj|c:\\proyectomoviles\\northwind.sales.backend.repositories\\repositories\\queriesrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{790CC645-9201-4574-AD4E-BEF9C5ED8826}|NorthWind.Sales.Backend.Repositories\\NorthWind.Sales.Backend.Repositories.csproj|solutionrelative:northwind.sales.backend.repositories\\repositories\\queriesrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A197926B-5738-4D37-8CD3-35D45B8783F2}|NorthWind.Sales.Entities\\NorthWind.Sales.Entities.csproj|c:\\proyectomoviles\\northwind.sales.entities\\dtos\\sales\\saledetaillinedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A197926B-5738-4D37-8CD3-35D45B8783F2}|NorthWind.Sales.Entities\\NorthWind.Sales.Entities.csproj|solutionrelative:northwind.sales.entities\\dtos\\sales\\saledetaillinedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -30,11 +126,11 @@
       "DocumentGroups": [
         {
           "DockedHeight": 248,
-          "SelectedChildIndex": 5,
+          "SelectedChildIndex": 13,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 13,
               "Title": "appsettings.json",
               "DocumentMoniker": "C:\\ProyectoMoviles\\NorthWind.Sales.WebApi\\appsettings.json",
               "RelativeDocumentMoniker": "NorthWind.Sales.WebApi\\appsettings.json",
@@ -47,26 +143,27 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 1,
               "Title": "DomainLogsRepository.cs",
               "DocumentMoniker": "C:\\ProyectoMoviles\\NorthWind.Sales.Backend.Repositories\\Repositories\\DomainLogsRepository.cs",
               "RelativeDocumentMoniker": "NorthWind.Sales.Backend.Repositories\\Repositories\\DomainLogsRepository.cs",
               "ToolTip": "C:\\ProyectoMoviles\\NorthWind.Sales.Backend.Repositories\\Repositories\\DomainLogsRepository.cs",
               "RelativeToolTip": "NorthWind.Sales.Backend.Repositories\\Repositories\\DomainLogsRepository.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAeAAAAAAAAAA==",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAYwFMAAAARAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-05-16T18:39:15.073Z",
-              "IsPinned": true
+              "IsPinned": true,
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 12,
               "Title": "DomainLog.cs",
               "DocumentMoniker": "C:\\ProyectoMoviles\\NorthWind.DomainLogs.Entities\\ValueObjects\\DomainLog.cs",
               "RelativeDocumentMoniker": "NorthWind.DomainLogs.Entities\\ValueObjects\\DomainLog.cs",
               "ToolTip": "C:\\ProyectoMoviles\\NorthWind.DomainLogs.Entities\\ValueObjects\\DomainLog.cs",
               "RelativeToolTip": "NorthWind.DomainLogs.Entities\\ValueObjects\\DomainLog.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAqAAAAAAAAAA==",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAwA8AAAAnAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-05-16T18:36:21.958Z",
               "IsPinned": true
@@ -77,24 +174,345 @@
             },
             {
               "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{51d8ca1e-4698-404c-a37b-a4a41603557b}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
               "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{772fae72-e21b-4edc-bc58-a28ba116be9c}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
             },
             {
               "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "UsersService.cs",
+              "DocumentMoniker": "C:\\ProyectoMoviles\\NorthWind.Sales.Backend.UseCases\\Users\\UsersService.cs",
+              "RelativeDocumentMoniker": "NorthWind.Sales.Backend.UseCases\\Users\\UsersService.cs",
+              "ToolTip": "C:\\ProyectoMoviles\\NorthWind.Sales.Backend.UseCases\\Users\\UsersService.cs",
+              "RelativeToolTip": "NorthWind.Sales.Backend.UseCases\\Users\\UsersService.cs",
+              "ViewState": "AgIAAGwAAAAAAAAAAAAowGgAAABYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-18T23:05:08.736Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DependencyContainer.cs",
+              "DocumentMoniker": "C:\\ProyectoMoviles\\NorthWind.Sales.Backend.UseCases\\DependencyContainer.cs",
+              "RelativeDocumentMoniker": "NorthWind.Sales.Backend.UseCases\\DependencyContainer.cs",
+              "ToolTip": "C:\\ProyectoMoviles\\NorthWind.Sales.Backend.UseCases\\DependencyContainer.cs",
+              "RelativeToolTip": "NorthWind.Sales.Backend.UseCases\\DependencyContainer.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAAwB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-18T20:40:18.657Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DependencyContainer.cs",
+              "DocumentMoniker": "C:\\ProyectoMoviles\\NorthWind.DomainLogs.Entities\\DependencyContainer.cs",
+              "RelativeDocumentMoniker": "NorthWind.DomainLogs.Entities\\DependencyContainer.cs",
+              "ToolTip": "C:\\ProyectoMoviles\\NorthWind.DomainLogs.Entities\\DependencyContainer.cs",
+              "RelativeToolTip": "NorthWind.DomainLogs.Entities\\DependencyContainer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-18T20:34:51.291Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "DependencyContainer.cs",
+              "DocumentMoniker": "C:\\ProyectoMoviles\\NorthWind.Sales.Backend.Ioc\\DependencyContainer.cs",
+              "RelativeDocumentMoniker": "NorthWind.Sales.Backend.Ioc\\DependencyContainer.cs",
+              "ToolTip": "C:\\ProyectoMoviles\\NorthWind.Sales.Backend.Ioc\\DependencyContainer.cs",
+              "RelativeToolTip": "NorthWind.Sales.Backend.Ioc\\DependencyContainer.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAA6wBwAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-18T20:02:52.445Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ILogsService.cs",
+              "DocumentMoniker": "C:\\ProyectoMoviles\\NorthWind.Sales.Backend.BusinessObjects\\Interfaces\\Logs\\ILogsService.cs",
+              "RelativeDocumentMoniker": "NorthWind.Sales.Backend.BusinessObjects\\Interfaces\\Logs\\ILogsService.cs",
+              "ToolTip": "C:\\ProyectoMoviles\\NorthWind.Sales.Backend.BusinessObjects\\Interfaces\\Logs\\ILogsService.cs",
+              "RelativeToolTip": "NorthWind.Sales.Backend.BusinessObjects\\Interfaces\\Logs\\ILogsService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAgAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-18T15:45:53.089Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IDomainLogger.cs",
+              "DocumentMoniker": "C:\\ProyectoMoviles\\NorthWind.DomainLogs.Entities\\Interfaces\\IDomainLogger.cs",
+              "RelativeDocumentMoniker": "NorthWind.DomainLogs.Entities\\Interfaces\\IDomainLogger.cs",
+              "ToolTip": "C:\\ProyectoMoviles\\NorthWind.DomainLogs.Entities\\Interfaces\\IDomainLogger.cs",
+              "RelativeToolTip": "NorthWind.DomainLogs.Entities\\Interfaces\\IDomainLogger.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-17T14:35:21.953Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "LogsService.cs",
+              "DocumentMoniker": "C:\\ProyectoMoviles\\NorthWind.Sales.Backend.UseCases\\Logs\\LogsService.cs",
+              "RelativeDocumentMoniker": "NorthWind.Sales.Backend.UseCases\\Logs\\LogsService.cs",
+              "ToolTip": "C:\\ProyectoMoviles\\NorthWind.Sales.Backend.UseCases\\Logs\\LogsService.cs",
+              "RelativeToolTip": "NorthWind.Sales.Backend.UseCases\\Logs\\LogsService.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAUwCIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-18T15:42:20.489Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\ProyectoMoviles\\NorthWind.Sales.WebApi\\Program.cs",
+              "RelativeDocumentMoniker": "NorthWind.Sales.WebApi\\Program.cs",
+              "ToolTip": "C:\\ProyectoMoviles\\NorthWind.Sales.WebApi\\Program.cs",
+              "RelativeToolTip": "NorthWind.Sales.WebApi\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-18T20:11:25.01Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Startup.cs",
+              "DocumentMoniker": "C:\\ProyectoMoviles\\NorthWind.Sales.WebApi\\Startup.cs",
+              "RelativeDocumentMoniker": "NorthWind.Sales.WebApi\\Startup.cs",
+              "ToolTip": "C:\\ProyectoMoviles\\NorthWind.Sales.WebApi\\Startup.cs",
+              "RelativeToolTip": "NorthWind.Sales.WebApi\\Startup.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAsAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-18T20:01:26.17Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "LogsController.cs",
+              "DocumentMoniker": "C:\\ProyectoMoviles\\NorthWind.Sales.Backend.Controllers\\Logs\\LogsController.cs",
+              "RelativeDocumentMoniker": "NorthWind.Sales.Backend.Controllers\\Logs\\LogsController.cs",
+              "ToolTip": "C:\\ProyectoMoviles\\NorthWind.Sales.Backend.Controllers\\Logs\\LogsController.cs",
+              "RelativeToolTip": "NorthWind.Sales.Backend.Controllers\\Logs\\LogsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-18T19:55:13.114Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "EndpointsContainer.cs",
+              "DocumentMoniker": "C:\\ProyectoMoviles\\NorthWind.Sales.Backend.Ioc\\EndpointsContainer.cs",
+              "RelativeDocumentMoniker": "NorthWind.Sales.Backend.Ioc\\EndpointsContainer.cs",
+              "ToolTip": "C:\\ProyectoMoviles\\NorthWind.Sales.Backend.Ioc\\EndpointsContainer.cs",
+              "RelativeToolTip": "NorthWind.Sales.Backend.Ioc\\EndpointsContainer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-18T19:35:27.064Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "DependencyContainer.cs",
+              "DocumentMoniker": "C:\\ProyectoMoviles\\NorthWind.Sales.Backend.Repositories\\DependencyContainer.cs",
+              "RelativeDocumentMoniker": "NorthWind.Sales.Backend.Repositories\\DependencyContainer.cs",
+              "ToolTip": "C:\\ProyectoMoviles\\NorthWind.Sales.Backend.Repositories\\DependencyContainer.cs",
+              "RelativeToolTip": "NorthWind.Sales.Backend.Repositories\\DependencyContainer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-18T19:33:00.74Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "NorthWind.Sales.Backend.Controllers.csproj",
+              "DocumentMoniker": "C:\\ProyectoMoviles\\NorthWind.Sales.Backend.Controllers\\NorthWind.Sales.Backend.Controllers.csproj",
+              "RelativeDocumentMoniker": "NorthWind.Sales.Backend.Controllers\\NorthWind.Sales.Backend.Controllers.csproj",
+              "ToolTip": "C:\\ProyectoMoviles\\NorthWind.Sales.Backend.Controllers\\NorthWind.Sales.Backend.Controllers.csproj",
+              "RelativeToolTip": "NorthWind.Sales.Backend.Controllers\\NorthWind.Sales.Backend.Controllers.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-05-18T19:54:50.915Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "GlobalUsings.cs",
+              "DocumentMoniker": "C:\\ProyectoMoviles\\NorthWind.Sales.Backend.Ioc\\GlobalUsings.cs",
+              "RelativeDocumentMoniker": "NorthWind.Sales.Backend.Ioc\\GlobalUsings.cs",
+              "ToolTip": "C:\\ProyectoMoviles\\NorthWind.Sales.Backend.Ioc\\GlobalUsings.cs",
+              "RelativeToolTip": "NorthWind.Sales.Backend.Ioc\\GlobalUsings.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-18T19:48:43.742Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "CreateOrderInteractor.cs",
+              "DocumentMoniker": "C:\\ProyectoMoviles\\NorthWind.Sales.Backend.UseCases\\CreateOrder\\CreateOrderInteractor.cs",
+              "RelativeDocumentMoniker": "NorthWind.Sales.Backend.UseCases\\CreateOrder\\CreateOrderInteractor.cs",
+              "ToolTip": "C:\\ProyectoMoviles\\NorthWind.Sales.Backend.UseCases\\CreateOrder\\CreateOrderInteractor.cs",
+              "RelativeToolTip": "NorthWind.Sales.Backend.UseCases\\CreateOrder\\CreateOrderInteractor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAHEAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-18T19:46:02.504Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "NorthWindDomainLogsDataContext.cs",
+              "DocumentMoniker": "C:\\ProyectoMoviles\\NorthWind.Sales.Backend.DataContext.EFCore\\Services\\NorthWindDomainLogsDataContext.cs",
+              "RelativeDocumentMoniker": "NorthWind.Sales.Backend.DataContext.EFCore\\Services\\NorthWindDomainLogsDataContext.cs",
+              "ToolTip": "C:\\ProyectoMoviles\\NorthWind.Sales.Backend.DataContext.EFCore\\Services\\NorthWindDomainLogsDataContext.cs",
+              "RelativeToolTip": "NorthWind.Sales.Backend.DataContext.EFCore\\Services\\NorthWindDomainLogsDataContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-18T19:43:18.97Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "GlobalUsing.cs",
+              "DocumentMoniker": "C:\\ProyectoMoviles\\NorthWind.Sales.Backend.Repositories\\GlobalUsing.cs",
+              "RelativeDocumentMoniker": "NorthWind.Sales.Backend.Repositories\\GlobalUsing.cs",
+              "ToolTip": "C:\\ProyectoMoviles\\NorthWind.Sales.Backend.Repositories\\GlobalUsing.cs",
+              "RelativeToolTip": "NorthWind.Sales.Backend.Repositories\\GlobalUsing.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-18T19:36:20.748Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "ILogsRepository.cs",
+              "DocumentMoniker": "C:\\ProyectoMoviles\\NorthWind.Sales.Backend.BusinessObjects\\Interfaces\\Repositories\\ILogsRepository.cs",
+              "RelativeDocumentMoniker": "NorthWind.Sales.Backend.BusinessObjects\\Interfaces\\Repositories\\ILogsRepository.cs",
+              "ToolTip": "C:\\ProyectoMoviles\\NorthWind.Sales.Backend.BusinessObjects\\Interfaces\\Repositories\\ILogsRepository.cs",
+              "RelativeToolTip": "NorthWind.Sales.Backend.BusinessObjects\\Interfaces\\Repositories\\ILogsRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAYAAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-18T15:14:00.274Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "INorthWindDomainLogsDataContext.cs",
+              "DocumentMoniker": "C:\\ProyectoMoviles\\NorthWind.Sales.Backend.Repositories\\Interfaces\\INorthWindDomainLogsDataContext.cs",
+              "RelativeDocumentMoniker": "NorthWind.Sales.Backend.Repositories\\Interfaces\\INorthWindDomainLogsDataContext.cs",
+              "ToolTip": "C:\\ProyectoMoviles\\NorthWind.Sales.Backend.Repositories\\Interfaces\\INorthWindDomainLogsDataContext.cs",
+              "RelativeToolTip": "NorthWind.Sales.Backend.Repositories\\Interfaces\\INorthWindDomainLogsDataContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAABZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-18T19:28:34.103Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "GlobalUsings.cs",
+              "DocumentMoniker": "C:\\ProyectoMoviles\\NorthWind.Sales.Backend.UseCases\\GlobalUsings.cs",
+              "RelativeDocumentMoniker": "NorthWind.Sales.Backend.UseCases\\GlobalUsings.cs",
+              "ToolTip": "C:\\ProyectoMoviles\\NorthWind.Sales.Backend.UseCases\\GlobalUsings.cs",
+              "RelativeToolTip": "NorthWind.Sales.Backend.UseCases\\GlobalUsings.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAABcAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-18T15:43:08.647Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "NorthWind.Sales.Backend.UseCases.csproj",
+              "DocumentMoniker": "C:\\ProyectoMoviles\\NorthWind.Sales.Backend.UseCases\\NorthWind.Sales.Backend.UseCases.csproj",
+              "RelativeDocumentMoniker": "NorthWind.Sales.Backend.UseCases\\NorthWind.Sales.Backend.UseCases.csproj",
+              "ToolTip": "C:\\ProyectoMoviles\\NorthWind.Sales.Backend.UseCases\\NorthWind.Sales.Backend.UseCases.csproj",
+              "RelativeToolTip": "NorthWind.Sales.Backend.UseCases\\NorthWind.Sales.Backend.UseCases.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-05-18T15:41:58.121Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "EndPoints.cs",
+              "DocumentMoniker": "C:\\ProyectoMoviles\\NorthWind.Sales.Entities\\ValueObjects\\EndPoints.cs",
+              "RelativeDocumentMoniker": "NorthWind.Sales.Entities\\ValueObjects\\EndPoints.cs",
+              "ToolTip": "C:\\ProyectoMoviles\\NorthWind.Sales.Entities\\ValueObjects\\EndPoints.cs",
+              "RelativeToolTip": "NorthWind.Sales.Entities\\ValueObjects\\EndPoints.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-17T14:47:39.657Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "GlobalUsings.cs",
+              "DocumentMoniker": "C:\\ProyectoMoviles\\NorthWind.Sales.Backend.BusinessObjects\\GlobalUsings.cs",
+              "RelativeDocumentMoniker": "NorthWind.Sales.Backend.BusinessObjects\\GlobalUsings.cs",
+              "ToolTip": "C:\\ProyectoMoviles\\NorthWind.Sales.Backend.BusinessObjects\\GlobalUsings.cs",
+              "RelativeToolTip": "NorthWind.Sales.Backend.BusinessObjects\\GlobalUsings.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-18T15:18:31.781Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "LogDto.cs",
+              "DocumentMoniker": "C:\\ProyectoMoviles\\NorthWind.Sales.Entities\\Dtos\\Logs\\LogDto.cs",
+              "RelativeDocumentMoniker": "NorthWind.Sales.Entities\\Dtos\\Logs\\LogDto.cs",
+              "ToolTip": "C:\\ProyectoMoviles\\NorthWind.Sales.Entities\\Dtos\\Logs\\LogDto.cs",
+              "RelativeToolTip": "NorthWind.Sales.Entities\\Dtos\\Logs\\LogDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-18T15:17:46.08Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
               "Title": "QueriesRepository.cs",
               "DocumentMoniker": "C:\\ProyectoMoviles\\NorthWind.Sales.Backend.Repositories\\Repositories\\QueriesRepository.cs",
               "RelativeDocumentMoniker": "NorthWind.Sales.Backend.Repositories\\Repositories\\QueriesRepository.cs",
               "ToolTip": "C:\\ProyectoMoviles\\NorthWind.Sales.Backend.Repositories\\Repositories\\QueriesRepository.cs",
               "RelativeToolTip": "NorthWind.Sales.Backend.Repositories\\Repositories\\QueriesRepository.cs",
-              "ViewState": "AgIAAFwBAAAAAAAAAAAkwFwBAABTAAAAAAAAAA==",
+              "ViewState": "AgIAAGUBAAAAAAAAAAAkwFwBAABTAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-17T00:56:48.137Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-05-17T00:56:48.137Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 28,
               "Title": "SaleDetailLineDto.cs",
               "DocumentMoniker": "C:\\ProyectoMoviles\\NorthWind.Sales.Entities\\Dtos\\Sales\\SaleDetailLineDto.cs",
               "RelativeDocumentMoniker": "NorthWind.Sales.Entities\\Dtos\\Sales\\SaleDetailLineDto.cs",

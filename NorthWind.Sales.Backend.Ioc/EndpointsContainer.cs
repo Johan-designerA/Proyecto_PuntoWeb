@@ -1,4 +1,5 @@
 ﻿using Microsoft.AspNetCore.Builder;
+using NorthWind.Sales.Backend.Controllers.Logs;
 //using System.Runtime.CompilerServices;
 
 namespace NorthWind.Sales.Backend.Ioc;
@@ -17,6 +18,8 @@ public static class EndpointsContainer
         app.UseLocationsController();
         app.UseSalesController();
         app.UseUsersController();
+        // LOGS
+        app.UseLogsController();
         app.UseMembershipEndpoints();
         return app;
     }

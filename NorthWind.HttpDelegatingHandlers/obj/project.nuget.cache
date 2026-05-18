@@ -1,11 +1,11 @@
 {
   "version": 2,
-  "dgSpecHash": "9Lqh7wTcbr8=",
+  "dgSpecHash": "lntBtjfamoM=",
   "success": true,
   "projectFilePath": "C:\\ProyectoMoviles\\NorthWind.HttpDelegatingHandlers\\NorthWind.HttpDelegatingHandlers.csproj",
   "expectedPackageFiles": [
-    "C:\\Users\\kdami\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\9.0.9\\microsoft.extensions.dependencyinjection.abstractions.9.0.9.nupkg.sha512",
-    "C:\\Users\\kdami\\.nuget\\packages\\northwind.validation.entities\\1.0.0\\northwind.validation.entities.1.0.0.nupkg.sha512"
+    "C:\\Users\\dar_1\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\9.0.9\\microsoft.extensions.dependencyinjection.abstractions.9.0.9.nupkg.sha512",
+    "C:\\Users\\dar_1\\.nuget\\packages\\northwind.validation.entities\\1.0.0\\northwind.validation.entities.1.0.0.nupkg.sha512"
   ],
   "logs": []
 }

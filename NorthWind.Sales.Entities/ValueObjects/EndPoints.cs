@@ -9,5 +9,6 @@ public class EndPoints
     public const string Sales = "/sales";
     public const string Users = "/users";
     public const string CreateOrderPostgres = $"/{nameof(CreateOrderPostgres)}";
+    public const string Logs = "/logs";
 
 }

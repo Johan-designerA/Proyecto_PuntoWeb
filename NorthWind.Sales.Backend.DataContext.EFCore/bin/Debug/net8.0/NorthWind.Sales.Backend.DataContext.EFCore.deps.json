@@ -1560,7 +1560,7 @@
     "NorthWind.Result.Entities/1.0.0": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-Fr3dzbfHblVa7j3Yrsm2bHSeLBBqSpjGAJ1VVf3cMWtKUOqCMdeLo5Yc4gSP3ZeKp/wOpJWZhCQxuXnRWQftWA==",
+      "sha512": "sha512-ykXLwvui04mMG2aygsFSWG+Kq5wnc0olYVN5/morM1ianFCogqy3/fUAnRRRGQxV0+lzqnTkEYD55iuY5v4zZA==",
       "path": "northwind.result.entities/1.0.0",
       "hashPath": "northwind.result.entities.1.0.0.nupkg.sha512"
     },

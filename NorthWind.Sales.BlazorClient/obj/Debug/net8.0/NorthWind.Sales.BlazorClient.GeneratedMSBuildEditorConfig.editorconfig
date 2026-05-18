@@ -12,7 +12,6 @@ build_property.ProjectTypeGuids =
 build_property.InvariantGlobalization = false
 build_property.PlatformNeutralAssembly = 
 build_property.EnforceExtendedAnalyzerRules = 
-build_property.EntryPointFilePath = 
 build_property._SupportedPlatformList = browser
 build_property.RootNamespace = NorthWind.Sales.BlazorClient
 build_property.RootNamespace = NorthWind.Sales.BlazorClient

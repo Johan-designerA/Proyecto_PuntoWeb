@@ -10,7 +10,7 @@
         "projectUniqueName": "C:\\ProyectoMoviles\\NorthWind.RazorComponents\\NorthWind.RazorComponents.csproj",
         "projectName": "NorthWind.RazorComponents",
         "projectPath": "C:\\ProyectoMoviles\\NorthWind.RazorComponents\\NorthWind.RazorComponents.csproj",
-        "packagesPath": "C:\\Users\\kdami\\.nuget\\packages\\",
+        "packagesPath": "C:\\Users\\dar_1\\.nuget\\packages\\",
         "outputPath": "C:\\ProyectoMoviles\\NorthWind.RazorComponents\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
@@ -18,7 +18,7 @@
         ],
         "configFilePaths": [
           "C:\\ProyectoMoviles\\NuGet.Config",
-          "C:\\Users\\kdami\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\dar_1\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
@@ -28,7 +28,6 @@
         "sources": {
           "C:\\Johan.Pakage": {},
           "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
-          "C:\\Program Files\\dotnet\\library-packs": {},
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {
@@ -52,7 +51,7 @@
           "auditLevel": "low",
           "auditMode": "direct"
         },
-        "SdkAnalysisLevel": "10.0.300"
+        "SdkAnalysisLevel": "10.0.200"
       },
       "frameworks": {
         "net8.0": {
@@ -80,7 +79,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.300/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.203/PortableRuntimeIdentifierGraph.json"
         }
       }
     },
@@ -90,7 +89,7 @@
         "projectUniqueName": "C:\\ProyectoMoviles\\NorthWind.Sales.Entities\\NorthWind.Sales.Entities.csproj",
         "projectName": "NorthWind.Sales.Entities",
         "projectPath": "C:\\ProyectoMoviles\\NorthWind.Sales.Entities\\NorthWind.Sales.Entities.csproj",
-        "packagesPath": "C:\\Users\\kdami\\.nuget\\packages\\",
+        "packagesPath": "C:\\Users\\dar_1\\.nuget\\packages\\",
         "outputPath": "C:\\ProyectoMoviles\\NorthWind.Sales.Entities\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
@@ -98,7 +97,7 @@
         ],
         "configFilePaths": [
           "C:\\ProyectoMoviles\\NuGet.Config",
-          "C:\\Users\\kdami\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\dar_1\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
@@ -108,7 +107,6 @@
         "sources": {
           "C:\\Johan.Pakage": {},
           "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
-          "C:\\Program Files\\dotnet\\library-packs": {},
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {
@@ -128,7 +126,7 @@
           "auditLevel": "low",
           "auditMode": "direct"
         },
-        "SdkAnalysisLevel": "10.0.300"
+        "SdkAnalysisLevel": "10.0.200"
       },
       "frameworks": {
         "net8.0": {
@@ -150,7 +148,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.300/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.203/PortableRuntimeIdentifierGraph.json"
         }
       }
     },
@@ -160,7 +158,7 @@
         "projectUniqueName": "C:\\ProyectoMoviles\\NorthWind.Sales.Frontend.BusinnessObjects\\NorthWind.Sales.Frontend.BusinnessObjects.csproj",
         "projectName": "NorthWind.Sales.Frontend.BusinnessObjects",
         "projectPath": "C:\\ProyectoMoviles\\NorthWind.Sales.Frontend.BusinnessObjects\\NorthWind.Sales.Frontend.BusinnessObjects.csproj",
-        "packagesPath": "C:\\Users\\kdami\\.nuget\\packages\\",
+        "packagesPath": "C:\\Users\\dar_1\\.nuget\\packages\\",
         "outputPath": "C:\\ProyectoMoviles\\NorthWind.Sales.Frontend.BusinnessObjects\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
@@ -168,7 +166,7 @@
         ],
         "configFilePaths": [
           "C:\\ProyectoMoviles\\NuGet.Config",
-          "C:\\Users\\kdami\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\dar_1\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
@@ -178,7 +176,6 @@
         "sources": {
           "C:\\Johan.Pakage": {},
           "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
-          "C:\\Program Files\\dotnet\\library-packs": {},
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {
@@ -202,7 +199,7 @@
           "auditLevel": "low",
           "auditMode": "direct"
         },
-        "SdkAnalysisLevel": "10.0.300"
+        "SdkAnalysisLevel": "10.0.200"
       },
       "frameworks": {
         "net8.0": {
@@ -224,7 +221,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.300/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.203/PortableRuntimeIdentifierGraph.json"
         }
       }
     },
@@ -234,7 +231,7 @@
         "projectUniqueName": "C:\\ProyectoMoviles\\NorthWind.Sales.Frontend.Views\\NorthWind.Sales.Frontend.Views.csproj",
         "projectName": "NorthWind.Sales.Frontend.Views",
         "projectPath": "C:\\ProyectoMoviles\\NorthWind.Sales.Frontend.Views\\NorthWind.Sales.Frontend.Views.csproj",
-        "packagesPath": "C:\\Users\\kdami\\.nuget\\packages\\",
+        "packagesPath": "C:\\Users\\dar_1\\.nuget\\packages\\",
         "outputPath": "C:\\ProyectoMoviles\\NorthWind.Sales.Frontend.Views\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
@@ -242,7 +239,7 @@
         ],
         "configFilePaths": [
           "C:\\ProyectoMoviles\\NuGet.Config",
-          "C:\\Users\\kdami\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\dar_1\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
@@ -252,7 +249,6 @@
         "sources": {
           "C:\\Johan.Pakage": {},
           "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
-          "C:\\Program Files\\dotnet\\library-packs": {},
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {
@@ -279,7 +275,7 @@
           "auditLevel": "low",
           "auditMode": "direct"
         },
-        "SdkAnalysisLevel": "10.0.300"
+        "SdkAnalysisLevel": "10.0.200"
       },
       "frameworks": {
         "net8.0": {
@@ -311,7 +307,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.300/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.203/PortableRuntimeIdentifierGraph.json"
         }
       }
     },
@@ -321,7 +317,7 @@
         "projectUniqueName": "C:\\ProyectoMoviles\\NorthWind.Validation.Entities\\NorthWind.Validation.Entities.csproj",
         "projectName": "NorthWind.Validation.Entities",
         "projectPath": "C:\\ProyectoMoviles\\NorthWind.Validation.Entities\\NorthWind.Validation.Entities.csproj",
-        "packagesPath": "C:\\Users\\kdami\\.nuget\\packages\\",
+        "packagesPath": "C:\\Users\\dar_1\\.nuget\\packages\\",
         "outputPath": "C:\\ProyectoMoviles\\NorthWind.Validation.Entities\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
@@ -329,7 +325,7 @@
         ],
         "configFilePaths": [
           "C:\\ProyectoMoviles\\NuGet.Config",
-          "C:\\Users\\kdami\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\dar_1\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
@@ -339,7 +335,6 @@
         "sources": {
           "C:\\Johan.Pakage": {},
           "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
-          "C:\\Program Files\\dotnet\\library-packs": {},
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {
@@ -359,7 +354,7 @@
           "auditLevel": "low",
           "auditMode": "direct"
         },
-        "SdkAnalysisLevel": "10.0.300"
+        "SdkAnalysisLevel": "10.0.200"
       },
       "frameworks": {
         "net8.0": {
@@ -387,7 +382,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.300/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.203/PortableRuntimeIdentifierGraph.json"
         }
       }
     }

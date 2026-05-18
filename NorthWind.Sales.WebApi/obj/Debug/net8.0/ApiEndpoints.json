@@ -211,6 +211,40 @@
     ]
   },
   {
+    "ContainingType": "NorthWind.Sales.Backend.Controllers.Logs.LogsController\u002B\u003C\u003Ec",
+    "Method": "\u003CUseLogsController\u003Eb__0_0",
+    "RelativePath": "logs/",
+    "HttpMethod": "GET",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "pageNumber",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "pageSize",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "search",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "NorthWind.Sales.Entities.Dtos.Common.PagedResultDto\u00601[[NorthWind.Sales.Entities.Dtos.Logs.LogDto, NorthWind.Sales.Entities, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "application/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
     "ContainingType": "Microsoft.AspNetCore.Builder.ProductsController\u002B\u003C\u003Ec",
     "Method": "\u003CUseProductsController\u003Eb__0_0",
     "RelativePath": "products/",

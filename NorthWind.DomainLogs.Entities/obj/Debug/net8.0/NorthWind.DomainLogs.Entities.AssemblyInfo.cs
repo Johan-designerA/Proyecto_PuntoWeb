@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("NorthWind.DomainLogs.Entities")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+353049cac1626d741d2f0206f1c5b85e7e47f475")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+4c39f424a1449acdc7549b3fb816e70dad412742")]
 [assembly: System.Reflection.AssemblyProductAttribute("NorthWind.DomainLogs.Entities")]
 [assembly: System.Reflection.AssemblyTitleAttribute("NorthWind.DomainLogs.Entities")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

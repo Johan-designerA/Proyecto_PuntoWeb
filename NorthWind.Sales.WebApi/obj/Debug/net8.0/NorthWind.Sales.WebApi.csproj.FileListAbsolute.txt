@@ -1215,10 +1215,10 @@ C:\ProyectoMoviles\NorthWind.Sales.WebApi\obj\Debug\net8.0\staticwebassets.build
 C:\ProyectoMoviles\NorthWind.Sales.WebApi\obj\Debug\net8.0\staticwebassets.development.json
 C:\ProyectoMoviles\NorthWind.Sales.WebApi\obj\Debug\net8.0\staticwebassets.build.endpoints.json
 C:\ProyectoMoviles\NorthWind.Sales.WebApi\obj\Debug\net8.0\swae.build.ex.cache
-C:\ProyectoMoviles\NorthWind.Sales.WebApi\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
 C:\ProyectoMoviles\NorthWind.Sales.WebApi\obj\Debug\net8.0\NorthWin.CDB476C2.Up2Date
 C:\ProyectoMoviles\NorthWind.Sales.WebApi\obj\Debug\net8.0\NorthWind.Sales.WebApi.dll
 C:\ProyectoMoviles\NorthWind.Sales.WebApi\obj\Debug\net8.0\refint\NorthWind.Sales.WebApi.dll
 C:\ProyectoMoviles\NorthWind.Sales.WebApi\obj\Debug\net8.0\NorthWind.Sales.WebApi.pdb
 C:\ProyectoMoviles\NorthWind.Sales.WebApi\obj\Debug\net8.0\NorthWind.Sales.WebApi.genruntimeconfig.cache
 C:\ProyectoMoviles\NorthWind.Sales.WebApi\obj\Debug\net8.0\ref\NorthWind.Sales.WebApi.dll
+C:\ProyectoMoviles\NorthWind.Sales.WebApi\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt

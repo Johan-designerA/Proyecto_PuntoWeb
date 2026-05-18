@@ -14,3 +14,4 @@ global using NorthWind.Sales.Entities.Dtos.Sales;
 global using NorthWind.Sales.Entities.Dtos.Users;
 global using NorthWind.Sales.Entities.Dtos.Locations;
 global using System.Linq.Expressions;
+global using NorthWind.Sales.Entities.Dtos.Logs;

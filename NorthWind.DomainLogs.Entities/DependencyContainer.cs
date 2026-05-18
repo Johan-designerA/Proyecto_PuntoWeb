@@ -6,6 +6,7 @@ public static class DependencyContainer
     this IServiceCollection services)
     {
         services.AddScoped<IDomainLogger, DomainLogger>();
+
         return services;
     }
 }

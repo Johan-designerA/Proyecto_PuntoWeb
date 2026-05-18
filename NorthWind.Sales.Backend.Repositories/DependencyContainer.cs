@@ -14,6 +14,8 @@ public static class DependencyContainer
         services.AddScoped<IQueriesRepository, QueriesRepository>();
         services.AddScoped<IUsersRepository, UsersRepository>();
         services.AddScoped<IDomainLogsRepository, DomainLogsRepository>();
+        //logs
+        services.AddScoped<ILogsRepository, DomainLogsRepository>();    
         // Agregar el servicio al contenedor de dependencias
         return services;
     }

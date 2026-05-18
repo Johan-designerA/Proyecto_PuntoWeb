@@ -166,3 +166,6 @@ C:\ProyectoMoviles\NorthWind.RazorComponents\obj\Debug\net8.0\staticwebassets.bu
 C:\ProyectoMoviles\NorthWind.RazorComponents\obj\Debug\net8.0\staticwebassets.build.json
 C:\ProyectoMoviles\NorthWind.RazorComponents\obj\Debug\net8.0\staticwebassets.build.json
 C:\ProyectoMoviles\NorthWind.RazorComponents\obj\Debug\net8.0\staticwebassets.build.json
+C:\ProyectoMoviles\NorthWind.RazorComponents\obj\Debug\net8.0\staticwebassets.build.json
+C:\ProyectoMoviles\NorthWind.RazorComponents\obj\Debug\net8.0\staticwebassets.build.json
+C:\ProyectoMoviles\NorthWind.RazorComponents\obj\Debug\net8.0\staticwebassets.build.json

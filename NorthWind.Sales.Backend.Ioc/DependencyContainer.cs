@@ -1,8 +1,11 @@
 ﻿
+using NorthWind.Sales.Backend.BusinessObjects.Interfaces.Logs;
+
 namespace NorthWind.Sales.Backend.Ioc;
+
 public static class DependencyContainer
 {
-    public static IServiceCollection AddNorthWindSalesServices (this IServiceCollection services,
+    public static IServiceCollection AddNorthWindSalesServices(this IServiceCollection services,
         Action<DBOptions> configureDBOptions, Action<SmtpOptions> configureSmtpOptions,
         Action<MembershipDBOptions> configureMembershipDBOptions,
         Action<JwtOptions> configureJwtOptions)

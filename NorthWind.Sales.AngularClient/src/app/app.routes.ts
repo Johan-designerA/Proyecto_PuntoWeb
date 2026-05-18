@@ -6,6 +6,7 @@ import { AppShellComponent } from './layout/app-shell.component';
 import { CreateSalePageComponent } from './pages/Sales/create-sale-page.component';
 import { CustomersPageComponent } from './pages/Customer/customers-page.component';
 import { LoginPageComponent } from './pages/Login/login-page.component';
+import { LogsPageComponent } from './pages/Logs/logs-page.component';
 import { ProductsPageComponent } from './pages/Product/products-page.component';
 import { RegisterPageComponent } from './pages/Register/register-page.component';
 import { SalesPageComponent } from './pages/View Sales/sales-page.component';
@@ -26,6 +27,7 @@ export const routes: Routes = [
       { path: 'customers', component: CustomersPageComponent },
       { path: 'products', component: ProductsPageComponent },
       { path: 'users', component: UsersPageComponent, canActivate: [adminGuard] },
+      { path: 'logs', component: LogsPageComponent, canActivate: [adminGuard] },
     ],
   },
   { path: '**', redirectTo: 'login' },

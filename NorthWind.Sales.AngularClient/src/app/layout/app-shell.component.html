@@ -12,6 +12,7 @@
       <a routerLink="/app/customers" routerLinkActive="active">Clientes</a>
       <a *ngIf="authService.isAdmin()" routerLink="/app/products" routerLinkActive="active">Productos</a>
       <a *ngIf="authService.isAdmin()" routerLink="/app/users" routerLinkActive="active">Usuarios</a>
+      <a *ngIf="authService.isAdmin()" routerLink="/app/logs" routerLinkActive="active">Logs</a>
     </nav>
 
     <section class="profile">
